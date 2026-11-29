@@ -1,0 +1,300 @@
+{
+  "id": "milk_kefir_10L",
+  "icon": "🥛",
+  "category": "ferment",
+  "machineCompatible": true,
+  "description": "นมเปรี้ยวคีเฟอร์ 10 ลิตร หมักจากนมสดและหัวเชื้อคีเฟอร์แท้ อุดมไปด้วยโปรไบโอติกหลากหลายสายพันธุ์ ช่วยระบบย่อยอาหารและเสริมสร้างภูมิคุ้มกัน รสชาติเปรี้ยวอมหวาน ครีมมี่",
+  "total_time": 30,
+  "target_temp": 25,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_milk_kefir_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "นมเปรี้ยวคีเฟอร์ (โปรไบโอติกสูง) 10 ลิตร",
+    "en": "Milk Kefir (Ultra-High Probiotics) 10L"
+  },
+  "images": [
+    "images/ferment/milk_kefir/main_1.jpg",
+    "images/ferment/milk_kefir/main_2.jpg",
+    "images/ferment/milk_kefir/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_milk_kefir",
+  "prepTime": {
+    "th": "15 นาที (เครื่อง) + หมัก 12-24 ชม.",
+    "en": "15 mins (Machine) + 12-24 hrs fermentation"
+  },
+  "cookTime": {
+    "th": "15 นาที (เตรียม) + 12-24 ชม. (หมัก)",
+    "en": "15 mins (prep) + 12-24 hrs (ferment)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "นมเปรี้ยวคีเฟอร์สูตรดั้งเดิม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะปรับอุณหภูมินมสดให้พอดีที่ 25°C (อุณหภูมิที่เหมาะสมที่สุดสำหรับการตื่นตัวของหัวเชื้อคีเฟอร์) ผสมหัวเชื้ออย่างเบามือ แล้วโอนถ่ายสู่ถังหมักเพื่อกระบวนการหมัก 12-24 ชั่วโมง จนได้เนื้อสัมผัสที่ครีมมี่และอุดมไปด้วยโปรไบโอติกที่มีชีวิต",
+    "en": "Traditional Milk Kefir made easy with AllDrinks System: Machine gently adjusts fresh milk to exactly 25°C (optimal temperature for kefir culture activation), mixes the starter gently, and transfers to a fermentation vessel for 12-24 hours, resulting in a creamy texture rich in live probiotics."
+  },
+  "benefits": {
+    "th": "คีเฟอร์มีโปรไบโอติกหลากหลายสายพันธุ์มากกว่าโยเกิร์ตทั่วไป ช่วยปรับสมดุลลำไส้ ย่อยแลคโตสได้ดีขึ้น เสริมสร้างภูมิคุ้มกัน และอุดมไปด้วยแคลเซียม วิตามิน B12 และแมกนีเซียม",
+    "en": "Kefir contains a wider variety of probiotics than regular yogurt, helping to balance gut flora, improve lactose digestion, boost immunity, and providing rich calcium, Vitamin B12, and magnesium."
+  },
+  "warnings": {
+    "th": "⚠️ มีแลคโตส (แม้จะถูกย่อยไปบางส่วนแล้ว) ผู้ที่แพ้นมวัวอย่างรุนแรงควรหลีกเลี่ยง มีแอลกอฮอล์ปริมาณน้อยมาก (ต่ำกว่า 0.5%) จากการหมัก ต้องรักษาความสะอาดของอุปกรณ์อย่างเคร่งครัดเพื่อป้องกันการปนเปื้อน",
+    "en": "⚠️ Contains lactose (though partially digested). Those with severe cow's milk allergy should avoid. Contains trace alcohol (<0.5%) from fermentation. Strict hygiene is required to prevent contamination."
+  },
+  "nutrition": {
+    "calories": "60 kcal",
+    "carbs": "5 g",
+    "sugar": "5 g",
+    "protein": "3 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "นมสดพาสเจอร์ไรส์ (ไม่แนะนำ UHT เพื่อให้ได้ผลลัพธ์ที่ดีที่สุด)",
+        "en": "Pasteurized fresh milk (UHT not recommended for best results)"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "หัวเชื้อคีเฟอร์แบบผง (Freeze-dried) หรือ เม็ดคีเฟอร์สด (Active Grains)",
+        "en": "Freeze-dried kefir starter or Active kefir grains"
+      },
+      "amount": 15,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมนมสด",
+        "en": "Prepare Fresh Milk"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมนมสด {milk} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {milk} of fresh milk into the sterilized tank."
+      },
+      "descVariables": {
+        "milk": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 25,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ปรับอุณหภูมินมเป็น 25°C",
+        "en": "Adjust Milk Temperature to 25°C"
+      },
+      "desc": {
+        "th": "เครื่องจะปรับอุณหภูมินมให้คงที่ที่ 25°C ซึ่งเป็นอุณหภูมิที่สมบูรณ์แบบสำหรับการกระตุ้นหัวเชื้อคีเฟอร์ให้ทำงานโดยไม่ทำให้โปรตีนนมเสียสภาพ",
+        "en": "The machine will gently adjust the milk temperature to a stable 25°C, the perfect temperature to activate kefir culture without denaturing milk proteins."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 15,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมหัวเชื้อคีเฟอร์",
+        "en": "Add Kefir Starter"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่หัวเชื้อคีเฟอร์ {ingredient} ลงไป พร้อมเปิดระบบกวนแบบเบาที่สุด",
+        "en": "System alerts to add {ingredient} of kefir starter, while activating the gentlest stirring mode."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 15,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 25,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้หัวเชื้อกระจายตัว (5 นาที)",
+        "en": "Mix to Distribute Culture (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 25°C และกวนผสมอย่างเบามือ 5 นาที เพื่อให้หัวเชื้อกระจายตัวอย่างสม่ำเสมอโดยไม่ทำลายโครงสร้างของเม็ดคีเฟอร์",
+        "en": "Machine maintains 25°C and stirs very gently for 5 mins to ensure the culture is evenly distributed without damaging the kefir grain structure."
+      },
+      "descVariables": {},
+      "outputs_csv": "Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนถ่ายสู่ถังหมัก (สิ้นสุดกระบวนการเครื่อง)",
+        "en": "Transfer to Fermentation Vessel (Machine process ends)"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายนมที่ผสมหัวเชื้อออกจากถัง กรุณาเตรียมถังหมักแก้วหรือพลาสติกเกรดอาหารที่ผ่านการฆ่าเชื้อรองรับ",
+        "en": "System is transferring the inoculated milk out of the tank. Please prepare a sterilized glass or food-grade plastic fermentation vessel."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมอุปกรณ์และฆ่าเชื้อ",
+        "en": "Prepare and sterilize equipment"
+      },
+      "desc": {
+        "th": "ทำความสะอาดและฆ่าเชื้อถังหมัก ฝาปิด และอุปกรณ์ทั้งหมดอย่างเคร่งครัดด้วยน้ำร้อนหรือสารฆ่าเชื้อสำหรับอาหาร (No-rinse sanitizer) เพื่อป้องกันการปนเปื้อนของเชื้อราหรือแบคทีเรียที่ไม่พึงประสงค์",
+        "en": "Thoroughly clean and sterilize the fermentation vessel, lid, and all equipment with hot water or a no-rinse food-grade sanitizer to prevent contamination from unwanted mold or bacteria."
+      },
+      "descVariables": {},
+      "image": "images/ferment/milk_kefir/man_1.jpg",
+      "tips": {
+        "th": "💡 หลีกเลี่ยงการใช้โลหะสัมผัสกับเม็ดคีเฟอร์สดโดยตรงเป็นเวลานาน ให้ใช้พลาสติก ไม้ หรือสแตนเลสเกรดอาหารแทน",
+        "en": "💡 Avoid prolonged contact of active kefir grains with reactive metals. Use plastic, wood, or food-grade stainless steel instead."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมส่วนผสมด้วยเครื่อง",
+        "en": "Prepare mixture with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-4 เพื่อปรับอุณหภูมินม {milk} เป็น 25°C และผสมหัวเชื้อคีเฟอร์ {starter} ให้เข้ากัน",
+        "en": "Use the AllDrinks System following Machine Steps 1-4 to adjust {milk} of milk to 25°C and gently mix in {starter} of kefir starter."
+      },
+      "descVariables": {
+        "milk": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "starter": {
+          "amount": 15,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/ferment/milk_kefir/man_2.jpg",
+      "tips": {
+        "th": "💡 หากใช้เม็ดคีเฟอร์สด (Grains) แทนแบบผง ให้ใส่เม็ดลงไปทั้งก้อนในขั้นตอนนี้ ไม่ต้องคนแรง",
+        "en": "💡 If using active kefir grains instead of powder, drop the grains in whole at this step. Do not stir vigorously."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": false,
+      "title": {
+        "th": "หมักขั้นต้น (Primary Fermentation)",
+        "en": "Primary Fermentation"
+      },
+      "desc": {
+        "th": "โอนถ่ายส่วนผสมลงในถังหมักที่เตรียมไว้ ปิดฝาให้สนิท (หรือใช้ผ้าขาวบางรัดยางยืดหากใช้เม็ดคีเฟอร์สดเพื่อให้ก๊าซระบายได้) วางไว้ในที่มืด อุณหภูมิห้อง (20-25°C) เป็นเวลา 12-24 ชั่วโมง จนกว่านมจะเริ่มจับตัวเป็นก้อนและแยกชั้นน้ำสีเหลืองอ่อนๆ (Whey)",
+        "en": "Transfer the mixture into the prepared fermentation vessel. Seal tightly (or use a breathable cloth if using active grains to allow gas escape). Store in a dark place at room temperature (20-25°C) for 12-24 hours, until the milk starts to curdle and separate slightly from yellowish whey."
+      },
+      "descVariables": {},
+      "image": "images/ferment/milk_kefir/man_3.jpg",
+      "tips": {
+        "th": "💡 ยิ่งหมักนาน รสชาติจะยิ่งเปรี้ยวและมีความซ่ามากขึ้น หากต้องการรสอ่อนๆ ให้หมักเพียง 12 ชั่วโมง",
+        "en": "💡 The longer it ferments, the more tangy and fizzy it becomes. For a milder taste, ferment for only 12 hours."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "กรอง (หากใช้เม็ดคีเฟอร์สด) และบรรจุขวด",
+        "en": "Strain (if using grains) and Bottle"
+      },
+      "desc": {
+        "th": "หากใช้เม็ดคีเฟอร์สด: ให้กรองแยกเม็ดคีเฟอร์ออกด้วยกระชอนพลาสติกเพื่อนำไปใช้หมักในรุ่นถัดไป จากนั้นเทน้ำคีเฟอร์ที่ได้ลงขวดที่ฆ่าเชื้อแล้ว หากใช้แบบผง: สามารถบรรจุขวดได้โดยตรง",
+        "en": "If using active grains: strain the kefir grains out using a plastic sieve to reuse for the next batch, then pour the liquid kefir into sterilized bottles. If using powder: bottle directly."
+      },
+      "descVariables": {},
+      "image": "images/ferment/milk_kefir/man_4.jpg",
+      "tips": {
+        "th": "💡 เม็ดคีเฟอร์ที่กรองออกแล้วสามารถเก็บรักษาโดยแช่ในนมสดเล็กน้อยในตู้เย็นได้นาน 1-2 สัปดาห์หากยังไม่ได้ใช้ทันที",
+        "en": "💡 Strained kefir grains can be preserved by submerging them in a little fresh milk in the fridge for 1-2 weeks if not used immediately."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "พักในตู้เย็นและเสิร์ฟ",
+        "en": "Refrigerate and Serve"
+      },
+      "desc": {
+        "th": "นำขวดคีเฟอร์เข้าแช่ตู้เย็นอย่างน้อย 6-12 ชั่วโมง (Secondary Fermentation) เพื่อหยุดกระบวนการหมัก ทำให้เนื้อสัมผัสหนาขึ้น (Thickening) และรสชาติกลมกล่อมขึ้น พร้อมเสิร์ฟแบบเย็นสดชื่น",
+        "en": "Refrigerate the bottled kefir for at least 6-12 hours (Secondary Fermentation) to halt the fermentation process, thicken the texture, and mellow the flavor. Serve ice-cold."
+      },
+      "descVariables": {},
+      "image": "images/ferment/milk_kefir/man_5.jpg",
+      "tips": {
+        "th": "💡 การเขย่าขวดเบาๆ ก่อนเปิดจะช่วยผสมชั้น Whey ที่แยกตัวให้กลับมาเนียนสวย และเพิ่มความซ่าเล็กน้อยตามธรรมชาติ",
+        "en": "💡 Gently shaking the bottle before opening will reincorporate any separated whey, creating a smooth texture and a slight natural fizz."
+      }
+    }
+  ]
+}
