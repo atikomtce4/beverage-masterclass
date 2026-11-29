@@ -1,0 +1,328 @@
+{
+  "id": "makgeolli_10L",
+  "icon": "🍶",
+  "category": "ferment",
+  "machineCompatible": true,
+  "description": "มักกอลลี (สุราข้าวเกาหลี) 10 ลิตร หอมหวานข้าวหมักธรรมชาติ ขุ่นขาวครีมมี่ อุดมไปด้วยโปรไบโอติกและวิตามินจากกระบวนการหมักแบบดั้งเดิม",
+  "total_time": 45,
+  "target_temp": 30,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_makgeolli_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "มักกอลลี (สุราข้าวเกาหลี) 10 ลิตร",
+    "en": "10L Makgeolli (Korean Rice Wine)"
+  },
+  "images": [
+    "images/ferment/makgeolli/main_1.jpg",
+    "images/ferment/makgeolli/main_2.jpg",
+    "images/ferment/makgeolli/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_makgeolli",
+  "prepTime": {
+    "th": "45 นาที (เครื่อง) + หมัก 5-7 วัน",
+    "en": "45 mins (Machine) + 5-7 days fermentation"
+  },
+  "cookTime": {
+    "th": "45 นาที (เตรียม) + 5-7 วัน (หมัก)",
+    "en": "45 mins (prep) + 5-7 days (ferment)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "มักกอลลีสูตรดั้งเดิม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและควบคุมอุณหภูมิให้คงที่ที่ 30°C อย่างแม่นยำ (อุณหภูมิทองคำสำหรับการกระตุ้นเอนไซม์ในลูกแป้งนูรุก) จากนั้นผสมกับข้าวสวยนึ่งสุกและนูรุกบดละเอียดอย่างเบามือ แล้วโอนถ่ายสู่ถังหมักเพื่อกระบวนการหมัก 5-7 วัน จนได้สุราข้าวขุ่นขาว หอมหวาน และเปี่ยมด้วยโปรไบโอติก",
+    "en": "Traditional Makgeolli made easy with AllDrinks System: Machine precisely controls water temperature at 30°C (the golden temperature for activating Nuruk enzymes), gently mixes it with steamed rice and crushed Nuruk, then transfers to a fermentation vessel for 5-7 days, resulting in a creamy, sweet, and probiotic-rich rice wine."
+  },
+  "benefits": {
+    "th": "อุดมไปด้วยโปรไบโอติกจากกระบวนการหมักธรรมชาติ วิตามินบีรวม และกรดอะมิโน ช่วยในระบบย่อยอาหาร บำรุงผิวพรรณ และให้พลังงานที่ดูดซึมได้ง่าย",
+    "en": "Rich in natural probiotics, B-vitamins, and amino acids from fermentation. Aids digestion, nourishes the skin, and provides easily absorbable energy."
+  },
+  "warnings": {
+    "th": "⚠️ มีแอลกอฮอล์ (~6-8%) ห้ามขับขี่ยานพาหนะหลังดื่ม ห้ามจำหน่ายหรือให้เด็กอายุต่ำกว่า 20 ปีบริโภค ต้องรักษาความสะอาดของอุปกรณ์อย่างเคร่งครัดเพื่อป้องกันการปนเปื้อนของเชื้อราที่ไม่พึงประสงค์",
+    "en": "⚠️ Contains alcohol (~6-8%). Do not drive after consumption. Do not sell or give to minors under 20. Strict hygiene is required to prevent contamination from unwanted mold."
+  },
+  "nutrition": {
+    "calories": "100 kcal",
+    "carbs": "15 g",
+    "sugar": "5 g",
+    "protein": "2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 7,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ข้าวสวยนึ่งสุก (ข้าวสั้นหรือข้าวเหนียว)",
+        "en": "Steamed cooked rice (short-grain or glutinous)"
+      },
+      "amount": 2000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "นูรุก (ลูกแป้งหมักเกาหลี) บดหยาบ",
+        "en": "Crushed Nuruk (Korean fermentation starter)"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ไม่บังคับ: เพิ่มความหวานและแอลกอฮอล์)",
+        "en": "Sugar (Optional: boosts sweetness and ABV)"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 7,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 30,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ปรับอุณหภูมิน้ำเป็น 30°C",
+        "en": "Adjust Water Temperature to 30°C"
+      },
+      "desc": {
+        "th": "เครื่องจะปรับอุณหภูมิน้ำให้คงที่ที่ 30°C ซึ่งเป็นอุณหภูมิที่สมบูรณ์แบบที่สุดสำหรับการกระตุ้นเอนไซม์และเชื้อราในนูรุกให้ทำงานโดยไม่ทำให้เชื้อตาย",
+        "en": "The machine will gently adjust the water temperature to a stable 30°C, the perfect temperature to activate Nuruk enzymes and fungi without killing them."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เติมข้าวสวย นูรุก และน้ำตาล",
+        "en": "Add steamed rice, Nuruk, and sugar"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 30°C พร้อมแล้ว! กรุณาเติมข้าวสวยนึ่งสุก {rice} นูรุกบด {nuruk} และน้ำตาล {sugar} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสมอย่างเบามือ",
+        "en": "✅ Temperature is ready at 30°C! Please add {rice} of steamed rice, {nuruk} of crushed Nuruk, and {sugar} of sugar, then press OK for gentle mixing."
+      },
+      "descVariables": {
+        "rice": {
+          "amount": 2000,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "nuruk": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 30,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากันอย่างเบามือ (5 นาที)",
+        "en": "Mix Gently (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 30°C และกวนผสมอย่างเบามือ 5 นาที เพื่อให้นูรุกกระจายตัวทั่วถึงโดยไม่ทำให้เมล็ดข้าวแตกเละจนเกินไป",
+        "en": "Machine maintains 30°C and stirs very gently for 5 mins to ensure Nuruk is evenly distributed without mashing the rice grains too much."
+      },
+      "descVariables": {},
+      "outputs_csv": "Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนถ่ายสู่ถังหมัก (สิ้นสุดกระบวนการเครื่อง)",
+        "en": "Transfer to Fermentation Vessel (Machine process ends)"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายส่วนผสมมักกอลลีออกจากถัง กรุณาเตรียมถังหมักแก้วหรือพลาสติกเกรดอาหารที่ผ่านการฆ่าเชื้อรองรับ",
+        "en": "System is transferring the Makgeolli mixture out of the tank. Please prepare a sterilized glass or food-grade plastic fermentation vessel."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมข้าวและฆ่าเชื้ออุปกรณ์",
+        "en": "Prepare rice and sterilize equipment"
+      },
+      "desc": {
+        "th": "ล้างข้าวให้สะอาด แช่น้ำ 2-4 ชั่วโมง แล้วนำไปนึ่งจนสุกนุ่ม (ไม่แฉะ) ในระหว่างนั้น ให้ทำความสะอาดและฆ่าเชื้อถังหมักและอุปกรณ์ทั้งหมดอย่างเคร่งครัด",
+        "en": "Wash rice thoroughly, soak for 2-4 hours, then steam until soft and fluffy (not mushy). Meanwhile, thoroughly clean and sterilize the fermentation vessel and all equipment."
+      },
+      "descVariables": {},
+      "image": "images/ferment/makgeolli/man_1.jpg",
+      "tips": {
+        "th": "💡 ข้าวที่นึ่งสุกพอดีจะช่วยให้เอ็นไซม์ในนูรุกย่อยแป้งเป็นน้ำตาลได้ดีกว่าข้าวที่ต้มจนเละ",
+        "en": "💡 Properly steamed rice allows Nuruk enzymes to convert starch to sugar more effectively than mushy boiled rice."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมส่วนผสมด้วยเครื่อง",
+        "en": "Prepare mixture with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-4 เพื่อปรับอุณหภูมิน้ำเป็น 30°C และผสมข้าวสวย {rice} กับนูรุก {nuruk} ให้เข้ากัน",
+        "en": "Use the AllDrinks System following Machine Steps 1-4 to adjust water to 30°C and gently mix {rice} of steamed rice with {nuruk} of Nuruk."
+      },
+      "descVariables": {
+        "rice": {
+          "amount": 2000,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "nuruk": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/ferment/makgeolli/man_2.jpg",
+      "tips": {
+        "th": "💡 การบดนูรุกให้ละเอียดก่อนใส่จะช่วยเพิ่มพื้นที่ผิว ทำให้การหมักเริ่มต้นได้เร็วและสม่ำเสมอขึ้น",
+        "en": "💡 Crushing the Nuruk finely before adding increases surface area, ensuring a faster and more consistent fermentation start."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": false,
+      "title": {
+        "th": "หมักขั้นต้น (Primary Fermentation)",
+        "en": "Primary Fermentation"
+      },
+      "desc": {
+        "th": "โอนถ่ายส่วนผสมลงในถังหมัก ปิดฝาหลวมๆ หรือใช้ผ้าขาวบางคลุมรัดยางยืด (เพื่อให้ก๊าซระบายได้) วางไว้ในที่มืด อุณหภูมิห้อง (20-25°C) เป็นเวลา 5-7 วัน",
+        "en": "Transfer the mixture into the fermentation vessel. Cover loosely or use a breathable cloth secured with a rubber band (to allow gas escape). Store in a dark place at room temperature (20-25°C) for 5-7 days."
+      },
+      "descVariables": {},
+      "image": "images/ferment/makgeolli/man_3.jpg",
+      "tips": {
+        "th": "💡 สำคัญมาก: ต้องคนส่วนผสมให้เข้ากันวันละ 1-2 ครั้งในช่วง 3 วันแรก เพื่อป้องกันเชื้อราขึ้นบนผิวหน้าและช่วยกระจายยีสต์",
+        "en": "💡 Crucial: Stir the mixture 1-2 times daily during the first 3 days to prevent surface mold and help distribute the yeast."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "กรองและบรรจุขวด",
+        "en": "Strain and Bottle"
+      },
+      "desc": {
+        "th": "เมื่อการหมักเสร็จสิ้น (ฟองอากาศลดลงและข้าวจมลงก้นถัง) ให้กรองผ่านผ้าขาวบางหรือตะแกรงละเอียด บีบเอาน้ำออกให้หมด แยกกากข้าวออก แล้วบรรจุลงขวดที่ฆ่าเชื้อแล้ว",
+        "en": "When fermentation is complete (bubbles reduce and rice settles at the bottom), strain through a cheesecloth or fine sieve. Squeeze out all liquid, discard the rice residue, and bottle into sterilized containers."
+      },
+      "descVariables": {},
+      "image": "images/ferment/makgeolli/man_4.jpg",
+      "tips": {
+        "th": "💡 กากข้าวที่เหลือสามารถนำไปทำปุ๋ยหมักหรืออาหารสัตว์ได้ ไม่ควรทิ้งลงท่อระบายน้ำเพราะอาจทำให้เกิดการอุดตัน",
+        "en": "💡 The leftover rice residue can be used for compost or animal feed. Do not pour it down the drain as it may cause clogs."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "พักในตู้เย็นและเสิร์ฟ",
+        "en": "Refrigerate and Serve"
+      },
+      "desc": {
+        "th": "นำขวดมักกอลลีเข้าแช่ตู้เย็นทันทีเพื่อหยุดกระบวนการหมัก เก็บได้ประมาณ 1-2 สัปดาห์ในตู้เย็น เขย่าขวดเบาๆ ก่อนเทเสิร์ฟเพื่อให้ตะกอนข้าวขาวขุ่นกระจายตัวสวยงาม",
+        "en": "Refrigerate the Makgeolli bottles immediately to halt fermentation. It keeps for about 1-2 weeks in the fridge. Shake the bottle gently before pouring to beautifully redistribute the cloudy rice sediment."
+      },
+      "descVariables": {},
+      "image": "images/ferment/makgeolli/man_5.jpg",
+      "tips": {
+        "th": "💡 มักกอลลีมีรสเปรี้ยวอมหวานและซ่าเล็กน้อยตามธรรมชาติ เสิร์ฟเย็นในถ้วยกระเบื้องหรือแก้วทรงกว้าง จะได้รสชาติและกลิ่นหอมที่ดีที่สุด",
+        "en": "💡 Makgeolli has a naturally sweet-sour and slightly fizzy taste. Serve chilled in a traditional ceramic bowl or wide glass for the best aroma and flavor."
+      }
+    }
+  ]
+}
