@@ -1,0 +1,469 @@
+{
+  "id": "dragonfruit_juice_10L",
+  "icon": "🐉",
+  "category": "juice",
+  "machineCompatible": true,
+  "description": "แก้วมังกรแดง 1.5kg + น้ำตาล 400g สกัด 70°C 10 นาที",
+  "total_time": 35,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_dragonfruit_juice_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำแก้วมังกร 10 ลิตร",
+    "en": "Dragon Fruit Juice 10L"
+  },
+  "images": [
+    "images/juice/dragonfruit_juice/main_1.jpg",
+    "images/juice/dragonfruit_juice/main_2.jpg",
+    "images/juice/dragonfruit_juice/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_dragonfruit",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 20 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 20 mins (machine)"
+  },
+  "cookTime": {
+    "th": "35 นาที (รวมเตรียมและเครื่อง)",
+    "en": "35 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "น้ำแก้วมังกรสูตรพรีเมียมเพื่อสุขภาพ ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 70°C (อุณหภูมิทองคำที่ช่วยสกัดรสชาติโดยไม่ทำลายสารสี Betacyanin ที่ทำให้แก้วมังกรมีสีสวย) จากนั้นลดอุณหภูมิลงเหลือ 15°C ก่อนผสมน้ำมะนาวสดเพื่อ 'ล็อก' สีชมพูให้สดใสและเพิ่มรสชาติที่กลมกล่อม สุดท้ายลดอุณหภูมิเหลือ 10°C พร้อมเสิร์ฟแบบเย็นสดชื่น",
+    "en": "Premium dragon fruit juice made easy with AllDrinks System: Machine prepares water and dissolves sugar at 70°C (the golden temperature to extract flavor without destroying Betacyanin, the pigment that gives dragon fruit its beautiful color), then chills to 15°C before adding fresh lemon juice to 'lock' the vibrant pink color and balance the flavor. Finally, chills to 10°C for a refreshing iced serving."
+  },
+  "benefits": {
+    "th": "แก้วมังกรอุดมไปด้วยสารต้านอนุมูลอิสระ Betacyanin ช่วยชะลอวัย บำรุงผิวพรรณ มีไฟเบอร์สูงช่วยในระบบขับถ่าย และแคลอรี่ต่ำ เหมาะกับผู้ที่รักสุขภาพ",
+    "en": "Dragon fruit is rich in Betacyanin antioxidants, which help anti-aging and nourish the skin. High in fiber for digestion and low in calories, perfect for health-conscious individuals."
+  },
+  "warnings": {
+    "th": "⚠️ แก้วมังกรมีฤทธิ์เย็นและไฟเบอร์สูง ผู้ที่มีปัญหาท้องเสียง่ายควรดื่มในปริมาณที่เหมาะสม สีของน้ำอาจติดภาชนะพลาสติกได้ แนะนำให้ใช้ภาชนะแก้วหรือสแตนเลส",
+    "en": "⚠️ Dragon fruit has cooling properties and high fiber. Those with sensitive stomachs should consume in moderation. The color may stain plastic containers; glass or stainless steel is recommended."
+  },
+  "nutrition": {
+    "calories": "40 kcal",
+    "carbs": "10 g",
+    "sugar": "8 g",
+    "protein": "0.5 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 7.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เนื้อแก้วมังกรแดง (ปอกเปลือกและหั่นเต๋า)",
+        "en": "Red dragon fruit flesh (peeled and cubed)"
+      },
+      "amount": 1500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับความหวานได้)",
+        "en": "White sugar (adjustable sweetness)"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหวาน)",
+        "en": "Salt (a pinch to enhance sweetness and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (สำคัญมาก! ช่วยรักษาสีชมพูสดใส)",
+        "en": "Fresh lemon juice (Crucial! Preserves vibrant pink color)"
+      },
+      "amount": 30,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 7.5,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7.5,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 70,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 70°C (สำหรับสกัดอย่างอ่อน)",
+        "en": "Warm water to 70°C (for mild extraction)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 70°C ซึ่งเป็นอุณหภูมิที่เหมาะสมในการสกัดรสชาติโดยไม่ทำลายสารสี Betacyanin ที่ทำให้แก้วมังกรมีสีสวย",
+        "en": "The machine warms water to 70°C, the optimal temperature for extracting flavor without destroying the Betacyanin pigment."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 402,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 402,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 70,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 70°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 70°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 1500,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่แก้วมังกรในตะกร้าตาถี่",
+        "en": "Add dragon fruit in fine mesh basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่เนื้อแก้วมังกรหั่นเต๋า {ingredient} (ในตะกร้าตาถี่มาก) ลงไปแช่ในน้ำอุ่น",
+        "en": "System alerts to add {ingredient} of cubed dragon fruit (in a very fine mesh basket) into the warm water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1500,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 70,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดรสชาติและสี (10 นาที)",
+        "en": "Extract Flavor and Color (10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 70°C อย่างแม่นยำเป็นเวลา 10 นาที พร้อมระบบวนน้ำและกวน เพื่อดึงความหอมหวานและสีชมพูสวยจากแก้วมังกรออกมา",
+        "en": "Machine precisely maintains 70°C for 10 mins with circulation and stirring to fully extract the sweet aroma and beautiful pink color from dragon fruit."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าแก้วมังกรออก",
+        "en": "Remove dragon fruit basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าแก้วมังกรออก แล้วกด OK",
+        "en": "Time is up. Please remove the dragon fruit basket and press OK."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมมะนาว)",
+        "en": "Chill to 15°C (Prepare for lemon juice)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมมะนาวที่อุณหภูมิต่ำจะช่วยรักษาสีและวิตามินซีไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing lemon at lower temperatures best preserves color and Vitamin C)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "Add Ingredient",
+      "target_value": 30,
+      "unit": "Gram",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำมะนาวสด",
+        "en": "Add fresh lemon juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมน้ำมะนาวสด {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of fresh lemon juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 30,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อม",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 11,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมเสิร์ฟ",
+        "en": "Chill to 10°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้น้ำแก้วมังกรที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing iced dragon fruit juice ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 12,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำแก้วมังกรพร้อมเสิร์ฟ",
+        "en": "Dragon Fruit Juice ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำแก้วมังกรออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Dragon Fruit Juice out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมแก้วมังกร",
+        "en": "Prepare dragon fruit"
+      },
+      "desc": {
+        "th": "ปอกเปลือกแก้วมังกรแดงออกให้หมด หั่นเป็นชิ้นเต๋าขนาดพอดีคำ (ประมาณ 2 ซม.) เพื่อให้เครื่องสกัดสีและรสชาติได้เต็มที่",
+        "en": "Peel the red dragon fruit completely, and cut into bite-sized cubes (about 2 cm) for optimal color and flavor extraction."
+      },
+      "descVariables": {},
+      "image": "images/juice/dragonfruit_juice/man_1.jpg",
+      "tips": {
+        "th": "💡 แนะนำให้ใช้ 'แก้วมังกรเนื้อแดง' เท่านั้น เพื่อให้ได้น้ำสีชมพู/ม่วงสวยตามธรรมชาติ และมีสารต้านอนุมูลอิสระสูงกว่าเนื้อขาว",
+        "en": "💡 Recommend using 'red-fleshed dragon fruit' only, to achieve the beautiful natural pink/purple color and higher antioxidant content than white-fleshed."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "สกัดด้วยเครื่อง AllDrinks",
+        "en": "Extract with AllDrinks System"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-7 เพื่อละลายน้ำตาล เกลือ และสกัดแก้วมังกร {dragonfruit} ที่อุณหภูมิ 70°C เป็นเวลา 10 นาที",
+        "en": "Use the AllDrinks System following Machine Steps 1-7 to dissolve sugar and salt, and extract {dragonfruit} of dragon fruit at 70°C for 10 minutes."
+      },
+      "descVariables": {
+        "dragonfruit": {
+          "amount": 1500,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/juice/dragonfruit_juice/man_2.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 70°C คือจุดสมดุลที่ช่วยสกัดรสชาติได้ดี โดยไม่ทำให้สารสี Betacyanin สลายตัวจนสีหมองคล้ำเหมือนการต้มเดือด",
+        "en": "💡 70°C is the balanced temperature that extracts flavor well without degrading the Betacyanin pigment, which would cause dulling like a rolling boil."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมน้ำมะนาวสด",
+        "en": "Add fresh lemon juice"
+      },
+      "desc": {
+        "th": "หลังจากเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมน้ำมะนาวสด {lemon} ลงไป (ตาม Machine Step 9) การใส่มะนาวตอนเย็นจะช่วยล็อกสีชมพูให้สดใส",
+        "en": "After the machine chills the mixture to 15°C, add {lemon} of fresh lemon juice (per Machine Step 9). Adding lemon when cool locks in the vibrant pink color."
+      },
+      "descVariables": {
+        "lemon": {
+          "amount": 30,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/juice/dragonfruit_juice/man_3.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวมีความเป็นกรด (pH ต่ำ) ซึ่งช่วย 'ล็อก' สาร Betacyanin ในแก้วมังกรให้คงสีชมพูสดใส ไม่เปลี่ยนเป็นสีม่วงอมน้ำตาลเมื่อทิ้งไว้",
+        "en": "💡 Lemon juice is acidic (low pH), which 'locks' the Betacyanin in dragon fruit, keeping it vibrant pink and preventing it from turning brownish-purple over time."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C พร้อมเสิร์ฟ เมื่อจะเสิร์ฟ: เติมน้ำแข็งลงในแก้ว เทน้ำแก้วมังกรลงไป ตกแต่งด้วยแก้วมังกรหั่นเต๋าหรือใบมินต์เล็กน้อย พร้อมเสิร์ฟ!",
+        "en": "The machine will chill the mixture to 10°C, ready to serve. When serving: fill a glass with ice, pour the dragon fruit juice over, and garnish with diced dragon fruit or a mint sprig. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/juice/dragonfruit_juice/man_4.jpg",
+      "tips": {
+        "th": "💡 น้ำแก้วมังกรที่ผสมแล้วควรดื่มให้หมดภายใน 24-48 ชั่วโมงเพื่อรักษาคุณค่าทางอาหารและสีสันที่ดีที่สุด เขย่าเบาๆ ก่อนเสิร์ฟหากมีการแยกชั้น",
+        "en": "💡 Mixed dragon fruit juice should be consumed within 24-48 hours to preserve maximum nutritional value and color. Shake gently before serving if slight separation occurs."
+      }
+    }
+  ]
+}
