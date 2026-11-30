@@ -1,0 +1,391 @@
+{
+  "id": "mead_10L",
+  "icon": "🍯",
+  "category": "ferment",
+  "machineCompatible": true,
+  "description": "มีด (ไวน์น้ำผึ้ง) 10 ลิตร เครื่องดื่มหมักที่เก่าแก่ที่สุดในโลก ('Drink of the Gods') หอมหวานลุ่มลึกจากน้ำผึ้งแท้ หมักด้วยยีสต์ไวน์และสารอาหารยีสต์ แอลกอฮอล์ ~12-14% ยิ่งบ่มนานยิ่งรสชาติดี",
+  "total_time": 45,
+  "target_temp": 22,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_mead_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "มีด (ไวน์น้ำผึ้ง) 10 ลิตร",
+    "en": "10L Mead (Honey Wine)"
+  },
+  "images": [
+    "images/ferment/mead/main_1.jpg",
+    "images/ferment/mead/main_2.jpg",
+    "images/ferment/mead/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_mead",
+  "prepTime": {
+    "th": "45 นาที (เครื่อง) + หมักและบ่ม 3-12 เดือน",
+    "en": "45 mins (Machine) + 3-12 months fermentation & aging"
+  },
+  "cookTime": {
+    "th": "45 นาที (เตรียม) + 90-365 วัน (หมักและบ่ม)",
+    "en": "45 mins (prep) + 90-365 days (ferment & age)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "สัมผัสตำนาน 'เครื่องดื่มแห่งทวยเทพ' กับ มีด (ไวน์น้ำผึ้ง) สูตรคลาสสิก ปริมาณ 10 ลิตร ทำง่ายและแม่นยำด้วยเครื่อง AllDrinks System: เครื่องจะอุ่นน้ำที่ 40°C เพื่อละลายน้ำผึ้งแท้ 3 กิโลกรัมและสารอาหารยีสต์ให้เข้ากันเป็นเนื้อเดียวโดยไม่จับตัวเป็นก้อน จากนั้นลดอุณหภูมิลงอย่างรวดเร็วเหลือ 22°C (อุณหภูมิทองคำสำหรับยีสต์ไวน์) พร้อมเติมออกซิเจนเพื่อกระตุ้นยีสต์ ก่อนส่งต่อให้กระบวนการหมักและบ่มที่ใช้เวลาหลายเดือนเพื่อรสชาติที่ลุ่มลึกและซับซ้อน",
+    "en": "Experience the legendary 'Drink of the Gods' with our Classic Mead (Honey Wine) in a 10-liter batch. Made precise with the AllDrinks System: Machine warms water to 40°C to perfectly dissolve 3kg of pure honey and yeast nutrients without clumping. It then rapidly chills to 22°C (the golden temp for wine yeast) and oxygenates the must before transferring it for months of fermentation and aging, resulting in a deep, complex flavor."
+  },
+  "benefits": {
+    "th": "น้ำผึ้งแท้มีสารต้านอนุมูลอิสระและคุณสมบัติต้านเชื้อแบคทีเรีย กระบวนการหมักสร้างโปรไบโอติกและเอนไซม์ การดื่มในปริมาณที่เหมาะสมช่วยผ่อนคลายและกระตุ้นการไหลเวียนเลือด",
+    "en": "Pure honey contains antioxidants and antibacterial properties. Fermentation creates probiotics and enzymes. Consumed in moderation, it promotes relaxation and stimulates blood circulation."
+  },
+  "warnings": {
+    "th": "⚠️ มีแอลกอฮอล์สูง (~12-14%) ห้ามขับขี่ยานพาหนะหลังดื่ม ห้ามจำหน่ายหรือให้เด็กอายุต่ำกว่า 20 ปีบริโภค ต้องใช้สารอาหารยีสต์ (Yeast Nutrient) เสมอ เพื่อป้องกันยีสต์เครียดและเกิดกลิ่นที่ไม่พึงประสงค์ (Off-flavors)",
+    "en": "⚠️ High ABV (~12-14%). Do not drive after consumption. Do not sell or give to minors under 20. Yeast Nutrient is mandatory to prevent stressed yeast and off-flavors."
+  },
+  "nutrition": {
+    "calories": "120 kcal",
+    "carbs": "8 g",
+    "sugar": "2 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด (กรองคลอรีนออกแล้ว)",
+        "en": "Clean water (dechlorinated)"
+      },
+      "amount": 7.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำผึ้งแท้ (แนะนำน้ำผึ้งป่าหรือดอกลำไย)",
+        "en": "Pure honey (Wildflower or Longan recommended)"
+      },
+      "amount": 3000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "สารอาหารยีสต์ (Yeast Nutrient เช่น Fermaid O หรือ DAP)",
+        "en": "Yeast Nutrient (e.g., Fermaid O or DAP)"
+      },
+      "amount": 10,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "Acid Blend (ส่วนผสมกรดเพื่อปรับสมดุล pH)",
+        "en": "Acid Blend (for pH balance)"
+      },
+      "amount": 15,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ยีสต์สำหรับทำไวน์/มีด (เช่น Lalvin D-47 หรือ EC-1118)",
+        "en": "Wine/Mead yeast (e.g., Lalvin D-47 or EC-1118)"
+      },
+      "amount": 5,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 7.5,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว (น้ำต้องมีปริมาณน้อยกว่า 10 ลิตร เนื่องจากต้องเผื่อพื้นที่สำหรับน้ำผึ้ง)",
+        "en": "Start by adding {water} of clean water into the sterilized tank (less than 10L to leave room for the honey volume)."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7.5,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 40,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 40°C (สำหรับละลายน้ำผึ้ง)",
+        "en": "Warm water to 40°C (for dissolving honey)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 40°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการละลายน้ำผึ้งที่ข้นหนืดให้เข้ากับน้ำ โดยไม่ทำลายกลิ่นหอมและเอนไซม์ของน้ำผึ้งดิบ",
+        "en": "The machine warms water to 40°C, the optimal temperature to dissolve thick honey smoothly without destroying the delicate aroma and enzymes of raw honey."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 3025,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำผึ้ง สารอาหารยีสต์ และ Acid Blend",
+        "en": "Add honey, yeast nutrient, and Acid Blend"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำผึ้ง สารอาหารยีสต์ และ Acid Blend รวม {ingredient} ลงไป พร้อมเปิดระบบกวนความเร็วสูงเพื่อตีให้เข้ากัน",
+        "en": "System alerts to add {ingredient} of honey, yeast nutrient, and Acid Blend, while activating high-speed stirring to emulsify."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 3025,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 40,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลายน้ำผึ้ง (10 นาที)",
+        "en": "Maintain Temp for Honey Dissolution (10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 40°C ต่อเนื่องเป็นเวลา 10 นาที พร้อมระบบวนน้ำเพื่อให้ 'Must' (น้ำหมัก) เข้ากันเป็นเนื้อเดียวและไม่มีน้ำผึ้งตกตะกอนที่ก้นถัง",
+        "en": "The machine will maintain 40°C for 10 minutes with circulation to ensure the 'Must' is perfectly homogenous with no honey settling at the bottom."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 22,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 22°C (อุณหภูมิใส่ยีสต์)",
+        "en": "Chill to 22°C (Yeast Pitching Temp)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 22°C อย่างรวดเร็ว (หากใส่ยีสต์ตอนร้อน ยีสต์จะตายทันที การลดอุณหภูมิอย่างแม่นยำคือหัวใจของการทำมีด)",
+        "en": "Activate cooling system to rapidly chill to 22°C (pitching yeast while hot will kill it; precise cooling is the heart of mead making)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 5,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมยีสต์และเติมออกซิเจน",
+        "en": "Pitch yeast and oxygenate"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ยีสต์ {ingredient} ลงไป พร้อมเปิดระบบกวนเพื่อเติมออกซิเจน (Oxygenation) ซึ่งจำเป็นมากต่อการขยายตัวของยีสต์ในช่วงแรก",
+        "en": "System alerts to add {ingredient} of yeast, while activating stirring to oxygenate the must, which is crucial for initial yeast reproduction."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 5,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 22,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมและเติมออกซิเจน (5 นาที)",
+        "en": "Mix and Oxygenate (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 22°C และกวนผสม 5 นาที เพื่อให้ยีสต์กระจายตัวและดูดซับออกซิเจนอย่างเต็มที่ ก่อนเริ่มกระบวนการหมัก",
+        "en": "Machine maintains 22°C and stirs for 5 mins to evenly distribute yeast and ensure full oxygen absorption before fermentation begins."
+      },
+      "descVariables": {},
+      "outputs_csv": "Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนถ่ายสู่ถังหมัก (สิ้นสุดกระบวนการเครื่อง)",
+        "en": "Transfer to Fermentation Vessel (Machine process ends)"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่าย Must (น้ำหมัก) ออกจากถัง กรุณาเตรียมถังหมักแก้วหรือพลาสติกเกรดอาหารที่ผ่านการฆ่าเชื้อและติดตั้ง Airlock รองรับ",
+        "en": "System is transferring the Must out of the tank. Please prepare a sterilized glass or food-grade plastic fermentation vessel equipped with an Airlock."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมอุปกรณ์และฆ่าเชื้อ",
+        "en": "Prepare and sterilize equipment"
+      },
+      "desc": {
+        "th": "ทำความสะอาดและฆ่าเชื้อถังหมัก สายยางถ่ายเท และ Airlock อย่างเคร่งครัดด้วยน้ำยาฆ่าเชื้อ (Star San หรือ No-rinse sanitizer) การปนเปื้อนเพียงเล็กน้อยสามารถทำลายมีดที่ must ใช้เวลาหมักนานหลายเดือนได้",
+        "en": "Thoroughly clean and sterilize the fermentation vessel, siphon tubing, and Airlock with a no-rinse sanitizer. Even slight contamination can ruin a mead that takes months to ferment."
+      },
+      "descVariables": {},
+      "image": "images/ferment/mead/man_1.jpg",
+      "tips": {
+        "th": "💡 น้ำผึ้งมีน้ำตาลสูงมาก ซึ่งเป็นสภาพแวดล้อมที่แบคทีเรียส่วนใหญ่เติบโตได้ยาก แต่เมื่อเจือจางด้วยน้ำแล้ว จะเสี่ยงต่อการปนเปื้อนทันที ความสะอาดคือกฎเหล็กข้อที่ 1",
+        "en": "💡 Honey is naturally antibacterial due to high sugar, but once diluted with water, it becomes susceptible to infection. Sanitation is rule #1."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียม Must (น้ำหมัก) ด้วยเครื่อง",
+        "en": "Prepare Must with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-7 เพื่อละลายน้ำผึ้ง {honey} ผสมสารอาหาร และเติมยีสต์ที่อุณหภูมิ 22°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-7 to dissolve {honey} of honey, mix nutrients, and pitch yeast at 22°C."
+      },
+      "descVariables": {
+        "honey": {
+          "amount": 3000,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/ferment/mead/man_2.jpg",
+      "tips": {
+        "th": "💡 น้ำผึ้งแต่ละชนิดให้กลิ่นรสที่แตกต่างกัน น้ำผึ้งป่า (Wildflower) จะให้รสซับซ้อน น้ำผึ้งดอกลำไยจะหอมหวานเด่นชัด เลือกตามความชอบของคุณได้เลย",
+        "en": "💡 Different honeys yield different flavor profiles. Wildflower honey gives complex notes, while Longan honey offers a distinct sweet aroma. Choose based on your preference."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": false,
+      "title": {
+        "th": "การหมักขั้นต้น (Primary Fermentation)",
+        "en": "Primary Fermentation"
+      },
+      "desc": {
+        "th": "โอนถ่าย Must ลงในถังหมัก ปิดฝาและติดตั้ง Airlock (เติมน้ำหรือวอดก้าใน Airlock) วางไว้ในที่มืดและเย็น (18-22°C) เป็นเวลา 3-4 สัปดาห์จนกว่าฟองอากาศจะหยุดพุ่ง",
+        "en": "Transfer the Must into the fermentation vessel. Seal and install an Airlock (filled with water or vodka). Store in a dark, cool place (18-22°C) for 3-4 weeks until vigorous bubbling stops."
+      },
+      "descVariables": {},
+      "image": "images/ferment/mead/man_3.jpg",
+      "tips": {
+        "th": "💡 ห้ามปิดฝาแน่นสนิทโดยไม่มี Airlock เด็ดขาด! ก๊าซ CO2 ที่เกิดขึ้นมหาศาลในช่วงสัปดาห์แรกอาจทำให้ถังระเบิดได้",
+        "en": "💡 NEVER seal the vessel tightly without an Airlock! The massive amount of CO2 produced in the first week can cause the vessel to explode."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การถ่ายเทแยกตะกอน (Racking)",
+        "en": "Racking (Siphoning off lees)"
+      },
+      "desc": {
+        "th": "เมื่อการหมักขั้นต้นเสร็จสิ้น (ตะกอนยีสต์จมลงก้นถังและน้ำเริ่มใส) ให้ใช้สายยาง Syphon ดูดเฉพาะน้ำมีดที่ใสออกมาใส่ถังหมักใบใหม่ที่ฆ่าเชื้อแล้ว ทิ้งตะกอนก้นถัง (Lees) ไป",
+        "en": "When primary fermentation is complete (yeast sediment settles and liquid begins to clear), use a siphon to transfer the clear mead into a new sterilized vessel, leaving the sediment (lees) behind."
+      },
+      "descVariables": {},
+      "image": "images/ferment/mead/man_4.jpg",
+      "tips": {
+        "th": "💡 การแยกตะกอนออก (Racking) ช่วยป้องกันไม่ให้มีดมีกลิ่นเหม็นอับ (Yeasty off-flavor) จากยีสต์ที่ตายแล้ว และช่วยให้มีดใสขึ้น",
+        "en": "💡 Racking prevents yeasty off-flavors from autolysis (dead yeast breakdown) and helps the mead clear up beautifully."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "การบ่มและบรรจุขวด (Aging & Bottling)",
+        "en": "Aging & Bottling"
+      },
+      "desc": {
+        "th": "ปิดฝาถังใหม่ (อาจใช้ Airlock ต่อหรือปิดฝาสนิทหากมั่นใจว่าการหมักจบสมบูรณ์แล้ว) บ่มทิ้งไว้ในที่เย็นและมืดอย่างน้อย 3-6 เดือน (ยิ่งนานยิ่งดี) จากนั้นบรรจุลงขวดแก้วปิดจุกคอร์ก พร้อมเสิร์ฟหรือเก็บรักษาต่อไป",
+        "en": "Seal the new vessel (use an Airlock or seal tightly if fermentation is 100% complete). Age in a cool, dark place for at least 3-6 months (longer is better). Then bottle in glass wine bottles with corks. Ready to serve or cellar."
+      },
+      "descVariables": {},
+      "image": "images/ferment/mead/man_5.jpg",
+      "tips": {
+        "th": "💡 'ความอดทน' คือส่วนผสมที่สำคัญที่สุดของมีด มีดที่เพิ่งหมักเสร็จมักจะมีรสแอลกอฮอล์ที่รุนแรงและบาดคอ (Hot/Harsh) แต่การบ่ม 1 ปีขึ้นไปจะเปลี่ยนให้มันนุ่มนวล หอมหวาน และซับซ้อนราวกับเวทมนตร์",
+        "en": "💡 'Patience' is the most important ingredient in mead. Freshly fermented mead often tastes 'hot' and harsh, but aging for 1+ years transforms it into a smooth, sweet, and complex elixir."
+      }
+    }
+  ]
+}
