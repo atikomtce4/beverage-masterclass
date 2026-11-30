@@ -118,7 +118,6 @@
       "en": ["High Energy", "Healthy", "Manual Only"]
     }
   },
-
   {
     "id": "lemon_honey_iced_10L",
     "name": {
@@ -204,7 +203,7 @@
       "en": ["Sweet & Sour Refreshing", "Detox", "Minty Aroma"]
     }
   },
-   {
+  {
     "id": "longan_cold_10L",
     "name": {
       "th": "น้ำลำไยเย็น 10 ลิตร",
@@ -221,7 +220,7 @@
       "en": ["Heart Health", "Better Sleep", "Smooth Sweetness"]
     }
   },
-{
+  {
     "id": "mulberry_10L",
     "name": {
       "th": "น้ำมัลเบอร์รี่ 10 ลิตร",
@@ -236,6 +235,92 @@
     "badges": {
       "th": ["ต้านอนุมูลอิสระ", "บำรุงเลือด", "สีม่วงสวย"],
       "en": ["Antioxidant", "Blood Tonic", "Beautiful Purple"]
+    }
+  },
+
+  {
+    "id": "pineapple_juice_10L",
+    "name": {
+      "th": "น้ำสับปะรดสด 10 ลิตร",
+      "en": "Fresh Pineapple Juice 10L"
+    },
+    "image": "images/juice/pineapple_juice/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที",
+      "en": "25 mins"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["ย่อยง่าย", "วิตามินซีสูง", "สดชื่น"],
+      "en": ["Easy Digestion", "High Vitamin C", "Refreshing"]
+    }
+  },
+  {
+    "id": "carrot_orange_juice_10L",
+    "name": {
+      "th": "น้ำแครอทผสมส้ม 10 ลิตร",
+      "en": "Carrot Orange Juice 10L"
+    },
+    "image": "images/juice/carrot_orange/main_1.jpg",
+    "prepTime": {
+      "th": "30 นาที",
+      "en": "30 mins"
+    },
+    "rating": "4.7",
+    "badges": {
+      "th": ["บำรุงสายตา", "ผิวพรรณสดใส", "วิตามินเอสูง"],
+      "en": ["Eye Health", "Glowing Skin", "High Vitamin A"]
+    }
+  },
+  {
+    "id": "pomegranate_juice_10L",
+    "name": {
+      "th": "น้ำทับทิมสด 10 ลิตร",
+      "en": "Fresh Pomegranate Juice 10L"
+    },
+    "image": "images/juice/pomegranate_juice/main_1.jpg",
+    "prepTime": {
+      "th": "35 นาที",
+      "en": "35 mins"
+    },
+    "rating": "4.9",
+    "badges": {
+      "th": ["ต้านอนุมูลอิสระสูง", "บำรุงเลือด", "พรีเมียม"],
+      "en": ["High Antioxidants", "Blood Tonic", "Premium"]
+    }
+  },
+  {
+    "id": "grape_juice_10L",
+    "name": {
+      "th": "น้ำองุ่นสด 10 ลิตร",
+      "en": "Fresh Grape Juice 10L"
+    },
+    "image": "images/juice/grape_juice/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที",
+      "en": "25 mins"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["หวานหอม", "บำรุงหัวใจ", "สารต้านอนุมูลอิสระ"],
+      "en": ["Sweet & Fragrant", "Heart Health", "Antioxidant"]
+    }
+  },
+  {
+    "id": "dragonfruit_juice_10L",
+    "name": {
+      "th": "น้ำแก้วมังกร 10 ลิตร",
+      "en": "Dragon Fruit Juice 10L"
+    },
+    "image": "images/juice/dragonfruit_juice/main_1.jpg",
+    "prepTime": {
+      "th": "20 นาที",
+      "en": "20 mins"
+    },
+    "rating": "4.7",
+    "badges": {
+      "th": ["แคลอรี่ต่ำ", "ไฟเบอร์สูง", "สีสวยธรรมชาติ"],
+      "en": ["Low Calorie", "High Fiber", "Natural Beautiful Color"]
     }
   }
 ]
