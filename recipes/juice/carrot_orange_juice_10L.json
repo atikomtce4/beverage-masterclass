@@ -1,0 +1,430 @@
+{
+  "id": "carrot_orange_juice_10L",
+  "icon": "🥕🍊",
+  "category": "juice",
+  "machineCompatible": true,
+  "description": "น้ำแครอทผสมส้ม 10 ลิตร หวานหอม สดชื่น อุดมไปด้วยวิตามินเอและซีสูง สกัดจากแครอทและส้มสดคุณภาพดี ผสมผสานกันอย่างลงตัวเพื่อสุขภาพผิวพรรณและสายตา",
+  "total_time": 35,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_carrot_orange_juice_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำแครอทผสมส้ม 10 ลิตร",
+    "en": "Carrot Orange Juice 10L"
+  },
+  "images": [
+    "images/juice/carrot_orange/main_1.jpg",
+    "images/juice/carrot_orange/main_2.jpg",
+    "images/juice/carrot_orange/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_carrot_orange",
+  "prepTime": {
+    "th": "20 นาที (เตรียม/คั้น) + 15 นาที (เครื่อง)",
+    "en": "20 mins (prep/juicing) + 15 mins (machine)"
+  },
+  "cookTime": {
+    "th": "35 นาที (รวมเตรียมและเครื่อง)",
+    "en": "35 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "น้ำแครอทผสมส้มสูตรเพื่อสุขภาพ ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 40°C จากนั้นลดอุณหภูมิลงเหลือ 15°C อย่างแม่นยำ ก่อนผสมน้ำแครอทคั้นสดและน้ำส้มคั้นสด เพื่อรักษากลิ่นหอม วิตามินซี และเบต้าแคโรทีนไม่ให้ถูกทำลายจากความร้อน สุดท้ายลดอุณหภูมิเหลือ 10°C พร้อมเสิร์ฟแบบเย็นสดชื่น",
+    "en": "Healthy carrot orange juice made easy with AllDrinks System: Machine prepares water and dissolves sugar at 40°C, then precisely chills to 15°C before adding fresh carrot and orange juice to preserve aroma, Vitamin C, and Beta-carotene from heat damage. Finally, chills to 10°C for a refreshing iced serving."
+  },
+  "benefits": {
+    "th": "แครอทอุดมไปด้วยเบต้าแคโรทีนซึ่งร่างกายเปลี่ยนเป็นวิตามินเอ ช่วยบำรุงสายตาและผิวพรรณให้สดใส ส้มให้วิตามินซีสูงช่วยเสริมสร้างภูมิคุ้มกันและต้านอนุมูลอิสระ",
+    "en": "Carrots are rich in Beta-carotene, which the body converts to Vitamin A, supporting eye health and glowing skin. Oranges provide high Vitamin C to boost immunity and fight free radicals."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดจากส้มอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง ผู้ที่เป็นโรคกระเพาะควรระวัง และไม่ควรดื่มแทนน้ำเปล่าในปริมาณที่มากเกินไปเนื่องจากมีน้ำตาลจากผลไม้",
+    "en": "⚠️ The acidity from oranges may irritate the stomach if consumed on an empty stomach. Those with gastric issues should be cautious. Do not replace plain water entirely due to natural fruit sugars."
+  },
+  "nutrition": {
+    "calories": "45 kcal",
+    "carbs": "11 g",
+    "sugar": "9 g",
+    "protein": "0.5 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 6,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำแครอทคั้นสด (กรองกากออกแล้ว)",
+        "en": "Freshly squeezed carrot juice (fully strained)"
+      },
+      "amount": 2.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำส้มคั้นสด (กรองเมล็ดออกแล้ว)",
+        "en": "Freshly squeezed orange juice (seedless)"
+      },
+      "amount": 1.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับความหวานได้)",
+        "en": "White sugar (adjustable sweetness)"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหวาน)",
+        "en": "Salt (a pinch to enhance sweetness and balance acidity)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (ช่วยรักษาสีและเพิ่มความสดชื่น)",
+        "en": "Fresh lemon juice (preserves color and adds brightness)"
+      },
+      "amount": 30,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 6,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 6,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 40,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 40°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 40°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 40°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาล โดยไม่ทำลายคุณค่าทางอาหาร",
+        "en": "The machine warms water to 40°C, the safest and optimal temperature for dissolving sugar without destroying nutritional value."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 402,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 402,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 40,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 40°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 40°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมน้ำผลไม้)",
+        "en": "Chill to 15°C (Prepare for fruit juices)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมน้ำผลไม้สดที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมและวิตามินไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing fresh fruit juices at lower temperatures best preserves aroma and vitamins)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 4030,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำแครอท น้ำส้ม และน้ำมะนาว",
+        "en": "Add carrot juice, orange juice, and lemon juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมน้ำแครอท น้ำส้ม และน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of carrot juice, orange juice, and lemon juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 4030,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruits."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมเสิร์ฟ",
+        "en": "Chill to 10°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้น้ำแครอทส้มที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing iced carrot orange juice ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำแครอทผสมส้มพร้อมเสิร์ฟ",
+        "en": "Carrot Orange Juice ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำแครอทผสมส้มออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Carrot Orange Juice out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมและคั้นน้ำผลไม้",
+        "en": "Prepare and juice fruits"
+      },
+      "desc": {
+        "th": "ล้างแครอท ปอกเปลือก และหั่นชิ้นเล็กๆ นำไปคั้นน้ำและกรองกากออกให้หมด (ได้น้ำแครอท {carrot_juice}) ล้างส้ม ผ่าซีก คั้นน้ำและกรองเมล็ดออกให้หมด (ได้น้ำส้ม {orange_juice})",
+        "en": "Wash, peel, and chop carrots. Juice and fully strain to remove pulp (yielding {carrot_juice} of carrot juice). Wash oranges, halve, juice, and fully strain to remove seeds (yielding {orange_juice} of orange juice)."
+      },
+      "descVariables": {
+        "carrot_juice": {
+          "amount": 2.5,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "orange_juice": {
+          "amount": 1.5,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/juice/carrot_orange/man_1.jpg",
+      "tips": {
+        "th": "💡 การกรองน้ำแครอทและน้ำส้มให้ใสจะช่วยให้เครื่องดื่มมีเนื้อสัมผัสที่ลื่นคอ ไม่สากลิ้น และดูน่าดื่มมากขึ้น",
+        "en": "💡 Fully straining carrot and orange juice ensures a smooth, non-gritty texture and a more appealing appearance."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานน้ำเชื่อมด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 40°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 40°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 6,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/juice/carrot_orange/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเฝื่อนของแครอทและดึงรสหวานของส้มให้กลมกล่อมขึ้นอย่างเห็นได้ชัด",
+        "en": "💡 A pinch of salt is the secret trick that cuts the earthiness of carrots and enhances the natural sweetness of oranges remarkably."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมน้ำผลไม้สด",
+        "en": "Mix fresh fruit juices"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมน้ำแครอท น้ำส้ม และน้ำมะนาว {lemon} ลงไป (ตาม Machine Step 6) การใส่มะนาวตอนเย็นจะช่วยล็อกความสดชื่นและป้องกันไม่ให้สีคล้ำ",
+        "en": "When the machine chills the mixture to 15°C, add carrot juice, orange juice, and {lemon} of lemon juice (per Machine Step 6). Adding lemon when cool locks in freshness and prevents browning."
+      },
+      "descVariables": {
+        "lemon": {
+          "amount": 30,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/juice/carrot_orange/man_3.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวมีความเป็นกรด (pH ต่ำ) ซึ่งช่วยปรับสมดุลรสชาติให้มีความสดชื่น (Brightness) และช่วยถนอมสีส้มให้สดใสตามธรรมชาติ",
+        "en": "💡 Lemon juice is acidic (low pH), which adds brightness to the flavor profile and helps preserve the vibrant natural orange color."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C พร้อมเสิร์ฟ เมื่อจะเสิร์ฟ: เติมน้ำแข็งลงในแก้ว เทน้ำแครอทผสมส้มลงไป ตกแต่งด้วยแครอทหั่นแท่งเล็กๆ หรือส้มฝานแว่นบางๆ พร้อมเสิร์ฟ!",
+        "en": "The machine will chill the mixture to 10°C, ready to serve. When serving: fill a glass with ice, pour the carrot orange juice over, and garnish with small carrot sticks or a thin orange slice. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/juice/carrot_orange/man_4.jpg",
+      "tips": {
+        "th": "💡 น้ำแครอทผสมส้มที่ผสมแล้วควรดื่มให้หมดภายใน 24-48 ชั่วโมงเพื่อรักษาคุณค่าทางวิตามินสูงสุด เขย่าเบาๆ ก่อนเสิร์ฟหากมีการแยกชั้นเล็กน้อย",
+        "en": "💡 Mixed carrot orange juice should be consumed within 24-48 hours to preserve maximum vitamin value. Shake gently before serving if slight separation occurs."
+      }
+    }
+  ]
+}
