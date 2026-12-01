@@ -1,0 +1,490 @@
+{
+  "id": "virgin_mojito_syrup_10L",
+  "icon": "🍃",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "มะนาวสด + ใบมินต์ + น้ำตาล สกัด 50°C 10 นาที",
+  "total_time": 45,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_virgin_mojito_syrup_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปเวอร์จิ้นโมจิโต้ (มินต์-มะนาว) 10 ลิตร",
+    "en": "10L Virgin Mojito Syrup (Mint-Lime)"
+  },
+  "images": [
+    "images/mocktail/virgin_mojito/main_1.jpg",
+    "images/mocktail/virgin_mojito/main_2.jpg",
+    "images/mocktail/virgin_mojito/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_virgin_mojito",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 30 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 30 mins (machine)"
+  },
+  "cookTime": {
+    "th": "45 นาที (รวมเตรียมและเครื่อง)",
+    "en": "45 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "ไซรัปเวอร์จิ้นโมจิโต้สูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะละลายน้ำตาลที่ 85°C จากนั้นลดอุณหภูมิลงเหลือ 50°C (อุณหภูมิทองคำ) เพื่อสกัดกลิ่นหอมของใบมินต์สดโดยไม่ทำให้ขมหรือสีคล้ำ สุดท้ายลดอุณหภูมิเหลือ 15°C ก่อนผสมน้ำมะนาวสดเพื่อรักษากลิ่นซิตรัสและวิตามินซี ให้รสชาติสดชื่น หอมเย็น พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Virgin Mojito Syrup made easy with AllDrinks System: Machine dissolves sugar at 85°C, then chills to 50°C (the golden temperature) to extract fresh mint aroma without bitterness or browning. Finally, it chills to 15°C before adding fresh lime juice to preserve citrus aroma and Vitamin C, delivering a refreshing, cool flavor ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "ใบมินต์มีเมนทอลช่วยคลายเครียดและสดชื่น มะนาวมีวิตามินซีสูงช่วยเสริมภูมิคุ้มกัน เป็นเครื่องดื่มไร้แอลกอฮอล์ที่สดชื่นและดีต่อสุขภาพ",
+    "en": "Mint contains menthol, which helps relieve stress and refreshes. Lime is high in Vitamin C, boosting immunity. It is a refreshing, non-alcoholic, and healthy beverage."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดจากมะนาวอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง ผู้ที่เป็นโรคกระเพาะควรระวัง",
+    "en": "⚠️ The acidity from lime may irritate the stomach if consumed on an empty stomach. Those with gastric issues should be cautious."
+  },
+  "nutrition": {
+    "calories": "35 kcal",
+    "carbs": "9 g",
+    "sugar": "8 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (สำหรับทำไซรัปฐาน)",
+        "en": "White sugar (for syrup base)"
+      },
+      "amount": 800,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบมินต์สด (ล้างสะอาด และบุบเบาๆ)",
+        "en": "Fresh mint leaves (washed and lightly bruised)"
+      },
+      "amount": 100,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (คั้นและกรองเมล็ดออก)",
+        "en": "Fresh lime juice (strained of seeds)"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความสดชื่น)",
+        "en": "Salt (a pinch to enhance freshness and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8.5,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8.5,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาล",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 802,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 802,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 50°C (เตรียมสกัดมินต์)",
+        "en": "Chill to 50°C (Prepare for mint extraction)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 50°C (อุณหภูมิที่สกัดกลิ่นมินต์ได้หอมสดชื่น โดยไม่ทำให้ขมหรือสีคล้ำ)",
+        "en": "Activate cooling system to chill to 50°C (the optimal temperature to extract fresh mint aroma without bitterness or browning)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 100,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่ใบมินต์สดในตะกร้า",
+        "en": "Add fresh mint leaves in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ใบมินต์สด {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำอุ่น",
+        "en": "System alerts to add {ingredient} of fresh mint leaves (in a fine mesh basket) into the warm water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 100,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดกลิ่นหอมมินต์ (10 นาที)",
+        "en": "Extract Mint Aroma (10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 50°C อย่างแม่นยำเป็นเวลา 10 นาที พร้อมระบบวนน้ำและกวนอย่างเบามือ",
+        "en": "Machine precisely maintains 50°C for 10 mins with gentle circulation and stirring."
+      },
+      "descVariables": {},
+      "outputs_csv": "Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าใบมินต์ออก",
+        "en": "Remove mint basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบมินต์ออก แล้วกด OK",
+        "en": "Time is up. Please remove the mint basket and press OK."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมมะนาว)",
+        "en": "Chill to 15°C (Prepare for lime juice)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมมะนาวที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมและวิตามินซีไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill to 15°C (mixing lime at lower temperatures best preserves its fresh aroma and Vitamin C)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 10,
+      "function": "Add Ingredient",
+      "target_value": 300,
+      "unit": "Gram",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำมะนาวสด",
+        "en": "Add fresh lime juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมน้ำมะนาวสด {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of fresh lime juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 11,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อม",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 12,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปโมจิโต้ที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing mojito syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 13,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปเวอร์จิ้นโมจิโต้พร้อมใช้งาน",
+        "en": "Virgin Mojito Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมใบมินต์และมะนาว",
+        "en": "Prepare mint and lime"
+      },
+      "desc": {
+        "th": "ล้างใบมินต์ให้สะอาดและผึ่งให้แห้งสนิท บุบใบมินต์เบาๆ ด้วยมือหรือไม้พายเพื่อปล่อยน้ำมันหอมระเหย (ห้ามขยี้แรงจนใบช้ำเพราะจะทำให้ขม) คั้นน้ำมะนาวและกรองเมล็ดออกให้หมด",
+        "en": "Wash mint leaves thoroughly and let them dry completely. Gently bruise the mint leaves by hand or with a spatula to release essential oils (do not crush hard, or it will become bitter). Juice the limes and strain out all seeds."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/virgin_mojito/man_1.jpg",
+      "tips": {
+        "th": "💡 การบุบมินต์เบาๆ (Clapping) ดีกว่าการขยี้ (Muddling) อย่างรุนแรง เพราะจะดึงเฉพาะกลิ่นหอมออกมาโดยไม่ดึงความขมจากคลอโรฟิลล์",
+        "en": "💡 Gently clapping the mint is better than aggressive muddling, as it releases the aromatic oils without extracting bitter chlorophyll."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "สกัดด้วยเครื่อง AllDrinks",
+        "en": "Extract with AllDrinks System"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-8 เพื่อละลายน้ำตาลและสกัดกลิ่นมินต์ {mint} ที่อุณหภูมิ 50°C เป็นเวลา 10 นาที",
+        "en": "Use the AllDrinks System following Machine Steps 1-8 to dissolve sugar and extract the aroma of {mint} of mint at 50°C for 10 minutes."
+      },
+      "descVariables": {
+        "mint": {
+          "amount": 100,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/virgin_mojito/man_2.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 50°C คือจุดสมดุลที่ช่วยให้กลิ่นมินต์หอมฟุ้ง โดยไม่ทำให้สีเปลี่ยนเป็นน้ำตาลหรือรสชาติเฝื่อนเหมือนการต้มเดือด",
+        "en": "💡 50°C is the balanced temperature that makes the mint aroma bloom, without turning the color brown or making the taste astringent like a rolling boil."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมน้ำมะนาวสด",
+        "en": "Add fresh lime juice"
+      },
+      "desc": {
+        "th": "หลังจากเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมน้ำมะนาวสด {lime} ลงไป (ตาม Machine Step 10) การใส่มะนาวตอนเย็นจะช่วยล็อกความสดชื่นและป้องกันไม่ให้ขม",
+        "en": "After the machine chills the mixture to 15°C, add {lime} of fresh lime juice (per Machine Step 10). Adding lime when cool locks in freshness and prevents bitterness."
+      },
+      "descVariables": {
+        "lime": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/virgin_mojito/man_3.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวมีความเป็นกรด (pH ต่ำ) ซึ่งช่วยปรับสมดุลรสชาติให้มีความสดชื่น (Brightness) และช่วยถนอมสีเขียวของมินต์ให้สดใส",
+        "en": "💡 Lime juice is acidic (low pH), which adds brightness to the flavor profile and helps preserve the vibrant green hue of the mint."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปโมจิโต้ประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยยอดมินต์สดและมะนาวฝาน พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of mojito syrup (per glass), then top up with cold soda water. Stir gently, garnish with a fresh mint sprig and a lime slice. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/virgin_mojito/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย",
+        "en": "💡 This syrup can be stored in the fridge for 5-7 days. Shake gently before use if slight separation occurs."
+      }
+    }
+  ]
+}
