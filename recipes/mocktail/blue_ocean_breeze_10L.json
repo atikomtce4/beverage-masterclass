@@ -1,0 +1,410 @@
+{
+  "id": "blue_ocean_breeze_10L",
+  "icon": "🌊",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "น้ำมะนาวสด + น้ำตาล + สี/กลิ่นบลูเคอราเซา (หรืออัญชันเข้มข้น) สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 40,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_blue_ocean_breeze_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปบลูโอเชี่ยน (สไตล์ Blue Lagoon) 10 ลิตร",
+    "en": "10L Blue Ocean Breeze Syrup (Blue Lagoon Style)"
+  },
+  "images": [
+    "images/mocktail/blue_ocean_breeze/main_1.jpg",
+    "images/mocktail/blue_ocean_breeze/main_2.jpg",
+    "images/mocktail/blue_ocean_breeze/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_blue_ocean",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 25 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "ไซรัปบลูโอเชี่ยนสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสมน้ำมะนาวสดและสี/กลิ่นบลูเคอราเซา (หรือสารสกัดอัญชันเข้มข้น) เพื่อรักษากลิ่นซิตรัสและความสดใสของสีฟ้า ไม่ให้เสื่อมสภาพจากความร้อน ได้รสชาติหวานอมเปรี้ยว สดชื่น เย็นฉ่ำ พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Blue Ocean Breeze Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding fresh lemon juice and blue curaçao flavor/color (or concentrated butterfly pea extract). This preserves the citrus aroma and vibrant blue hue from heat degradation, delivering a sweet-tart, refreshing flavor ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "เป็นเครื่องดื่มไร้แอลกอฮอล์ที่สดชื่น ดับกระหายได้ดี มะนาวมีวิตามินซีช่วยเสริมภูมิคุ้มกัน เหมาะสำหรับการจัดเลี้ยงและคาเฟ่ที่ต้องการเครื่องดื่มสีสันสวยงาม",
+    "en": "A refreshing, non-alcoholic beverage that quenches thirst perfectly. Lemon provides Vitamin C to boost immunity, ideal for catering and cafes seeking visually stunning drinks."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดจากมะนาวอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง หากใช้สีผสมอาหาร ควรเลือกเกรดที่ใช้ในอาหาร (Food Grade) เท่านั้น",
+    "en": "⚠️ The acidity from lemon may irritate the stomach if consumed on an empty stomach. If using food coloring, ensure it is Food Grade only."
+  },
+  "nutrition": {
+    "calories": "30 kcal",
+    "carbs": "8 g",
+    "sugar": "7 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (สำหรับทำไซรัปฐาน)",
+        "en": "White sugar (for syrup base)"
+      },
+      "amount": 600,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความสดชื่น)",
+        "en": "Salt (a pinch to enhance freshness and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (คั้นและกรองเมล็ดออก)",
+        "en": "Fresh lemon juice (strained of seeds)"
+      },
+      "amount": 100,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "กลิ่นและสีบลูเคอราเซา (หรือสารสกัดอัญชันเข้มข้น)",
+        "en": "Blue curaçao flavor & color (or concentrated butterfly pea extract)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8.5,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8.5,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 602,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 602,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมมะนาวและสี)",
+        "en": "Chill to 15°C (Prepare for lemon and color)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมมะนาวและสีที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมและความสดใสของสีไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill to 15°C (mixing lemon and color at lower temperatures best preserves fresh aroma and vibrant hue)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 150,
+      "unit": "Gram",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำมะนาวและสี/กลิ่นบลูโอเชี่ยน",
+        "en": "Add lemon juice and blue ocean flavor/color"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมน้ำมะนาวและสี/กลิ่นบลูโอเชี่ยนรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of lemon juice and blue ocean flavor/color, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติและสีกระจายตัวอย่างสม่ำเสมอ",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to ensure flavor and color are evenly distributed."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปที่เย็นสดชื่นและพร้อมใช้งานที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปบลูโอเชี่ยนพร้อมใช้งาน",
+        "en": "Blue Ocean Breeze Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำมะนาวและสี/กลิ่น",
+        "en": "Prepare lemon juice and blue flavor/color"
+      },
+      "desc": {
+        "th": "คั้นน้ำมะนาวสดและกรองเมล็ดออกให้หมด เตรียมกลิ่นและสีบลูเคอราเซา (หรือสารสกัดอัญชันเข้มข้น) ให้พร้อมในถ้วยตวง",
+        "en": "Juice fresh lemons and strain out all seeds. Prepare the blue curaçao flavor/color (or concentrated butterfly pea extract) in a measuring cup."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/blue_ocean_breeze/man_1.jpg",
+      "tips": {
+        "th": "💡 หากต้องการสีฟ้าธรรมชาติ 100% ให้ใช้ 'สารสกัดอัญชันเข้มข้น' แทนสีผสมอาหาร ซึ่งจะปลอดภัยและให้สีฟ้าสวยเมื่อมีความเป็นกรดจากมะนาว",
+        "en": "💡 For 100% natural blue color, use 'concentrated butterfly pea extract' instead of artificial food coloring. It yields a beautiful blue hue when balanced with lemon's acidity."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8.5,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 600,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/blue_ocean_breeze/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเปรี้ยวแหลม และดึงความสดชื่นของไซรัปให้โดดเด่นขึ้น",
+        "en": "💡 A pinch of salt is the secret trick that cuts sharp tartness and enhances the refreshing profile of the syrup."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมมะนาวและสี/กลิ่นบลูโอเชี่ยน",
+        "en": "Mix lemon and blue ocean flavor/color"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมน้ำมะนาวและสี/กลิ่นบลูโอเชี่ยน {blue_mix} ลงไป (ตาม Machine Step 6) การใส่วัตถุดิบเหล่านี้ตอนเย็นจะช่วยรักษากลิ่นและสีให้สดใส",
+        "en": "When the machine chills the mixture to 15°C, add {blue_mix} of lemon juice and blue flavor/color (per Machine Step 6). Adding these when cool preserves aroma and vibrant color."
+      },
+      "descVariables": {
+        "blue_mix": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/blue_ocean_breeze/man_3.jpg",
+      "tips": {
+        "th": "💡 การผสมที่อุณหภูมิต่ำป้องกันไม่ให้กลิ่นซิตรัสระเหยหาย และป้องกันสีฟ้าเปลี่ยนเป็นสีม่วงคล้ำหรือซีดจาง",
+        "en": "💡 Mixing at low temperatures prevents citrus aroma from evaporating and stops the blue color from turning dull purple or fading."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปบลูโอเชี่ยนประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยมะนาวฝานแว่นหรือใบมินต์ พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of blue ocean syrup (per glass), then top up with cold soda water. Stir gently, garnish with a lemon slice or mint sprig. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/blue_ocean_breeze/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 7-10 วัน เนื่องจากมีความเป็นกรดและน้ำตาลสูง ช่วยถนอมอาหารตามธรรมชาติ เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้น",
+        "en": "💡 This syrup can be stored in the fridge for 7-10 days due to its natural acidity and high sugar content, which act as preservatives. Shake gently before use if slight separation occurs."
+      }
+    }
+  ]
+}
