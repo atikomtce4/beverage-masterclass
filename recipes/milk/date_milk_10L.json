@@ -1,0 +1,418 @@
+{
+  "id": "date_milk_10L",
+  "icon": "🌴",
+  "category": "milk",
+  "machineCompatible": true,
+  "description": "นมอินทผาลัมโฮมเมด 10 ลิตร สกัดด้วยเครื่องอัตโนมัติ ผสมผสานความหวานธรรมชาติจากอินทผาลัมแท้ 100% หอมมัน บำรุงกำลัง ให้พลังงานทันที อุดมด้วยไฟเบอร์ โพแทสเซียม และแร่ธาตุสำคัญ",
+  "total_time": 45,
+  "target_temp": 80,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_date_milk_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "นมอินทผาลัมผสมนมสด 10 ลิตร",
+    "en": "10L Date & Milk Blend"
+  },
+  "images": [
+    "images/milk/date_milk/main_1.jpg",
+    "images/milk/date_milk/main_2.jpg",
+    "images/milk/date_milk/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_date",
+  "prepTime": {
+    "th": "10 นาที (เตรียมอินทผาลัม) + 35 นาที (เครื่อง)",
+    "en": "10 mins (prep dates) + 35 mins (machine)"
+  },
+  "cookTime": {
+    "th": "45 นาที (รวมเตรียมและเครื่อง)",
+    "en": "45 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "นมอินทผาลัมโฮมเมดสูตรเข้มข้น ทำง่ายด้วยเครื่อง AllDrinks System: เอาเม็ดอินทผาลัมออก แช่น้ำอุ่นให้นุ่ม ปั่นกับน้ำสะอาด เครื่องจะต้มและสกัดที่อุณหภูมิ 80°C เพื่อคงคุณค่าสารอาหาร เติมน้ำตาลกรวดเล็กน้อยและเกลือ กรองให้เนียน แล้วแช่เย็น พร้อมเสิร์ฟ!",
+    "en": "Rich homemade date milk made easy with AllDrinks System: pit dates, soak in warm water until soft, blend with clean water, machine boils and extracts at 80°C to preserve nutrients, adds a little rock sugar and salt, filters, then chills. Ready to serve!"
+  },
+  "benefits": {
+    "th": "อุดมไปด้วยพลังงานทันทีจากน้ำตาลธรรมชาติ ไฟเบอร์สูงช่วยระบบขับถ่าย โพแทสเซียมและแมกนีเซียมช่วยบำรุงหัวใจและระบบประสาท เหมาะสำหรับเป็นเครื่องดื่มฟื้นพลังหลังออกกำลังกายหรือช่วงถือศีลอด",
+    "en": "Provides instant energy from natural sugars, high fiber for digestion, potassium and magnesium for heart and nervous system health. Perfect as a recovery drink after exercise or during fasting."
+  },
+  "warnings": {
+    "th": "⚠️ อินทผาลัมมีน้ำตาลธรรมชาติสูง ผู้ป่วยโรคเบาหวานควรดื่มในปริมาณที่เหมาะสมและปรึกษาแพทย์ ผู้ที่แพ้ซัลไฟต์ (Sulfites) ควรตรวจสอบฉลากอินทผาลัมก่อนใช้",
+    "en": "⚠️ Dates are high in natural sugars. Diabetics should consume in moderation and consult a doctor. Those allergic to sulfites should check the date label before use."
+  },
+  "nutrition": {
+    "calories": "85 kcal",
+    "carbs": "18 g",
+    "sugar": "14 g",
+    "protein": "1 g"
+  },
+  "ingredients": [
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับปั่น)", "en": "Clean water (for blending)" },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำสะอาดหรือนมสด (สำหรับต้มในเครื่อง)", "en": "Clean water or fresh milk (for machine boiling)" },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "อินทผาลัมแห้ง (เอาเม็ดออกแล้ว)", "en": "Dried dates (pitted)" },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำตาลกรวด (ปรับลดได้ตามความหวานของอินทผาลัม)", "en": "Rock sugar (adjustable based on date sweetness)" },
+      "amount": 100,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เกลือป่น", "en": "Salt" },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "กลิ่นวานิลลาหรือผงอบเชย (ไม่บังคับ)", "en": "Vanilla extract or cinnamon powder (optional)" },
+      "amount": 5,
+      "unit": "Milliliter",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เตรียมอินทผาลัม (เอาเม็ดออกและปั่น)",
+        "en": "Prepare dates (pit and blend)"
+      },
+      "desc": {
+        "th": "✅ กรุณาเตรียมอินทผาลัม: เอาเม็ดออกให้หมด แช่น้ำอุ่น 30 นาทีให้นุ่ม แล้วปั่นกับน้ำสะอาด {water_blend} จนละเอียดเป็นเนื้อครีม เมื่อได้นมอินทผาลัมดิบแล้ว ให้เทลงในหม้อต้มของเครื่อง แล้วกด OK",
+        "en": "✅ Please prepare dates: remove all pits, soak in warm water for 30 mins to soften, then blend with {water_blend} of clean water until smooth like a cream. Pour the raw date milk into the machine tank, then press OK."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 2,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำสะอาดหรือนมสดสำหรับต้ม",
+        "en": "Fill clean water or fresh milk for boiling"
+      },
+      "desc": {
+        "th": "เครื่องจะเติมน้ำสะอาดหรือนมสด {liquid_base} ลงในหม้อต้ม เพื่อรวมกับนมอินทผาลัมที่เตรียมไว้",
+        "en": "Machine fills {liquid_base} of clean water or fresh milk into the tank, combining with prepared date milk."
+      },
+      "descVariables": {
+        "liquid_base": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 3,
+      "function": "Heat Water",
+      "target_value": 100,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มส่วนผสมให้เดือด (100°C)",
+        "en": "Boil mixture (100°C)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มส่วนผสมให้เดือดจัด เพื่อฆ่าเชื้อและสลายใยอินทผาลัมให้เนียนละเอียด",
+        "en": "Machine boils the mixture to sterilize and completely break down date fibers for smoothness."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 4,
+      "function": "Chill",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 80°C",
+        "en": "Cool down to 80°C"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิจาก 100°C ลงเหลือ 80°C อย่างแม่นยำ (ป้องกันไม่ให้นมสดไหม้ติดก้นหม้อและรักษาสารอาหาร)",
+        "en": "The machine precisely cools from 100°C to 80°C (prevents fresh milk from scorching and preserves nutrients)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวด เกลือ และวานิลลา",
+        "en": "Add rock sugar, salt, and vanilla"
+      },
+      "desc": {
+        "th": "ระบบจะเติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และวานิลลา {vanilla} (ถ้าใช้) ลงไป พร้อมเปิดระบบกวนจนละลายหมด",
+        "en": "System adds {rock_sugar} of rock sugar, {salt_amount} of salt, and {vanilla} of vanilla (if using), activating stirring until fully dissolved."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 100, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "vanilla": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "outputs_csv": "Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดคุณค่าสารอาหาร (80°C, 10 นาที)",
+        "en": "Extract nutrients (80°C, 10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิ 80°C และกวนเป็นระยะเป็นเวลา 10 นาที เพื่อสกัดรสชาติหวานมันและสารอาหารจากอินทผาลัมอย่างสมบูรณ์แบบ",
+        "en": "Machine maintains 80°C and stirs periodically for 10 mins to perfectly extract the sweet, creamy flavor and nutrients from dates."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 7,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองเศษเปลือกและใยอินทผาลัมออก",
+        "en": "Filter out date skins and fibers"
+      },
+      "desc": {
+        "th": "ระบบจะกรองผ่านตะแกรงละเอียด เพื่อกำจัดเศษเปลือกและใยอินทผาลัมที่อาจหลงเหลือ ให้ได้นมที่เนียนลื่น",
+        "en": "System filters through fine mesh to remove any leftover date skins and fibers, yielding smooth milk."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมอินทผาลัมเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ",
+        "en": "Machine cools date milk to 4°C, ready to serve ice-cold."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "นมอินทผาลัมพร้อมเสิร์ฟ",
+        "en": "Date milk ready to serve"
+      },
+      "desc": {
+        "th": "✅ นมอินทผาลัม 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Date milk at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนนมอินทผาลัมออกสู่ภาชนะ",
+        "en": "Transfer date milk to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายนมอินทผาลัมออกจากหม้อต้ม กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring date milk out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เอาเม็ดออกและแช่อินทผาลัม",
+        "en": "Pit and soak dates"
+      },
+      "desc": {
+        "th": "นำอินทผาลัมแห้ง {date_amount} เอาเม็ดออกให้หมด (หรือใช้แบบเอาเม็ดออกแล้ว) แช่ในน้ำอุ่นประมาณ 30 นาที เพื่อให้เนื้ออินทผาลัมนุ่มและปั่นได้ละเอียด",
+        "en": "Take {date_amount} of dried dates, remove all pits (or use pre-pitted), and soak in warm water for about 30 mins to soften the flesh for smooth blending."
+      },
+      "descVariables": {
+        "date_amount": { "amount": 1000, "unit": "Gram", "scalable": true }
+      },
+      "image": "images/milk/date_milk/man_1.jpg",
+      "tips": {
+        "th": "💡 การแช่น้ำอุ่นช่วยประหยัดเวลาปั่นและทำให้ได้นมที่เนียนละเอียดโดยไม่เหลือก้อนเนื้ออินทผาลัมแข็งๆ",
+        "en": "💡 Soaking in warm water saves blending time and ensures a smooth milk without hard date chunks."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ปั่นอินทผาลัมกับน้ำสะอาด",
+        "en": "Blend dates with water"
+      },
+      "desc": {
+        "th": "นำอินทผาลัมที่แช่นุ่มแล้วไปปั่นกับน้ำสะอาด {water_blend} ด้วยความเร็วสูงจนละเอียดเป็นเนื้อครีมสีน้ำตาลอ่อน",
+        "en": "Blend the softened dates with {water_blend} of clean water on high speed until it becomes a smooth, light-brown cream."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/date_milk/man_2.jpg",
+      "tips": {
+        "th": "💡 หากต้องการความครีมมี่มากขึ้น สามารถใช้นมสดหรือนมพืชแทนน้ำสะอาดในขั้นตอนนี้ได้",
+        "en": "💡 For extra creaminess, you can substitute clean water with fresh milk or plant milk in this step."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ต้มและสกัดที่อุณหภูมิเหมาะสม",
+        "en": "Boil and extract at proper temperature"
+      },
+      "desc": {
+        "th": "เทส่วนผสมที่ปั่นแล้วและน้ำสะอาด/นมสด {liquid_base} ลงในหม้อใหญ่ ต้มให้เดือด (100°C) แล้วลดไฟลง รอให้อุณหภูมิลดเหลือ 80°C แช่สกัด 10 นาที คนเบาๆ เป็นระยะ",
+        "en": "Pour the blended mixture and {liquid_base} of clean water/milk into a large pot. Boil to 100°C, then reduce heat. Wait until temperature drops to 80°C. Steep for 10 mins, stirring gently occasionally."
+      },
+      "descVariables": {
+        "liquid_base": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/date_milk/man_3.jpg",
+      "tips": {
+        "th": "💡 การควบคุมอุณหภูมิที่ 80°C ช่วยป้องกันไม่ให้นมสดไหม้ติดก้นหม้อ (Scorching) และรักษาสารอาหารจากอินทผาลัมไว้ได้เต็มที่",
+        "en": "💡 Controlling the temperature at 80°C prevents fresh milk from scorching and fully preserves date nutrients."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ปรุงรสและกรอง",
+        "en": "Season and strain"
+      },
+      "desc": {
+        "th": "เติมน้ำตาลกรวด {rock_sugar} (ปรับลดได้หากอินทผาลัมหวานมาก), เกลือ {salt_amount} และวานิลลา {vanilla} คนจนละลาย กรองผ่านผ้าขาวบางหรือกระชอนตาถี่เพื่อกำจัดเศษเปลือก",
+        "en": "Add {rock_sugar} of rock sugar (reduce if dates are very sweet), {salt_amount} of salt, and {vanilla} of vanilla, stir until dissolved. Strain through cheesecloth or fine mesh sieve to remove date skins."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 100, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "vanilla": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "image": "images/milk/date_milk/man_4.jpg",
+      "tips": {
+        "th": "💡 เกลือเพียงเล็กน้อยจะช่วยตัดรสและทำให้ความหวานของอินทผาลัมกลมกล่อมโดดเด่นยิ่งขึ้น",
+        "en": "💡 A pinch of salt enhances the natural sweetness of dates, making the flavor more well-rounded."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "ทิ้งให้เย็นที่อุณหภูมิห้องก่อน แล้วนำเข้าตู้เย็นอย่างน้อย 1-2 ชั่วโมง เสิร์ฟเย็นจัด เขย่าก่อนเสิร์ฟเพราะนมอาจมีการแยกชั้นของเนื้ออินทผาลัม",
+        "en": "Cool to room temperature, then refrigerate for at least 1-2 hours. Serve ice-cold. Shake before serving as the milk may separate slightly."
+      },
+      "descVariables": {},
+      "image": "images/milk/date_milk/man_5.jpg",
+      "tips": {
+        "th": "💡 นมอินทผาลัมโฮมเมดสามารถเก็บในตู้เย็นได้นาน 3-4 วัน เขย่าก่อนดื่มทุกครั้งเพื่อให้ส่วนผสมเข้ากัน",
+        "en": "💡 Homemade date milk can be stored in the fridge for 3-4 days. Shake well before each use to recombine."
+      }
+    }
+  ]
+}
