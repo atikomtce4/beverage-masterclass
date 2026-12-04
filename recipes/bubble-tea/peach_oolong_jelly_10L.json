@@ -1,0 +1,376 @@
+{
+  "id": "peach_oolong_jelly_10L",
+  "icon": "🍑",
+  "category": "bubble-tea",
+  "machineCompatible": true,
+  "description": "ใบชาอู่หลง 60g + พีชเพียวเร่ 1kg + น้ำตาล 300g สกัดชา 90°C 5 นาที",
+  "total_time": 60,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_peach_oolong_jelly_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชาพีชอู่หลงคริสตัลเยลลี่ 10 ลิตร",
+    "en": "10L Peach Oolong Tea with Crystal Jelly"
+  },
+  "images": [
+    "images/bubble-tea/peach_oolong_jelly/main_1.jpg",
+    "images/bubble-tea/peach_oolong_jelly/main_2.jpg",
+    "images/bubble-tea/peach_oolong_jelly/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_peach_oolong_jelly",
+  "prepTime": {
+    "th": "20 นาที (เตรียมเยลลี่) + 40 นาที (เครื่อง)",
+    "en": "20 mins (prep jelly) + 40 mins (machine)"
+  },
+  "cookTime": {
+    "th": "60 นาที (รวมเตรียมและเครื่อง)",
+    "en": "60 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "สัมผัสความสดชื่นหอมหวานของ ชาพีชอู่หลงคริสตัลเยลลี่สูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ใบชาอู่หลงคุณภาพสูง 60 กรัม สกัดที่ 90°C เป็นเวลา 5 นาที เพื่อดึงกลิ่นหอมโดยไม่ขม จากนั้นผสมกับพีชเพียวเร่แท้ 1 กิโลกรัม และน้ำตาล 300 กรัม ที่อุณหภูมิ 80°C เพื่อให้รสชาติกลมกล่อม เข้ากันได้อย่างลงตัวกับคริสตัลเยลลี่ (Konjac Jelly) ที่ให้เนื้อสัมผัสกรุบกรอบ สดชื่น คล่องคอ",
+    "en": "Experience the refreshing, sweet, and aromatic taste of our Premium Peach Oolong Tea with Crystal Jelly in a 10-liter batch. This recipe uses 60g of high-quality oolong tea leaves, extracted at 90°C for 5 mins to bring out the aroma without bitterness. It is then blended with 1kg of real peach puree and 300g of sugar at 80°C for a perfectly balanced flavor, paired beautifully with crunchy, refreshing Konjac Crystal Jelly."
+  },
+  "benefits": {
+    "th": "ชาอู่หลงมีสารโพลีฟีนอลช่วยเร่งการเผาผลาญ พีชอุดมไปด้วยวิตามินซีและไฟเบอร์ คริสตัลเยลลี่ให้แคลอรี่ต่ำและไฟเบอร์สูง ช่วยระบบขับถ่าย ดื่มแล้วสดชื่น ไม่หนักท้อง",
+    "en": "Oolong tea contains polyphenols that help boost metabolism. Peaches are rich in Vitamin C and fiber. Crystal jelly is low in calories and high in fiber, aiding digestion. A refreshing, light beverage."
+  },
+  "warnings": {
+    "th": "⚠️ มีปริมาณน้ำตาล ผู้ที่ควบคุมน้ำหนักหรือเป็นโรคเบาหวานควรปรับลดปริมาณน้ำตาลลง คริสตัลเยลลี่มีความลื่น ควรเคี้ยวให้ละเอียดก่อนกลืน โดยเฉพาะในเด็กเล็ก",
+    "en": "⚠️ Contains sugar. Those managing weight or with diabetes should reduce sugar. Crystal jelly is slippery; chew thoroughly before swallowing, especially for young children."
+  },
+  "nutrition": {
+    "calories": "45 kcal",
+    "carbs": "11 g",
+    "sugar": "9 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8.5,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบชาอู่หลงคุณภาพดี",
+        "en": "High-quality oolong tea leaves"
+      },
+      "amount": 60,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "พีชเพียวเร่แท้ หรือ ไซรัปพีชเข้มข้น",
+        "en": "Real peach puree or concentrated peach syrup"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+        "en": "Sugar (adjustable to taste)"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "คริสตัลเยลลี่ (Konjac Jelly) สำหรับใส่ท็อปปิ้ง",
+        "en": "Crystal Konjac Jelly (for topping)"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8.5,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8.5,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 30,
+      "duration_unit": "minute",
+      "timeout": 60,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 90°C (สำหรับสกัดชาอู่หลง)",
+        "en": "Warm water to 90°C (for oolong tea extraction)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 90°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงกลิ่นหอมของชาอู่หลงโดยไม่ทำให้ขม",
+        "en": "The machine will warm water to 90°C, the optimal temperature to extract oolong tea aroma without making it bitter."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 60,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่ใบชาอู่หลงในตะกร้า",
+        "en": "Add oolong tea leaves in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ใบชาอู่หลง {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of oolong tea leaves (in a fine mesh basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 60,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดกลิ่นและรสชาติชา (5 นาที)",
+        "en": "Extract tea aroma and flavor (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 90°C อย่างแม่นยำเป็นเวลา 5 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+        "en": "Machine precisely maintains 90°C for 5 mins with gentle circulation and stirring."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าใบชาออก",
+        "en": "Remove tea basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบชาออกทันที แล้วกด OK (การแช่นานเกินไปจะทำให้ชาขม)",
+        "en": "Time is up. Please remove the tea basket immediately and press OK (over-steeping will make the tea bitter)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1300,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมพีชเพียวเร่และน้ำตาล",
+        "en": "Add peach puree and sugar"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่พีชเพียวเร่และน้ำตาลรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of peach puree and sugar, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+        "en": "Mix until smooth (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 80°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้รสชาติกลมกล่อม",
+        "en": "Machine lowers temperature to 80°C and stirs continuously for 3 mins to ensure flavors blend smoothly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชาพีชที่เย็นสดชื่น พร้อมผสมเยลลี่",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the peach tea is refreshingly cold and ready to be served with jelly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชาพีชอู่หลงพร้อมใช้งาน",
+        "en": "Peach Oolong Tea ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชาออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมคริสตัลเยลลี่ (Konjac Jelly)",
+        "en": "Prepare Crystal Konjac Jelly"
+      },
+      "desc": {
+        "th": "หากใช้เยลลี่คอนยัคแบบก้อนหรือเส้น ให้นำมาล้างน้ำสะอาด 2-3 รอบเพื่อล้างกลิ่นและเมือกออก แล้วแช่ในน้ำเชื่อมบางๆ หรือเก็บในตู้เย็นเพื่อให้เนื้อเยลลี่แน่นและกรุบกรอบ",
+        "en": "If using konjac jelly cubes or strips, rinse thoroughly 2-3 times to remove any odor and slime. Soak in a light syrup or refrigerate to make the jelly firm and crunchy."
+      },
+      "descVariables": {},
+      "image": "images/bubble-tea/peach_oolong_jelly/man_1.jpg",
+      "tips": {
+        "th": "💡 คริสตัลเยลลี่ (Konjac) ให้ความรู้สึก 'กรุบกรอบ' (Crunchy) ที่แตกต่างจากไข่มุกหรือวุ้นทั่วไป แคลอรี่ต่ำมาก และเป็นมิตรกับสายสุขภาพ",
+        "en": "💡 Crystal Konjac Jelly provides a unique 'crunchy' texture, different from pearls or regular agar. It is very low in calories and health-friendly."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมชาพีชด้วยเครื่อง",
+        "en": "Prepare peach tea with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-9 เพื่อสกัดชาอู่หลง {tea} ที่ 90°C เป็นเวลา 5 นาที จากนั้นเติมพีชเพียวเร่และน้ำตาล แล้วลดอุณหภูมิเหลือ 10°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-9 to extract {tea} of oolong tea at 90°C for 5 mins, then add peach puree and sugar, and chill to 10°C."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 60,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/bubble-tea/peach_oolong_jelly/man_2.jpg",
+      "tips": {
+        "th": "💡 การใช้พีชเพียวเร่แท้แทนไซรัปกลิ่นสังเคราะห์ จะให้รสสัมผัสที่กลมกล่อมและกลิ่นหอมธรรมชาติที่ดึงดูดลูกค้าได้ดีกว่า",
+        "en": "💡 Using real peach puree instead of artificial flavored syrup provides a smoother texture and a natural aroma that better attracts customers."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": false,
+      "title": {
+        "th": "การประกอบแก้วและเสิร์ฟ",
+        "en": "Cup assembly and serving"
+      },
+      "desc": {
+        "th": "ตักคริสตัลเยลลี่ประมาณ 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาพีชอู่หลงที่เตรียมไว้ตามลงไปจนเต็มแก้ว ปิดฝาและเสิร์ฟทันที",
+        "en": "Scoop about 50-80g of crystal jelly into the bottom of the cup. Fill the cup with ice. Pour the prepared peach oolong tea over the ice until full. Seal and serve immediately."
+      },
+      "descVariables": {},
+      "image": "images/bubble-tea/peach_oolong_jelly/man_3.jpg",
+      "tips": {
+        "th": "💡 สามารถตกแต่งหน้าแก้วด้วยชิ้นพีชสดหรือใบมินต์เล็กน้อย เพื่อเพิ่มมูลค่าและความสวยงามให้กับเครื่องดื่ม",
+        "en": "💡 You can garnish the top with fresh peach slices or a mint sprig to add value and visual appeal to the drink."
+      }
+    }
+  ]
+}
