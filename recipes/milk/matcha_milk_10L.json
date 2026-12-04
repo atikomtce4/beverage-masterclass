@@ -1,0 +1,389 @@
+{
+  "id": "matcha_milk_10L",
+  "icon": "🍵",
+  "category": "milk",
+  "machineCompatible": true,
+  "description": "นมมัทฉะเกรดพรีเมียม 10 ลิตร สกัดด้วยเครื่องอัตโนมัติ ควบคุมอุณหภูมิที่ 80°C อย่างแม่นยำ ป้องกันความขมไหม้และรักษาสารต้านอนุมูลอิสระ (EGCG) ไว้ได้สูงสุด ให้รสชาติหอมมัน กลมกล่อม สีสวยธรรมชาติ",
+  "total_time": 35,
+  "target_temp": 80,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_matcha_milk_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "นมมัทฉะเกรดพรีเมียม 10 ลิตร",
+    "en": "10L Premium Matcha Milk"
+  },
+  "images": [
+    "images/milk/matcha_milk/main_1.jpg",
+    "images/milk/matcha_milk/main_2.jpg",
+    "images/milk/matcha_milk/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_matcha",
+  "prepTime": {
+    "th": "10 นาที (เตรียมมัทฉะ) + 25 นาที (เครื่อง)",
+    "en": "10 mins (prep matcha) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "35 นาที (รวมเตรียมและเครื่อง)",
+    "en": "35 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "นมมัทฉะโฮมเมดสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เตรียมมัทฉะให้ละลายเป็นเนื้อเดียวกัน (Slurry) เครื่องจะอุ่นนมฐานที่ 80°C (ไม่ต้มเดือดเพื่อรักษาคุณภาพ) จากนั้นผสมมัทฉะ น้ำตาล และเกลือ กวนให้เข้ากัน กรองให้เนียนละเอียด แล้วแช่เย็น พร้อมเสิร์ฟ!",
+    "en": "Premium homemade matcha milk made easy with AllDrinks System: prepare matcha slurry, machine heats milk base to 80°C (no boiling to preserve quality), then mixes matcha, sugar, and salt, stirs smoothly, filters, and chills. Ready to serve!"
+  },
+  "benefits": {
+    "th": "อุดมไปด้วยสารต้านอนุมูลอิสระ (EGCG) สูง ช่วยกระตุ้นการเผาผลาญ บำรุงสมอง ให้พลังงานที่ sustained release (ไม่กระแทกเหมือนกาแฟ) และช่วยผ่อนคลายจากความเครียด",
+    "en": "High in antioxidants (EGCG), boosts metabolism, supports brain health, provides sustained energy release (no crash like coffee), and promotes relaxation."
+  },
+  "warnings": {
+    "th": "⚠️ มัทฉะมีคาเฟอีน ผู้ที่ไวต่อคาเฟอีนหรือหญิงตั้งครรภ์ควรดื่มในปริมาณที่เหมาะสม ห้ามต้มนมมัทฉะให้เดือดจัด (100°C) เพราะจะทำให้ขมไหม้และสูญเสียสารอาหารสำคัญ",
+    "en": "⚠️ Matcha contains caffeine. Those sensitive to caffeine or pregnant women should consume in moderation. Never boil matcha milk to 100°C as it causes bitterness and destroys key nutrients."
+  },
+  "nutrition": {
+    "calories": "45 kcal",
+    "carbs": "8 g",
+    "sugar": "6 g",
+    "protein": "2 g"
+  },
+  "ingredients": [
+    {
+      "name": { "th": "นมสดหรือนมพืช (เช่น นมโอ๊ต/นมอัลมอนด์)", "en": "Fresh milk or plant milk (e.g., oat/almond milk)" },
+      "amount": 9,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำอุ่น (สำหรับละลายมัทฉะ)", "en": "Warm water (for matcha slurry)" },
+      "amount": 1,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "ผงมัทฉะเกรดพรีเมียม", "en": "Premium matcha powder" },
+      "amount": 120,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำตาลกรวด", "en": "Rock sugar" },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เกลือป่น", "en": "Salt" },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เตรียมมัทฉะ (Slurry)",
+        "en": "Prepare matcha slurry"
+      },
+      "desc": {
+        "th": "✅ กรุณาเตรียมมัทฉะ: ร่อนผงมัทฉะ {matcha_amount} ใส่ชาม เติมน้ำอุ่น {water_slurry} เล็กน้อย แล้วใช้ที่ตีฟองนมหรือแปรงชามัทฉะคนให้ละลายเป็นเนื้อเดียวกันไม่มีก้อน เมื่อเครื่องพร้อม ให้เทลงในเครื่อง แล้วกด OK",
+        "en": "✅ Please prepare matcha: Sift {matcha_amount} of matcha powder into a bowl, add {water_slurry} of warm water, and whisk until completely smooth with no lumps. When the machine is ready, pour it in and press OK."
+      },
+      "descVariables": {
+        "matcha_amount": { "amount": 120, "unit": "Gram", "scalable": true },
+        "water_slurry": { "amount": 1, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 2,
+      "function": "Fill Water",
+      "target_value": 9,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมนมฐานสำหรับทำมัทฉะ",
+        "en": "Fill milk base for matcha"
+      },
+      "desc": {
+        "th": "เครื่องจะเติมนมสดหรือนมพืช {milk_base} ลงในหม้อต้ม เพื่อเตรียมอุ่นให้ได้อุณหภูมิที่เหมาะสม",
+        "en": "Machine fills {milk_base} of fresh or plant milk into the tank, preparing to heat to the optimal temperature."
+      },
+      "descVariables": {
+        "milk_base": { "amount": 9, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 3,
+      "function": "Heat Water",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นนมฐานที่ 80°C (ห้ามเดือด)",
+        "en": "Heat milk base to 80°C (Do not boil)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นนมฐานที่ 80°C อย่างแม่นยำ การไม่ต้มให้เดือดช่วยรักษาความหอมและป้องกันความขมไหม้ของมัทฉะ",
+        "en": "Machine precisely heats the milk base to 80°C. Not boiling preserves the aroma and prevents matcha from becoming bitter and burnt."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 4,
+      "function": "Add Ingredient",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมมัทฉะ น้ำตาล และเกลือ",
+        "en": "Add matcha, sugar, and salt"
+      },
+      "desc": {
+        "th": "ระบบจะเติมมัทฉะที่เตรียมไว้ น้ำตาลกรวด {rock_sugar} และเกลือ {salt_amount} ลงไป พร้อมเปิดระบบกวนจนละลายเป็นเนื้อเดียวกัน",
+        "en": "System adds the prepared matcha, {rock_sugar} of rock sugar, and {salt_amount} of salt, activating stirring until fully blended."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 400, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true }
+      },
+      "outputs_csv": "Stir,Buzzer"
+    },
+    {
+      "step": 5,
+      "function": "Hold Temp",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดและผสานรสชาติ (80°C, 5 นาที)",
+        "en": "Extract and meld flavors (80°C, 5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิ 80°C และกวนต่อเนื่องเป็นเวลา 5 นาที เพื่อให้มัทฉะละลายสนิทและผสานกับนมฐานอย่างสมบูรณ์แบบ",
+        "en": "Machine maintains 80°C and stirs continuously for 5 mins to ensure matcha is fully dissolved and perfectly blended with the milk base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 6,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองเศษมัทฉะที่จับตัวเป็นก้อน",
+        "en": "Filter out matcha clumps"
+      },
+      "desc": {
+        "th": "ระบบจะกรองผ่านตะแกรงละเอียดพิเศษ เพื่อกำจัดก้อนมัทฉะเล็กๆ ที่อาจหลงเหลือ ให้ได้นมมัทฉะที่เนียนลื่นระดับพรีเมียม",
+        "en": "System filters through an extra-fine mesh to remove any tiny matcha clumps, yielding premium silky-smooth matcha milk."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 7,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมมัทฉะเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ",
+        "en": "Machine cools matcha milk to 4°C, ready to serve ice-cold."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 8,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "นมมัทฉะพร้อมเสิร์ฟ",
+        "en": "Matcha milk ready to serve"
+      },
+      "desc": {
+        "th": "✅ นมมัทฉะ 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Matcha milk at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนนมมัทฉะออกสู่ภาชนะ",
+        "en": "Transfer matcha milk to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายนมมัทฉะออกจากหม้อต้ม กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring matcha milk out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ร่อนและเตรียมมัทฉะ (Slurry)",
+        "en": "Sift and prepare matcha slurry"
+      },
+      "desc": {
+        "th": "ร่อนผงมัทฉะ {matcha_amount} ผ่านกระชอนตาถี่ลงในชาม เติมน้ำอุ่น {water_slurry} เล็กน้อย (ประมาณ 40-50°C) ใช้ที่ตีฟองนมหรือแปรงชามัทฉะ (Chasen) ตีจนละลายเป็นเนื้อเดียวกัน ไม่มีก้อนแป้ง",
+        "en": "Sift {matcha_amount} of matcha powder through a fine sieve into a bowl. Add {water_slurry} of warm water (approx. 40-50°C). Whisk with a milk frother or chasen until completely smooth with no lumps."
+      },
+      "descVariables": {
+        "matcha_amount": { "amount": 120, "unit": "Gram", "scalable": true },
+        "water_slurry": { "amount": 1, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/matcha_milk/man_1.jpg",
+      "tips": {
+        "th": "💡 การร่อนผงมัทฉะก่อนผสมน้ำเป็นขั้นตอนสำคัญที่ช่วยให้มัทฉะละลายได้ง่ายขึ้นและไม่มีก้อนแข็ง",
+        "en": "💡 Sifting matcha powder before adding water is crucial to ensure it dissolves easily without hard lumps."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "อุ่นนมฐานที่อุณหภูมิเหมาะสม",
+        "en": "Heat milk base to proper temperature"
+      },
+      "desc": {
+        "th": "เทนมสดหรือนมพืช {milk_base} ลงในหม้อใหญ่ อุ่นด้วยไฟกลางจนได้อุณหภูมิ 80°C (ใช้เทอร์โมมิเตอร์วัด) ห้ามให้เดือดจัด",
+        "en": "Pour {milk_base} of fresh or plant milk into a large pot. Heat over medium heat until it reaches 80°C (use a thermometer). Do not let it boil."
+      },
+      "descVariables": {
+        "milk_base": { "amount": 9, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/matcha_milk/man_2.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 80°C คือจุดที่นมมีความร้อนพอที่จะดึงกลิ่นหอมของมัทฉะออกมา โดยไม่ทำลายสาร EGCG หรือทำให้โปรตีนในนมแตกตัว",
+        "en": "💡 80°C is the sweet spot where milk is hot enough to release matcha's aroma without destroying EGCG or denaturing milk proteins."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมมัทฉะและปรุงรส",
+        "en": "Mix matcha and season"
+      },
+      "desc": {
+        "th": "เทมัทฉะที่เตรียมไว้ลงในนมฐานที่อุ่นไว้ เติมน้ำตาลกรวด {rock_sugar} และเกลือ {salt_amount} คนเบาๆ ด้วยไม้พายจนน้ำตาลละลายและสีเข้ากันดี",
+        "en": "Pour the prepared matcha into the warmed milk base. Add {rock_sugar} of rock sugar and {salt_amount} of salt. Stir gently with a spatula until sugar dissolves and color is uniform."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 400, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true }
+      },
+      "image": "images/milk/matcha_milk/man_3.jpg",
+      "tips": {
+        "th": "💡 เกลือเพียงเล็กน้อยจะช่วยตัดความขมและทำให้รสชาติมัทฉะกลมกล่อมโดดเด่นยิ่งขึ้น (Flavor enhancer)",
+        "en": "💡 A pinch of salt cuts the bitterness and enhances the overall matcha flavor, making it more well-rounded."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "กรองให้เนียนละเอียด",
+        "en": "Strain for smoothness"
+      },
+      "desc": {
+        "th": "กรองนมมัทฉะผ่านกระชอนตาถี่หรือผ้าขาวบาง 1-2 รอบ เพื่อกำจัดก้อนมัทฉะเล็กๆ ที่อาจหลงเหลือ ให้ได้เนื้อสัมผัสที่ลื่นคอ",
+        "en": "Strain the matcha milk through a fine mesh sieve or cheesecloth 1-2 times to remove any tiny matcha clumps, ensuring a silky-smooth texture."
+      },
+      "descVariables": {},
+      "image": "images/milk/matcha_milk/man_4.jpg",
+      "tips": {
+        "th": "💡 การกรองคือความแตกต่างระหว่างนมมัทฉะทั่วไปกับนมมัทฉะเกรดพรีเมียมที่ดื่มแล้วไม่สากคอ",
+        "en": "💡 Straining is the key difference between regular matcha milk and premium matcha milk that doesn't feel gritty in the throat."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "ทิ้งให้เย็นที่อุณหภูมิห้องก่อน แล้วนำเข้าตู้เย็นอย่างน้อย 1-2 ชั่วโมง เสิร์ฟเย็นจัด เขย่าก่อนเสิร์ฟเพราะมัทฉะอาจตกตะกอนที่ก้นภาชนะได้",
+        "en": "Cool to room temperature, then refrigerate for at least 1-2 hours. Serve ice-cold. Shake before serving as matcha may settle at the bottom."
+      },
+      "descVariables": {},
+      "image": "images/milk/matcha_milk/man_5.jpg",
+      "tips": {
+        "th": "💡 นมมัทฉะโฮมเมดควรดื่มให้หมดภายใน 2-3 วัน และเก็บในภาชนะทึบแสงเพื่อป้องกันไม่ให้มัทฉะเสื่อมสภาพจากแสง",
+        "en": "💡 Homemade matcha milk should be consumed within 2-3 days and stored in an opaque container to prevent matcha degradation from light."
+      }
+    }
+  ]
+}
