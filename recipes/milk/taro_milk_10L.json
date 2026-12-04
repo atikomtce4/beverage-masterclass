@@ -1,0 +1,418 @@
+{
+  "id": "taro_milk_10L",
+  "icon": "🍠",
+  "category": "milk",
+  "machineCompatible": true,
+  "description": "นมเผือกโฮมเมด 10 ลิตร สกัดด้วยเครื่องอัตโนมัติ ควบคุมอุณหภูมิ 85°C ให้เนื้อเนียนละเอียด หอมมันจากเผือกหอมแท้ 100% สีม่วงอ่อนธรรมชาติ อุดมด้วยคาร์โบไฮเดรตดีและไฟเบอร์",
+  "total_time": 65,
+  "target_temp": 85,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_taro_milk_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "นมเผือกหอมสูตรเข้มข้น 10 ลิตร",
+    "en": "10L Rich Taro Milk"
+  },
+  "images": [
+    "images/milk/taro_milk/main_1.jpg",
+    "images/milk/taro_milk/main_2.jpg",
+    "images/milk/taro_milk/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_taro",
+  "prepTime": {
+    "th": "20 นาที (เตรียมเผือกนึ่ง) + 45 นาที (เครื่อง)",
+    "en": "20 mins (prep steamed taro) + 45 mins (machine)"
+  },
+  "cookTime": {
+    "th": "65 นาที (รวมเตรียมและเครื่อง)",
+    "en": "65 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "นมเผือกโฮมเมดสูตรเข้มข้น ทำง่ายด้วยเครื่อง AllDrinks System: นึ่งเผือกให้สุกนุ่ม ปั่นกับน้ำสะอาด เครื่องจะต้มและสกัดที่อุณหภูมิ 85°C เพื่อสลายแป้งให้เนียนละเอียด เติมน้ำตาลกรวดและเกลือ กรองให้เนียน แล้วแช่เย็น พร้อมเสิร์ฟ!",
+    "en": "Rich homemade taro milk made easy with AllDrinks System: steam taro until soft, blend with clean water, machine boils and extracts at 85°C to gelatinize starch for smoothness, adds rock sugar and salt, filters, then chills. Ready to serve!"
+  },
+  "benefits": {
+    "th": "อุดมไปด้วยคาร์โบไฮเดรตเชิงซ้อนให้พลังงานยาวนาน ไฟเบอร์สูงช่วยระบบขับถ่าย และวิตามินบีที่ช่วยบำรุงประสาท สีม่วงอ่อนมาจากเผือกแท้ 100% ไร้สีผสมอาหาร",
+    "en": "Rich in complex carbohydrates for long-lasting energy, high fiber for digestion, and B vitamins for nerve health. The light purple color comes from 100% real taro, no artificial coloring."
+  },
+  "warnings": {
+    "th": "⚠️ เผือกดิบมีผลึกแคลเซียมออกซาเลตที่ทำให้คันคอและระคายเคืองได้ ดังนั้นต้องผ่านการนึ่งหรือต้มให้สุกสนิท 100% เสมอก่อนนำมาปั่น ผู้ที่แพ้พืชตระกูลมัน (Root vegetables) ควรระวัง",
+    "en": "⚠️ Raw taro contains calcium oxalate crystals that can cause throat itching and irritation. It must be thoroughly steamed or boiled to 100% doneness before blending. Those allergic to root vegetables should be cautious."
+  },
+  "nutrition": {
+    "calories": "75 kcal",
+    "carbs": "14 g",
+    "sugar": "6 g",
+    "protein": "1 g"
+  },
+  "ingredients": [
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับปั่น)", "en": "Clean water (for blending)" },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับต้มในเครื่อง)", "en": "Clean water (for machine boiling)" },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เผือกหอม (ปอกเปลือกและนึ่งสุกแล้ว)", "en": "Taro root (peeled and steamed)" },
+      "amount": 1800,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำตาลกรวด", "en": "Rock sugar" },
+      "amount": 350,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เกลือป่น", "en": "Salt" },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "กลิ่นวานิลลาหรือใบเตย (ไม่บังคับ)", "en": "Vanilla or pandan extract (optional)" },
+      "amount": 5,
+      "unit": "Milliliter",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เตรียมเผือก (นึ่งและปั่น)",
+        "en": "Prepare taro (steam and blend)"
+      },
+      "desc": {
+        "th": "✅ กรุณาเตรียมเผือก: ปอกเปลือก หั่นเต๋า และนึ่งให้สุกนุ่มจนใช้ส้อมจิ้มได้สะดวก จากนั้นปั่นกับน้ำสะอาด {water_blend} จนละเอียดเป็นเนื้อครีม เมื่อได้นมเผือกดิบแล้ว ให้เทลงในหม้อต้มของเครื่อง แล้วกด OK",
+        "en": "✅ Please prepare taro: peel, dice, and steam until very soft (fork-tender). Then blend with {water_blend} of clean water until it becomes a smooth cream. Pour the raw taro milk into the machine tank, then press OK."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 2,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำสะอาดสำหรับต้ม",
+        "en": "Fill clean water for boiling"
+      },
+      "desc": {
+        "th": "เครื่องจะเติมน้ำสะอาด {water_boil} ลงในหม้อต้ม เพื่อรวมกับนมเผือกที่เตรียมไว้",
+        "en": "Machine fills {water_boil} of clean water into the tank, combining with prepared taro milk."
+      },
+      "descVariables": {
+        "water_boil": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 3,
+      "function": "Heat Water",
+      "target_value": 100,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มนมเผือกให้เดือด (100°C)",
+        "en": "Boil taro milk (100°C)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มนมเผือกให้เดือดจัด เพื่อฆ่าเชื้อและสลายผลึกแคลเซียมออกซาเลตที่อาจหลงเหลืออยู่ให้ปลอดภัย 100%",
+        "en": "Machine boils taro milk to sterilize and completely break down any residual calcium oxalate crystals for 100% safety."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 4,
+      "function": "Chill",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 85°C",
+        "en": "Cool down to 85°C"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมจาก 100°C ลงเหลือ 85°C อย่างแม่นยำ เพื่อเตรียมสกัดและปรุงรสโดยไม่ทำให้แป้งเผือกไหม้ติดก้นหม้อ",
+        "en": "The machine precisely cools milk from 100°C to 85°C to prepare for seasoning without scorching the starchy taro milk."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวด เกลือ และกลิ่นวานิลลา",
+        "en": "Add rock sugar, salt, and vanilla"
+      },
+      "desc": {
+        "th": "ระบบจะเติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และกลิ่นวานิลลา {vanilla} (ถ้าใช้) ลงไป พร้อมเปิดระบบกวนจนละลายหมด",
+        "en": "System adds {rock_sugar} of rock sugar, {salt_amount} of salt, and {vanilla} of vanilla (if using), activating stirring until fully dissolved."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 350, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "vanilla": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "outputs_csv": "Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดและทำให้แป้งเนียน (85°C, 10 นาที)",
+        "en": "Extract and gelatinize starch (85°C, 10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิ 85°C และกวนเป็นระยะเป็นเวลา 10 นาที เพื่อทำให้แป้งเผือกเนียนละเอียดและผสานรสชาติอย่างสมบูรณ์แบบ",
+        "en": "Machine maintains 85°C and stirs periodically for 10 mins to perfectly gelatinize taro starch and meld flavors."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 7,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองเศษเผือกออก",
+        "en": "Filter out taro fibers"
+      },
+      "desc": {
+        "th": "ระบบจะกรองเศษใยเผือกออกผ่านตะแกรงละเอียด ได้นมเผือกสีขาวอมม่วงที่เนียนนุ่มระดับร้านเครื่องดื่ม",
+        "en": "System filters out taro fibers through fine mesh, yielding smooth, light-purple taro milk at bubble-shop quality."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมเผือกลงเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ (เนื้อนมจะข้นขึ้นเล็กน้อยเมื่อเย็น ซึ่งเป็นปกติ)",
+        "en": "Machine cools taro milk to 4°C, ready to serve ice-cold (the milk will thicken slightly when cold, which is normal)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "นมเผือกพร้อมเสิร์ฟ",
+        "en": "Taro milk ready to serve"
+      },
+      "desc": {
+        "th": "✅ นมเผือก 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Taro milk at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนนมเผือกออกสู่ภาชนะ",
+        "en": "Transfer taro milk to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายนมเผือกออกจากหม้อต้ม กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring taro milk out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ปอกเปลือกและนึ่งเผือกให้สุก",
+        "en": "Peel and steam taro until soft"
+      },
+      "desc": {
+        "th": "นำเผือกหอม {taro_amount} ปอกเปลือกให้สะอาด หั่นเป็นเต๋าขนาดพอดีคำ แล้วนำไปนึ่งด้วยไฟกลางจนสุกนุ่ม (ใช้ส้อมจิ้มแล้วยุบได้ง่าย) เพื่อสลายความคันและเตรียมพร้อมสำหรับการปั่น",
+        "en": "Peel {taro_amount} of taro root cleanly, dice into bite-sized pieces, and steam over medium heat until very soft (easily mashed with a fork) to eliminate irritation and prepare for blending."
+      },
+      "descVariables": {
+        "taro_amount": { "amount": 1800, "unit": "Gram", "scalable": true }
+      },
+      "image": "images/milk/taro_milk/man_1.jpg",
+      "tips": {
+        "th": "💡 การนึ่งเผือกดีกว่าการต้ม เพราะจะรักษาความหอมและรสชาติของเผือกไว้ได้เต็มที่ โดยไม่ดูดน้ำเข้าไปจนจืด",
+        "en": "💡 Steaming taro is better than boiling, as it preserves the full aroma and flavor of the taro without making it watery."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ปั่นเผือกนึ่งกับน้ำสะอาด",
+        "en": "Blend steamed taro with water"
+      },
+      "desc": {
+        "th": "นำเผือกที่นึ่งสุกแล้วไปปั่นกับน้ำสะอาด {water_blend} ด้วยความเร็วสูงจนละเอียดเป็นเนื้อครีมสีม่วงอ่อนสวยงาม",
+        "en": "Blend the steamed taro with {water_blend} of clean water on high speed until it becomes a smooth, beautiful light-purple cream."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/taro_milk/man_2.jpg",
+      "tips": {
+        "th": "💡 หากต้องการความมันเพิ่มขึ้น สามารถเติมหัวกะทิหรือนมผงมะพร้าวลงไปปั่นพร้อมกันได้ในขั้นตอนนี้",
+        "en": "💡 For extra creaminess, you can add coconut cream or coconut milk powder during this blending step."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ต้มและสกัดที่อุณหภูมิเหมาะสม",
+        "en": "Boil and extract at proper temperature"
+      },
+      "desc": {
+        "th": "เทนมเผือกดิบและน้ำสะอาด {water_boil} ลงในหม้อใหญ่ ต้มให้เดือด (100°C) แล้วลดอุณหภูมิลงเหลือ 85°C แช่สกัด 10 นาที คนเบาๆ เป็นระยะเพื่อป้องกันแป้งติดก้นหม้อ",
+        "en": "Pour raw taro milk and {water_boil} of clean water into a large pot. Boil to 100°C, then reduce temperature to 85°C. Steep for 10 mins, stirring gently occasionally to prevent starch from sticking to the bottom."
+      },
+      "descVariables": {
+        "water_boil": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/taro_milk/man_3.jpg",
+      "tips": {
+        "th": "💡 การคนเป็นระยะในช่วงแรกสำคัญมาก เพราะนมเผือกมีความหนืดจากแป้ง อาจไหม้ติดก้นหม้อได้ง่ายหากไม่คน",
+        "en": "💡 Stirring periodically in the early stage is crucial, as taro milk is starchy and can easily scorch at the bottom of the pot if left unattended."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ปรุงรสและกรอง",
+        "en": "Season and strain"
+      },
+      "desc": {
+        "th": "เติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และกลิ่นวานิลลา {vanilla} (ถ้าใช้) คนจนละลาย กรองผ่านผ้าขาวบางหรือกระชอนตาถี่เพื่อกำจัดเศษใยเผือกเล็กๆ",
+        "en": "Add {rock_sugar} of rock sugar, {salt_amount} of salt, and {vanilla} of vanilla (if using), stir until dissolved. Strain through cheesecloth or fine mesh sieve to remove tiny taro fibers."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 350, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "vanilla": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "image": "images/milk/taro_milk/man_4.jpg",
+      "tips": {
+        "th": "💡 แม้เผือกจะปั่นละเอียดแล้ว แต่การกรองจะช่วยให้ได้เนื้อสัมผัสที่เนียนลื่นระดับพรีเมียม ไม่ติดคอ",
+        "en": "💡 Even though the taro is blended smoothly, straining ensures a premium, silky texture that doesn't feel gritty in the throat."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "ทิ้งให้เย็นที่อุณหภูมิห้องก่อน แล้วนำเข้าตู้เย็นอย่างน้อย 1-2 ชั่วโมง เสิร์ฟเย็นจัด เขย่าก่อนเสิร์ฟเพราะนมเผือกอาจมีการแยกชั้นของน้ำและเนื้อแป้ง",
+        "en": "Cool to room temperature, then refrigerate for at least 1-2 hours. Serve ice-cold. Shake before serving as taro milk may separate into water and starch layers."
+      },
+      "descVariables": {},
+      "image": "images/milk/taro_milk/man_5.jpg",
+      "tips": {
+        "th": "💡 นมเผือกโฮมเมดจะมีความข้นขึ้นเล็กน้อยเมื่อแช่เย็น ซึ่งเป็นลักษณะปกติของแป้งเผือก เขย่าก่อนดื่มทุกครั้ง",
+        "en": "💡 Homemade taro milk will thicken slightly when chilled, which is a normal characteristic of taro starch. Shake well before each use."
+      }
+    }
+  ]
+}
