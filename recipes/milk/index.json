@@ -1,138 +1,206 @@
 [
   {
-    "id": "red_bean_milk_10L",
-    "name": {
-      "th": "นมถั่วแดงสูตรหวานน้อย 10 ลิตร",
-      "en": "10L Low-Sugar Red Bean Milk"
+    "id": "soy_milk_10L",
+    "name": { 
+      "th": "นมถั่วเหลืองสูตรดั้งเดิม 10 ลิตร", 
+      "en": "10L Traditional Soy Milk" 
     },
-    "image": "images/milk/red_bean_milk/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที",
-      "en": "30 mins"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["ธาตุเหล็กสูง", "บำรุงเลือด", "หวานน้อย"],
-      "en": ["High Iron", "Blood Health", "Low Sugar"]
-    }
-  },
-  {
-    "id": "peanut_milk_10L",
-    "name": {
-      "th": "นมถั่วลิสงคั่วหอม 10 ลิตร",
-      "en": "10L Roasted Peanut Milk"
-    },
-    "image": "images/milk/peanut_milk/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที",
-      "en": "20 mins"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["โปรตีนสูง", "หอมมัน", "พลังงานดี"],
-      "en": ["High Protein", "Rich & Creamy", "Good Energy"]
-    }
-  },
-  {
-    "id": "taro_milk_10L",
-    "name": {
-      "th": "นมเผือกหอมสูตรเข้มข้น 10 ลิตร",
-      "en": "10L Rich Taro Milk"
-    },
-    "image": "images/milk/taro_milk/main_1.jpg",
-    "prepTime": {
-      "th": "25 นาที",
-      "en": "25 mins"
+    "image": "images/milk/soy_milk/main_1.jpg",
+    "prepTime": { 
+      "th": "20 นาที (ไม่รวมเวลาแช่ถั่ว)", 
+      "en": "20 mins (excluding soaking)" 
     },
     "rating": "4.8",
-    "badges": {
-      "th": ["หอมธรรมชาติ", "สีสวยจากเผือก", "ใยอาหารสูง"],
-      "en": ["Natural Aroma", "Natural Purple Color", "High Fiber"]
+    "badges": { 
+      "th": ["โปรตีนสูง", "ย่อยง่าย", "สูตรดั้งเดิม"], 
+      "en": ["High Protein", "Easy Digest", "Traditional"] 
     }
   },
   {
-    "id": "matcha_milk_10L",
-    "name": {
-      "th": "นมมัทฉะเกรดพรีเมียม 10 ลิตร",
-      "en": "10L Premium Matcha Milk"
+    "id": "corn_milk_10L",
+    "name": { 
+      "th": "นมข้าวโพดสูตรเข้มข้น 10 ลิตร", 
+      "en": "10L Rich Corn Milk" 
     },
-    "image": "images/milk/matcha_milk/main_1.jpg",
-    "prepTime": {
-      "th": "15 นาที",
-      "en": "15 mins"
+    "image": "images/milk/corn_milk/main_1.jpg",
+    "prepTime": { 
+      "th": "15 นาที", 
+      "en": "15 mins" 
     },
     "rating": "4.9",
-    "badges": {
-      "th": ["สารต้านอนุมูลอิสระ", "ตื่นตัวไม่ง่วงนอน", "รสชาตินุ่มนวล"],
-      "en": ["Antioxidants", "Calm Alertness", "Smooth Taste"]
+    "badges": { 
+      "th": ["หอมมัน", "บำรุงสายตา", "ไม่มีผงชูรส"], 
+      "en": ["Creamy", "Eye Health", "No MSG"] 
     }
   },
   {
-    "id": "walnut_milk_10L",
-    "name": {
-      "th": "นมวอลนัทเพื่อสมอง 10 ลิตร",
-      "en": "10L Brain-Boosting Walnut Milk"
+    "id": "multigrain_milk_10L",
+    "name": { 
+      "th": "นมข้าวกล้องงอกผสมธัญพืช 10 ลิตร", 
+      "en": "10L Germinated Brown Rice & Multigrain Milk" 
     },
-    "image": "images/milk/walnut_milk/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (ไม่รวมเวลาแช่)",
-      "en": "20 mins (excluding soaking)"
+    "image": "images/milk/multigrain_milk/main_1.jpg",
+    "prepTime": { 
+      "th": "25 นาที", 
+      "en": "25 mins" 
+    },
+    "rating": "4.8",
+    "badges": { 
+      "th": ["ไฟเบอร์สูง", "ดีต่อลำไส้", "ซูเปอร์ฟู้ด"], 
+      "en": ["High Fiber", "Gut Friendly", "Superfood"] 
+    }
+  },
+  {
+    "id": "black_sesame_milk_10L",
+    "name": { 
+      "th": "นมงาดำสูตรโบราณ 10 ลิตร", 
+      "en": "10L Traditional Black Sesame Milk" 
+    },
+    "image": "images/milk/black_sesame_milk/main_1.jpg",
+    "prepTime": { 
+      "th": "20 นาที", 
+      "en": "20 mins" 
     },
     "rating": "4.7",
-    "badges": {
-      "th": ["โอเมก้า 3", "บำรุงสมอง", "ไขมันดี"],
-      "en": ["Omega-3", "Brain Health", "Good Fats"]
+    "badges": { 
+      "th": ["บำรุงผมและกระดูก", "ป้องกันอัลไซเมอร์", "แคลเซียมสูง"], 
+      "en": ["Hair & Bone Health", "Brain Boost", "High Calcium"] 
     }
   },
   {
-    "id": "cashew_milk_10L",
-    "name": {
-      "th": "นมเม็ดมะม่วงหิมพานต์ 10 ลิตร",
-      "en": "10L Creamy Cashew Milk"
+    "id": "mung_bean_milk_10L",
+    "name": { 
+      "th": "นมถั่วเขียวร้อน 10 ลิตร", 
+      "en": "10L Hot Mung Bean Milk" 
     },
-    "image": "images/milk/cashew_milk/main_1.jpg",
+    "image": "images/milk/mung_bean_milk/main_1.jpg",
+    "prepTime": { 
+      "th": "15 นาที", 
+      "en": "15 mins" 
+    },
+    "rating": "4.8",
+    "badges": { 
+      "th": ["แก้ร้อนใน", "โปรตีนพืช", "รสชาติละมุน"], 
+      "en": ["Cooling Effect", "Plant Protein", "Smooth Taste"] 
+    }
+  },
+  {
+    "id":  "almond_milk_10L",
+    "name": {
+      "th":  "นมอัลมอนด์สูตรโฮมเมด 10 ลิตร ",
+      "en":  "10L Homemade Almond Milk "
+    },
+    "image":  "images/milk/almond_milk/main_1.jpg ",
     "prepTime": {
-      "th": "15 นาที (ไม่รวมเวลาแช่)",
-      "en": "15 mins (excluding soaking)"
+      "th":  "15 นาที (ไม่รวมเวลาแช่อัลมอนด์) ",
+      "en":  "15 mins (excluding soaking) "
+    },
+     "rating":  "4.8 ",
+    "badges": {
+      "th": [ "แคลเซียมสูง ",  "ไขมันดี ",  "วิตามินอี "],
+      "en": [ "High Calcium ",  "Good Fats ",  "Vitamin E "]
+    }
+  },
+  {
+    "id":  "oat_milk_10L",
+    "name": {
+      "th":  "นมโอ๊ตสูตรครีมมี่ 10 ลิตร ",
+      "en":  "10L Creamy Oat Milk "
+    },
+    "image":  "images/milk/oat_milk/main_1.jpg ",
+    "prepTime": {
+      "th":  "10 นาที ",
+      "en":  "10 mins "
+    },
+    "rating":  "4.7 ",
+    "badges": {
+      "th": [ "ไฟเบอร์สูง ",  "ไขมันต่ำ ",  "ดีต่อหัวใจ "],
+      "en": [ "High Fiber ",  "Low Fat ",  "Heart Healthy "]
+    }
+  },
+  {
+    "id":  "rice_milk_10L",
+    "name": {
+      "th":  "นมข้าวหอมมะลิใบเตย 10 ลิตร ",
+      "en":  "10L Jasmine Rice & Pandan Milk "
+    },
+    "image":  "images/milk/rice_milk/main_1.jpg ",
+    "prepTime": {
+      "th":  "25 นาที ",
+      "en":  "25 mins "
+    },
+    "rating":  "4.8 ",
+    "badges": {
+      "th": [ "สูตรไทย ",  "หอมใบเตย ",  "ย่อยง่าย "],
+      "en": [ "Thai Recipe ",  "Pandan Aroma ",  "Easy Digest "]
+    }
+  },
+  {
+    "id":  "coconut_milk_10L",
+    "name": {
+      "th":  "นมมะพร้าวหอมมัน 10 ลิตร ",
+      "en":  "10L Aromatic Coconut Milk "
+    },
+    "image":  "images/milk/coconut_milk/main_1.jpg ",
+    "prepTime": {
+      "th":  "20 นาที ",
+      "en":  "20 mins "
+    },
+    "rating ":  "4.9 ",
+    "badges ": {
+      "th ": [ "หอมมัน ",  "ไขมันดี MCT ",  "ใช้กับกาแฟ "],
+      "en ": [ "Creamy ",  "MCT Good Fats ",  "Coffee Friendly "]
+    }
+  },
+  {
+    "id":  "pumpkin_milk_10L",
+    "name": {
+      "th":  "นมฟักทองสีทอง 10 ลิตร ",
+      "en":  "10L Golden Pumpkin Milk "
+    },
+    "image":  "images/milk/pumpkin_milk/main_1.jpg ",
+    "prepTime": {
+      "th":  "25 นาที ",
+      "en":  "25 mins "
+    },
+    "rating":  "4.7 ",
+    "badges": {
+      "th": [ "วิตามินเอ ",  "เบต้าแคโรทีน ",  "สีธรรมชาติ "],
+      "en": [ "Vitamin A ",  "Beta-Carotene ",  "Natural Color "]
+    }
+  },
+  {
+    "id": "golden_milk_10L",
+    "name": {
+      "th": "นมขมิ้นชัน (Golden Milk) 10 ลิตร",
+      "en": "10L Golden Milk (Turmeric Latte)"
+    },
+    "image": "images/milk/golden_milk/main_1.jpg",
+    "prepTime": {
+      "th": "15 นาที + 35 นาที (เครื่อง)",
+      "en": "15 mins + 35 mins (machine)"
     },
     "rating": "4.8",
     "badges": {
-      "th": ["เนื้อเนียนละเอียด", "แมกนีเซียมสูง", "วีแกน"],
-      "en": ["Ultra Creamy", "High Magnesium", "Vegan"]
+      "th": ["ต้านการอักเสบ", "ช่วยนอนหลับ", "เคอร์คูมินสูง"],
+      "en": ["Anti-inflammatory", "Sleep Aid", "High Curcumin"]
     }
   },
   {
-    "id": "date_milk_10L",
+    "id": "cocoa_milk_10L",
     "name": {
-      "th": "นมอินทผาลัมผสมนมสด 10 ลิตร",
-      "en": "10L Date & Milk Blend"
+      "th": "นมโกโก้ร้อนเข้มข้น 10 ลิตร",
+      "en": "10L Rich Hot Cocoa Milk"
     },
-    "image": "images/milk/date_milk/main_1.jpg",
+    "image": "images/milk/cocoa_milk/main_1.jpg",
     "prepTime": {
-      "th": "20 นาที",
-      "en": "20 mins"
+      "th": "12 นาที",
+      "en": "12 mins"
     },
     "rating": "4.9",
     "badges": {
-      "th": ["พลังงานทันที", "หวานธรรมชาติ", "บำรุงกำลัง"],
-      "en": ["Instant Energy", "Natural Sweetness", "Vitality Boost"]
-    }
-  },
-  {
-    "id": "hemp_milk_10L",
-    "name": {
-      "th": "นมเมล็ดกัญชงโปรตีนสูง 10 ลิตร",
-      "en": "10L High-Protein Hemp Seed Milk"
-    },
-    "image": "images/milk/hemp_milk/main_1.jpg",
-    "prepTime": {
-      "th": "15 นาที",
-      "en": "15 mins"
-    },
-    "rating": "4.7",
-    "badges": {
-      "th": ["โปรตีนสมบูรณ์", "โอเมก้า 3 และ 6", "ซูเปอร์ฟู้ด"],
-      "en": ["Complete Protein", "Omega 3 & 6", "Superfood"]
+      "th": ["โกโก้แท้", "ละลายสนิท", "หอมมัน"],
+      "en": ["Real Cocoa", "Smooth", "Creamy"]
     }
   }
 ]

@@ -1,0 +1,418 @@
+{
+  "id": "red_bean_milk_10L",
+  "icon": "🫘",
+  "category": "milk",
+  "machineCompatible": true,
+  "description": "นมถั่วแดงโฮมเมด 10 ลิตร สกัดด้วยเครื่องอัตโนมัติ ควบคุมอุณหภูมิอย่างแม่นยำ หอมมันจากถั่วแดงต้มเปื่อย อุดมด้วยธาตุเหล็กและไฟเบอร์ ปรับระดับความหวานได้ เหมาะเป็นเครื่องดื่มเพื่อสุขภาพ",
+  "total_time": 60,
+  "target_temp": 85,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_red_bean_milk_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "นมถั่วแดงสูตรหวานน้อย 10 ลิตร",
+    "en": "10L Low-Sugar Red Bean Milk"
+  },
+  "images": [
+    "images/milk/red_bean_milk/main_1.jpg",
+    "images/milk/red_bean_milk/main_2.jpg",
+    "images/milk/red_bean_milk/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_red_bean",
+  "prepTime": {
+    "th": "15 นาที (เตรียมถั่วแดงต้มเปื่อย) + 45 นาที (เครื่อง)",
+    "en": "15 mins (prep cooked red beans) + 45 mins (machine)"
+  },
+  "cookTime": {
+    "th": "60 นาที (รวมเตรียมและเครื่อง)",
+    "en": "60 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "นมถั่วแดงโฮมเมดสูตรเข้มข้น ทำง่ายด้วยเครื่อง AllDrinks System: ต้มถั่วแดงให้เปื่อยนุ่ม ปั่นกับน้ำสะอาดจนละเอียด เทลงในเครื่อง เครื่องจะต้มและสกัดที่อุณหภูมิเหมาะสม เติมน้ำตาลกรวดและเกลือ กรองให้เนียนละเอียด แล้วแช่เย็น พร้อมเสิร์ฟ!",
+    "en": "Rich homemade red bean milk made easy with AllDrinks System: boil red beans until very soft, blend with clean water until smooth, pour into machine. The machine boils and extracts at optimal temperature, adds rock sugar and salt, filters for smoothness, then chills. Ready to serve!"
+  },
+  "benefits": {
+    "th": "อุดมไปด้วยธาตุเหล็กสูง ช่วยบำรุงเลือด มีไฟเบอร์จากธรรมชาติช่วยระบบขับถ่าย โปรตีนพืชย่อยง่าย และให้พลังงานที่ดี เหมาะสำหรับทุกวัย",
+    "en": "High in iron to support blood health, natural fiber for digestion, easy-to-digest plant protein, and provides good energy. Suitable for all ages."
+  },
+  "warnings": {
+    "th": "⚠️ ผู้ที่มีภาวะธาตุเหล็กเกิน (Hemochromatosis) ควรดื่มในปริมาณที่เหมาะสม ผู้ที่เป็นโรคไตควรปรึกษาแพทย์เนื่องจากถั่วแดงมีโพแทสเซียมและฟอสฟอรัส",
+    "en": "⚠️ Those with hemochromatosis should consume in moderation. People with kidney issues should consult a doctor due to potassium and phosphorus content in red beans."
+  },
+  "nutrition": {
+    "calories": "65 kcal",
+    "carbs": "12 g",
+    "sugar": "5 g",
+    "protein": "3 g"
+  },
+  "ingredients": [
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับปั่น)", "en": "Clean water (for blending)" },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับต้มในเครื่อง)", "en": "Clean water (for machine boiling)" },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "ถั่วแดงหลวง (ต้มเปื่อยแล้ว)", "en": "Red adzuki beans (boiled until soft)" },
+      "amount": 1200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำตาลกรวด", "en": "Rock sugar" },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เกลือป่น", "en": "Salt" },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "กลิ่นใบเตยหรือวานิลลา (ไม่บังคับ)", "en": "Pandan or vanilla extract (optional)" },
+      "amount": 5,
+      "unit": "Milliliter",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เตรียมถั่วแดง (ต้มเปื่อยและปั่น)",
+        "en": "Prepare red beans (boil until soft and blend)"
+      },
+      "desc": {
+        "th": "✅ กรุณาเตรียมถั่วแดง: แช่น้ำสะอาด 8-12 ชั่วโมง ต้มให้เปื่อยนุ่มจนบีบแล้วแตกง่าย จากนั้นปั่นกับน้ำสะอาด {water_blend} จนละเอียดเป็นเนื้อเดียวกัน เมื่อได้นมถั่วแดงดิบแล้ว ให้เทลงในหม้อต้มของเครื่อง แล้วกด OK",
+        "en": "✅ Please prepare red beans: soak in clean water for 8-12 hours, boil until very soft and easily mashed. Then blend with {water_blend} of clean water until completely smooth. Pour the raw red bean milk into the machine tank, then press OK."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 2,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำสะอาดสำหรับต้ม",
+        "en": "Fill clean water for boiling"
+      },
+      "desc": {
+        "th": "เครื่องจะเติมน้ำสะอาด {water_boil} ลงในหม้อต้ม เพื่อรวมกับนมถั่วแดงที่เตรียมไว้",
+        "en": "Machine fills {water_boil} of clean water into the tank, combining with prepared red bean milk."
+      },
+      "descVariables": {
+        "water_boil": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 3,
+      "function": "Heat Water",
+      "target_value": 100,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มนมถั่วแดงให้เดือด (100°C)",
+        "en": "Boil red bean milk (100°C)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มนมถั่วแดงให้เดือดจัด เพื่อฆ่าเชื้อและผสานรสชาติให้กลมกล่อม",
+        "en": "Machine boils red bean milk to sterilize and meld flavors perfectly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 4,
+      "function": "Chill",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 85°C",
+        "en": "Cool down to 85°C"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมจาก 100°C ลงเหลือ 85°C อย่างแม่นยำ เพื่อเตรียมสกัดและปรุงรสโดยไม่ทำให้ไหม้ติดก้นหม้อ",
+        "en": "The machine precisely cools milk from 100°C to 85°C to prepare for seasoning without scorching."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวด เกลือ และกลิ่นใบเตย",
+        "en": "Add rock sugar, salt, and pandan extract"
+      },
+      "desc": {
+        "th": "ระบบจะเติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และกลิ่นใบเตย {pandan} (ถ้าใช้) ลงไป พร้อมเปิดระบบกวนจนละลายหมด",
+        "en": "System adds {rock_sugar} of rock sugar, {salt_amount} of salt, and {pandan} of pandan extract (if using), activating stirring until fully dissolved."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 300, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "pandan": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "outputs_csv": "Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดและผสานรสชาติ (85°C, 10 นาที)",
+        "en": "Extract and meld flavors (85°C, 10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิ 85°C และกวนเป็นระยะเป็นเวลา 10 นาที เพื่อสกัดรสชาติและสารอาหารจากถั่วแดงอย่างสมบูรณ์แบบ",
+        "en": "Machine maintains 85°C and stirs periodically for 10 mins to perfectly extract red bean flavor and nutrients."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 7,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองกากถั่วแดงออก",
+        "en": "Filter out red bean pulp"
+      },
+      "desc": {
+        "th": "ระบบจะกรองกากถั่วแดงออกผ่านตะแกรงละเอียด ได้นมถั่วแดงสีขาวอมชมพูเนียนนุ่ม",
+        "en": "System filters out red bean pulp through fine mesh, yielding smooth pinkish-white red bean milk."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมถั่วแดงเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ",
+        "en": "Machine cools red bean milk to 4°C, ready to serve ice-cold."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "นมถั่วแดงพร้อมเสิร์ฟ",
+        "en": "Red bean milk ready to serve"
+      },
+      "desc": {
+        "th": "✅ นมถั่วแดง 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Red bean milk at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนนมถั่วแดงออกสู่ภาชนะ",
+        "en": "Transfer red bean milk to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายนมถั่วแดงออกจากหม้อต้ม กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring red bean milk out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "แช่และต้มถั่วแดงให้เปื่อย",
+        "en": "Soak and boil red beans until soft"
+      },
+      "desc": {
+        "th": "นำถั่วแดงหลวง {bean_amount} ล้างน้ำสะอาด แล้วแช่ในน้ำสะอาดอย่างน้อย 8-12 ชั่วโมง จากนั้นนำไปต้มด้วยไฟกลางจนเปื่อยนุ่ม (ใช้นิ้วบีบแล้วแตกง่าย) เพื่อลดเวลาการปั่นและให้ได้เนื้อเนียน",
+        "en": "Wash {bean_amount} of red adzuki beans with clean water, then soak in clean water for at least 8-12 hours. Boil over medium heat until very soft (easily mashed with fingers) to reduce blending time and ensure smooth texture."
+      },
+      "descVariables": {
+        "bean_amount": { "amount": 1200, "unit": "Gram", "scalable": true }
+      },
+      "image": "images/milk/red_bean_milk/man_1.jpg",
+      "tips": {
+        "th": "💡 การต้มถั่วแดงให้เปื่อยก่อนปั่นจะช่วยให้ได้นมที่เนียนละเอียด ไม่มีเม็ดทราย และช่วยย่อยง่ายขึ้น",
+        "en": "💡 Boiling red beans until very soft before blending ensures a smooth milk without gritty texture and makes it easier to digest."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ปั่นถั่วแดงกับน้ำสะอาด",
+        "en": "Blend red beans with water"
+      },
+      "desc": {
+        "th": "นำถั่วแดงที่ต้มเปื่อยแล้วไปปั่นกับน้ำสะอาด {water_blend} ด้วยความเร็วสูงจนละเอียดเป็นเนื้อเดียวกัน สีชมพูอ่อนสวยงาม",
+        "en": "Blend the boiled soft red beans with {water_blend} of clean water on high speed until completely smooth and beautifully light pink."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/red_bean_milk/man_2.jpg",
+      "tips": {
+        "th": "💡 หากต้องการความเนียนสูงสุด สามารถปั่น 2 รอบ แล้วพักให้ตกตะกอนเล็กน้อยก่อนเทส่วนบนไปใช้",
+        "en": "💡 For maximum smoothness, blend twice and let it settle slightly before using the top layer."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ต้มและสกัดที่อุณหภูมิเหมาะสม",
+        "en": "Boil and extract at proper temperature"
+      },
+      "desc": {
+        "th": "เทนมถั่วแดงดิบและน้ำสะอาด {water_boil} ลงในหม้อใหญ่ ต้มให้เดือด (100°C) แล้วลดอุณหภูมิลงเหลือ 85°C แช่สกัด 10 นาที คนเบาๆ เป็นระยะ",
+        "en": "Pour raw red bean milk and {water_boil} of clean water into a large pot. Boil to 100°C, then reduce temperature to 85°C. Steep for 10 mins, stirring gently occasionally."
+      },
+      "descVariables": {
+        "water_boil": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/red_bean_milk/man_3.jpg",
+      "tips": {
+        "th": "💡 การควบคุมอุณหภูมิที่ 85°C ช่วยป้องกันไม่ให้นมถั่วแดงไหม้ติดก้นหม้อ และรักษาสารอาหารไว้ได้เต็มที่",
+        "en": "💡 Controlling the temperature at 85°C prevents scorching at the bottom of the pot and preserves nutrients fully."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ปรุงรสและกรอง",
+        "en": "Season and strain"
+      },
+      "desc": {
+        "th": "เติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และกลิ่นใบเตย {pandan} (ถ้าใช้) คนจนละลาย กรองผ่านผ้าขาวบางหรือกระชอนตาถี่ บีบคั้นเอาแต่นม",
+        "en": "Add {rock_sugar} of rock sugar, {salt_amount} of salt, and {pandan} of pandan extract (if using), stir until dissolved. Strain through cheesecloth or fine mesh sieve, squeezing to extract milk."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 300, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "pandan": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "image": "images/milk/red_bean_milk/man_4.jpg",
+      "tips": {
+        "th": "💡 กากถั่วแดงที่กรองได้สามารถนำไปทำไส้ขนมปังหรือขนมไทยอย่างขนมถั่วแดงกวนได้",
+        "en": "💡 Leftover red bean pulp can be used to make bread filling or Thai desserts like sweet red bean paste."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "ทิ้งให้เย็นที่อุณหภูมิห้องก่อน แล้วนำเข้าตู้เย็นอย่างน้อย 1-2 ชั่วโมง เสิร์ฟเย็นจัด เขย่าก่อนเสิร์ฟเพราะนมถั่วแดงอาจมีการแยกชั้นของน้ำและเนื้อถั่ว",
+        "en": "Cool to room temperature, then refrigerate for at least 1-2 hours. Serve ice-cold. Shake before serving as red bean milk may separate."
+      },
+      "descVariables": {},
+      "image": "images/milk/red_bean_milk/man_5.jpg",
+      "tips": {
+        "th": "💡 นมถั่วแดงโฮมเมดสามารถเก็บในตู้เย็นได้นาน 3-4 วัน เขย่าก่อนดื่มทุกครั้ง",
+        "en": "💡 Homemade red bean milk can be stored in the fridge for 3-4 days. Shake well before each use."
+      }
+    }
+  ]
+}
