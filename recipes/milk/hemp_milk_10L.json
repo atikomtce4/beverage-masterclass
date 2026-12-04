@@ -1,0 +1,418 @@
+{
+  "id": "hemp_milk_10L",
+  "icon": "🌱",
+  "category": "milk",
+  "machineCompatible": true,
+  "description": "นมเมล็ดกัญชงโฮมเมด 10 ลิตร สกัดด้วยเครื่องอัตโนมัติ ควบคุมอุณหภูมิ 80°C คงคุณค่าโปรตีนสมบูรณ์ (Complete Protein) และกรดไขมันโอเมก้า 3-6 สูง หอมมันจากเมล็ดกัญชงปอกเปลือกแท้ 100% ซูเปอร์ฟู้ดเพื่อสุขภาพ",
+  "total_time": 40,
+  "target_temp": 80,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_hemp_milk_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "นมเมล็ดกัญชงโปรตีนสูง 10 ลิตร",
+    "en": "10L High-Protein Hemp Seed Milk"
+  },
+  "images": [
+    "images/milk/hemp_milk/main_1.jpg",
+    "images/milk/hemp_milk/main_2.jpg",
+    "images/milk/hemp_milk/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_hemp",
+  "prepTime": {
+    "th": "5 นาที (เตรียมเมล็ดกัญชง) + 35 นาที (เครื่อง)",
+    "en": "5 mins (prep hemp seeds) + 35 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.7",
+  "intro": {
+    "th": "นมเมล็ดกัญชงโฮมเมดสูตรเข้มข้น ทำง่ายและเร็วที่สุดด้วยเครื่อง AllDrinks System: เพียงล้างเมล็ดกัญชง ปั่นกับน้ำสะอาด เครื่องจะฆ่าเชื้อและสกัดที่อุณหภูมิ 80°C เพื่อรักษาโอเมก้า 3-6 เติมน้ำตาลกรวดและเกลือ กรองให้เนียน แล้วแช่เย็น พร้อมเสิร์ฟ!",
+    "en": "Rich homemade hemp seed milk, the easiest and fastest with AllDrinks System: just rinse hemp hearts, blend with clean water, machine sterilizes and extracts at 80°C to preserve Omega 3-6, adds rock sugar and salt, filters, then chills. Ready to serve!"
+  },
+  "benefits": {
+    "th": "เป็นโปรตีนสมบูรณ์ (Complete Protein) ที่มีกรดอะมิโนจำเป็นครบ 9 ชนิด อุดมไปด้วยกรดไขมันโอเมก้า 3 และ 6 ในสัดส่วนที่สมบูรณ์แบบ ช่วยลดการอักเสบ บำรุงหัวใจ และดีต่อผิวหนัง",
+    "en": "A complete protein containing all 9 essential amino acids. Rich in Omega-3 and Omega-6 fatty acids in a perfect ratio, helps reduce inflammation, supports heart health, and nourishes the skin."
+  },
+  "warnings": {
+    "th": "⚠️ แม้เมล็ดกัญชงจะไม่มี THC (ไม่ทำให้เมา) แต่ผู้ที่แพ้ถั่วหรือเมล็ดพืชควรระวังการปนเปื้อนข้ามสายพันธุ์ (Cross-contamination) ในโรงงานผลิต ผู้ที่รับประทานยาละลายลิ่มเลือดควรปรึกษาแพทย์",
+    "en": "⚠️ Although hemp seeds contain no THC (non-psychoactive), those allergic to nuts or seeds should be cautious of cross-contamination. People on blood thinners should consult a doctor."
+  },
+  "nutrition": {
+    "calories": "50 kcal",
+    "carbs": "2 g",
+    "sugar": "2 g",
+    "protein": "3 g"
+  },
+  "ingredients": [
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับปั่น)", "en": "Clean water (for blending)" },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำสะอาด (สำหรับต้มในเครื่อง)", "en": "Clean water (for machine boiling)" },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เมล็ดกัญชงปอกเปลือก (Hemp Hearts)", "en": "Shelled hemp seeds (Hemp Hearts)" },
+      "amount": 800,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "น้ำตาลกรวด", "en": "Rock sugar" },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "เกลือป่น", "en": "Salt" },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": { "th": "วานิลลาสกัด (ไม่บังคับ)", "en": "Vanilla extract (optional)" },
+      "amount": 5,
+      "unit": "Milliliter",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เตรียมเมล็ดกัญชง (ล้างและปั่น)",
+        "en": "Prepare hemp seeds (rinse and blend)"
+      },
+      "desc": {
+        "th": "✅ กรุณาเตรียมเมล็ดกัญชง: ล้างน้ำสะอาดให้ผ่านๆ (ไม่ต้องแช่) แล้วปั่นกับน้ำสะอาด {water_blend} จนละเอียดเป็นน้ำนมสีขาวขุ่น เมื่อได้นมกัญชงดิบแล้ว ให้เทลงในหม้อต้มของเครื่อง แล้วกด OK",
+        "en": "✅ Please prepare hemp seeds: rinse briefly with clean water (no soaking needed), then blend with {water_blend} of clean water until it becomes a milky white liquid. Pour the raw hemp milk into the machine tank, then press OK."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 2,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำสะอาดสำหรับต้ม",
+        "en": "Fill clean water for boiling"
+      },
+      "desc": {
+        "th": "เครื่องจะเติมน้ำสะอาด {water_boil} ลงในหม้อต้ม เพื่อรวมกับนมเมล็ดกัญชงที่เตรียมไว้",
+        "en": "Machine fills {water_boil} of clean water into the tank, combining with prepared hemp milk."
+      },
+      "descVariables": {
+        "water_boil": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 3,
+      "function": "Heat Water",
+      "target_value": 100,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มนมกัญชงให้เดือด (100°C)",
+        "en": "Boil hemp milk (100°C)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มนมกัญชงให้เดือดจัด เพื่อฆ่าเชื้อและเตรียมสกัดคุณค่าสารอาหาร",
+        "en": "Machine boils hemp milk to sterilize and prepare for nutrient extraction."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 4,
+      "function": "Chill",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 80°C",
+        "en": "Cool down to 80°C"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมจาก 100°C ลงเหลือ 80°C อย่างแม่นยำ (ความร้อนสูงเกินไปจะทำลายกรดไขมันโอเมก้า 3-6 ที่ไวต่อความร้อน)",
+        "en": "The machine precisely cools milk from 100°C to 80°C (excessive heat destroys heat-sensitive Omega 3-6 fatty acids)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวด เกลือ และวานิลลา",
+        "en": "Add rock sugar, salt, and vanilla"
+      },
+      "desc": {
+        "th": "ระบบจะเติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และวานิลลา {vanilla} (ถ้าใช้) ลงไป พร้อมเปิดระบบกวนจนละลายหมด",
+        "en": "System adds {rock_sugar} of rock sugar, {salt_amount} of salt, and {vanilla} of vanilla (if using), activating stirring until fully dissolved."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 300, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "vanilla": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "outputs_csv": "Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดคุณค่าสารอาหาร (80°C, 10 นาที)",
+        "en": "Extract nutrients (80°C, 10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิ 80°C และกวนเป็นระยะเป็นเวลา 10 นาที เพื่อสกัดรสชาติและสารอาหารจากเมล็ดกัญชงอย่างสมบูรณ์แบบ",
+        "en": "Machine maintains 80°C and stirs periodically for 10 mins to perfectly extract hemp seed flavor and nutrients."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 7,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองกากเมล็ดกัญชงออก",
+        "en": "Filter out hemp seed pulp"
+      },
+      "desc": {
+        "th": "ระบบจะกรองกากออกผ่านตะแกรงละเอียด (กากกัญชงจะน้อยมากและเนียน) ได้นมสีขาวเนียนนุ่ม",
+        "en": "System filters out pulp through fine mesh (hemp pulp is minimal and smooth), yielding creamy white hemp milk."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมินมเมล็ดกัญชงเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ",
+        "en": "Machine cools hemp milk to 4°C, ready to serve ice-cold."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "นมเมล็ดกัญชงพร้อมเสิร์ฟ",
+        "en": "Hemp milk ready to serve"
+      },
+      "desc": {
+        "th": "✅ นมเมล็ดกัญชง 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Hemp milk at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนนมเมล็ดกัญชงออกสู่ภาชนะ",
+        "en": "Transfer hemp milk to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายนมเมล็ดกัญชงออกจากหม้อต้ม กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring hemp milk out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ล้างเมล็ดกัญชง (ไม่ต้องแช่)",
+        "en": "Rinse hemp seeds (no soaking needed)"
+      },
+      "desc": {
+        "th": "นำเมล็ดกัญชงปอกเปลือก {hemp_amount} มาล้างผ่านน้ำสะอาดอย่างรวดเร็ว 1-2 รอบ (ไม่ต้องแช่น้ำ เพราะเมล็ดกัญชงนิ่มและดูดซึมน้ำได้ทันที)",
+        "en": "Rinse {hemp_amount} of shelled hemp seeds quickly with clean water 1-2 times (no soaking needed, as hemp hearts are already soft and absorb water instantly)."
+      },
+      "descVariables": {
+        "hemp_amount": { "amount": 800, "unit": "Gram", "scalable": true }
+      },
+      "image": "images/milk/hemp_milk/man_1.jpg",
+      "tips": {
+        "th": "💡 จุดเด่นของนมกัญชงคือ 'ไม่ต้องแช่ข้ามคืน' ทำให้เป็นนมพืชที่เตรียมได้เร็วและสะดวกที่สุดในบรรดานมถั่ว/เมล็ดพืชทั้งหมด",
+        "en": "💡 The biggest advantage of hemp milk is 'no overnight soaking', making it the fastest and most convenient plant milk to prepare."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ปั่นเมล็ดกัญชงกับน้ำสะอาด",
+        "en": "Blend hemp seeds with water"
+      },
+      "desc": {
+        "th": "นำเมล็ดกัญชงที่ล้างแล้วไปปั่นกับน้ำสะอาด {water_blend} ด้วยความเร็วสูงประมาณ 1-2 นาที จนละเอียดเป็นน้ำนมสีขาว",
+        "en": "Blend the rinsed hemp seeds with {water_blend} of clean water on high speed for 1-2 minutes until it becomes white milk."
+      },
+      "descVariables": {
+        "water_blend": { "amount": 2, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/hemp_milk/man_2.jpg",
+      "tips": {
+        "th": "💡 อย่าปั่นนานเกินไป (เกิน 2 นาที) เพราะความร้อนจากใบมีดอาจทำให้ไขมันดีในกัญชงออกซิไดซ์และเกิดรสขมได้",
+        "en": "💡 Do not over-blend (over 2 mins), as heat from the blades can oxidize the good fats in hemp and cause bitterness."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ต้มและสกัดที่อุณหภูมิเหมาะสม",
+        "en": "Boil and extract at proper temperature"
+      },
+      "desc": {
+        "th": "เทนมกัญชงดิบและน้ำสะอาด {water_boil} ลงในหม้อใหญ่ ต้มให้เดือด (100°C) แล้วลดไฟลง รอให้อุณหภูมิลดเหลือ 80°C แช่สกัด 10 นาที คนเบาๆ เป็นระยะ",
+        "en": "Pour raw hemp milk and {water_boil} of clean water into a large pot. Boil to 100°C, then reduce heat. Wait until temperature drops to 80°C. Steep for 10 mins, stirring gently occasionally."
+      },
+      "descVariables": {
+        "water_boil": { "amount": 8, "unit": "Liter", "scalable": true }
+      },
+      "image": "images/milk/hemp_milk/man_3.jpg",
+      "tips": {
+        "th": "💡 การรักษาอุณหภูมิที่ 80°C เป็นหัวใจสำคัญในการคงคุณค่ากรดไขมันโอเมก้า 3-6 ที่สลายตัวง่ายเมื่อโดนความร้อนสูง",
+        "en": "💡 Maintaining 80°C is crucial to preserve delicate Omega 3-6 fatty acids, which degrade under high heat."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ปรุงรสและกรอง",
+        "en": "Season and strain"
+      },
+      "desc": {
+        "th": "เติมน้ำตาลกรวด {rock_sugar}, เกลือ {salt_amount} และวานิลลา {vanilla} (ถ้าใช้) คนจนละลาย กรองผ่านผ้าขาวบางหรือกระชอนตาถี่",
+        "en": "Add {rock_sugar} of rock sugar, {salt_amount} of salt, and {vanilla} of vanilla (if using), stir until dissolved. Strain through cheesecloth or fine mesh sieve."
+      },
+      "descVariables": {
+        "rock_sugar": { "amount": 300, "unit": "Gram", "scalable": true },
+        "salt_amount": { "amount": 2, "unit": "Gram", "scalable": true },
+        "vanilla": { "amount": 5, "unit": "Milliliter", "scalable": true }
+      },
+      "image": "images/milk/hemp_milk/man_4.jpg",
+      "tips": {
+        "th": "💡 กากเมล็ดกัญชงที่เหลือมีปริมาณน้อยมากและนุ่มนิ่ม สามารถนำไปผสมในแป้งทำขนมปัง สมูทตี้ หรือโรยบนสลัดได้ทันทีโดยไม่ต้องอบแห้ง",
+        "en": "💡 The leftover hemp pulp is minimal and very soft. It can be added directly to bread dough, smoothies, or sprinkled on salads without drying."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "ทิ้งให้เย็นที่อุณหภูมิห้องก่อน แล้วนำเข้าตู้เย็นอย่างน้อย 1-2 ชั่วโมง เสิร์ฟเย็นจัด เขย่าก่อนเสิร์ฟเพราะนมอาจแยกชั้นเล็กน้อย",
+        "en": "Cool to room temperature, then refrigerate for at least 1-2 hours. Serve ice-cold. Shake before serving as the milk may separate slightly."
+      },
+      "descVariables": {},
+      "image": "images/milk/hemp_milk/man_5.jpg",
+      "tips": {
+        "th": "💡 นมกัญชงโฮมเมดควรเก็บในขวดแก้วทึบแสงในตู้เย็นได้นาน 4-5 วัน เพื่อป้องกันไขมันดีไม่ให้เหม็นหืนจากแสงและออกซิเจน",
+        "en": "💡 Homemade hemp milk should be stored in an opaque glass bottle in the fridge for 4-5 days to prevent good fats from going rancid due to light and oxygen."
+      }
+    }
+  ]
+}
