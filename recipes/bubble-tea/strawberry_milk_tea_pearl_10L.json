@@ -1,0 +1,409 @@
+{
+  "id": "strawberry_milk_tea_pearl_10L",
+  "icon": "🍓🧋",
+  "category": "bubble-tea",
+  "machineCompatible": true,
+  "description": "ชาดำ/ชาเขียว 40g + สตรอว์เบอร์รี่ 800g + ครีมเมอร์ 300g สกัดชา 90°C 5 นาที",
+  "total_time": 60,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_strawberry_milk_tea_pearl_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชานมสตรอว์เบอร์รี่ไข่มุก 10 ลิตร",
+    "en": "10L Strawberry Milk Tea with Pearl"
+  },
+  "images": [
+    "images/bubble-tea/strawberry_milk_tea_pearl/main_1.jpg",
+    "images/bubble-tea/strawberry_milk_tea_pearl/main_2.jpg",
+    "images/bubble-tea/strawberry_milk_tea_pearl/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_strawberry_milk_tea",
+  "prepTime": {
+    "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+    "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "cookTime": {
+    "th": "60 นาที (รวมเตรียมและเครื่อง)",
+    "en": "60 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "สัมผัสความหอมหวานสดชื่นของ ชานมสตรอว์เบอร์รี่ไข่มุกสูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ใบชาคุณภาพสูง 40 กรัม สกัดที่ 90°C เป็นเวลา 5 นาที เพื่อดึงกลิ่นหอมโดยไม่ขม จากนั้นผสมกับเนื้อสตรอว์เบอร์รี่แท้ 800 กรัม และครีมเมอร์ 300 กรัม ที่อุณหภูมิ 80°C เพื่อให้เนื้อชานมเนียนละเอียด สีสวยชมพูพาสเทล เข้ากันได้อย่างลงตัวกับไข่มุกเหนียวนุ่ม",
+    "en": "Experience the sweet, refreshing taste of our Premium Strawberry Milk Tea with Pearl in a 10-liter batch. This recipe uses 40g of high-quality tea leaves extracted at 90°C for 5 mins to bring out the aroma without bitterness. It is then blended with 800g of real strawberry puree and 300g of creamer at 80°C for a smooth, beautiful pastel-pink texture, perfectly paired with chewy tapioca pearls."
+  },
+  "benefits": {
+    "th": "สตรอว์เบอร์รี่อุดมไปด้วยวิตามินซีและสารต้านอนุมูลอิสระ ผสานกับพลังงานจากนมและชา ให้รสชาติหอมหวาน ดื่มง่าย เป็นที่ชื่นชอบของเด็กและผู้ใหญ่",
+    "en": "Strawberries are rich in Vitamin C and antioxidants, combined with energy from milk and tea. It offers a sweet, aromatic, and easy-to-drink flavor loved by both kids and adults."
+  },
+  "warnings": {
+    "th": "⚠️ มีปริมาณน้ำตาลและคาเฟอีน ผู้ที่ไวต่อคาเฟอีนควรหลีกเลี่ยงการดื่มช่วงเย็น ไข่มุกอาจเป็นอันตรายจากการสำลักในเด็กเล็ก ควรดูแลอย่างใกล้ชิด",
+    "en": "⚠️ Contains sugar and caffeine. Those sensitive to caffeine should avoid drinking in the evening. Tapioca pearls may pose a choking hazard for young children; supervise closely."
+  },
+  "nutrition": {
+    "calories": "85 kcal",
+    "carbs": "18 g",
+    "sugar": "15 g",
+    "protein": "1 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 7,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบชาดำหรือชาเขียวคุณภาพดี",
+        "en": "High-quality black or green tea leaves"
+      },
+      "amount": 40,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เนื้อสตรอว์เบอร์รี่บดหรือไซรัปสตรอว์เบอร์รี่เข้มข้น",
+        "en": "Strawberry puree or concentrated strawberry syrup"
+      },
+      "amount": 800,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ครีมเมอร์ผง (Non-dairy creamer)",
+        "en": "Non-dairy creamer powder"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+        "en": "Sugar (adjustable to taste)"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ไข่มุกดำ (สำหรับเตรียมแยก)",
+        "en": "Black tapioca pearls (for separate preparation)"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 7,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 30,
+      "duration_unit": "minute",
+      "timeout": 60,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 90°C (สำหรับสกัดชา)",
+        "en": "Warm water to 90°C (for tea extraction)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 90°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงกลิ่นหอมของชาโดยไม่ทำให้ขม",
+        "en": "The machine will warm water to 90°C, the optimal temperature to extract tea aroma without making it bitter."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 40,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่ใบชาในตะกร้า",
+        "en": "Add tea leaves in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ใบชา {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of tea leaves (in a fine mesh basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 40,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดกลิ่นและรสชาติชา (5 นาที)",
+        "en": "Extract tea aroma and flavor (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 90°C อย่างแม่นยำเป็นเวลา 5 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+        "en": "Machine precisely maintains 90°C for 5 mins with gentle circulation and stirring."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าใบชาออก",
+        "en": "Remove tea basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบชาออกทันที แล้วกด OK (การแช่นานเกินไปจะทำให้ชาขม)",
+        "en": "Time is up. Please remove the tea basket immediately and press OK (over-steeping will make the tea bitter)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1300,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมสตรอว์เบอร์รี่ ครีมเมอร์ และน้ำตาล",
+        "en": "Add strawberry, creamer, and sugar"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่เนื้อสตรอว์เบอร์รี่ ครีมเมอร์ และน้ำตาลรวม {ingredient} ลงไป พร้อมเปิดระบบกวนความเร็วสูงเพื่อให้เกิดอิมัลชัน",
+        "en": "System alerts to add {ingredient} of strawberry, creamer, and sugar, while activating high-speed stirring for emulsification."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 80,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+        "en": "Mix until smooth (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 80°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้เนื้อชานมเนียนเป็นเนื้อเดียวกัน ไม่แยกชั้น",
+        "en": "Machine lowers temperature to 80°C and stirs continuously for 3 mins to ensure the milk tea is perfectly smooth and homogenous."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชานมที่เย็นสดชื่น พร้อมผสมไข่มุก",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the milk tea is refreshingly cold and ready to be served with pearls."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชานมสตรอว์เบอร์รี่พร้อมใช้งาน",
+        "en": "Strawberry Milk Tea ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชานมออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the milk tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ต้มไข่มุกให้เหนียวนุ่ม",
+        "en": "Boil tapioca pearls to perfect chewiness"
+      },
+      "desc": {
+        "th": "ต้มน้ำให้เดือดจัด (อัตราส่วนน้ำ 10 ส่วน ต่อ ไข่มุก 1 ส่วน) เทไข่มุก {pearls} ลงไป คนทันทีเพื่อไม่ให้ติดก้นหม้อ ต้ม 20 นาที ปิดไฟ ปิดฝาหม้อทิ้งไว้ (焖) อีก 20 นาที",
+        "en": "Boil water vigorously (10 parts water to 1 part pearls). Add {pearls} of pearls, stir immediately to prevent sticking. Boil for 20 mins, turn off heat, cover and let rest (steep) for another 20 mins."
+      },
+      "descVariables": {
+        "pearls": {
+          "amount": 1000,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/bubble-tea/strawberry_milk_tea_pearl/man_1.jpg",
+      "tips": {
+        "th": "💡 ขั้นตอนการ 'ปิดฝา焖 (Rest)' สำคัญมาก! จะทำให้ไข่มุกสุกถึงใจกลางโดยที่ภายนอกไม่เละ ได้ความเหนียวนุ่ม (Q-texture) ที่สมบูรณ์แบบ",
+        "en": "💡 The 'resting' step is crucial! It ensures the pearls are cooked through to the center without the outside becoming mushy, achieving the perfect Q-texture."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ล้างและแช่ไข่มุกในน้ำเชื่อม",
+        "en": "Rinse and soak pearls in syrup"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว ให้เทไข่มุกใส่กระชอน ล้างผ่านน้ำเย็นจัดทันทีเพื่อหยุดความร้อนและล้างเมือกออก จากนั้นแช่ไข่มุกในน้ำเชื่อมดำหรือน้ำผึ้งบางๆ เพื่อความเงางามและไม่ติดกัน",
+        "en": "When time is up, strain the pearls and rinse immediately under ice-cold water to stop the cooking and remove starch. Then, soak the pearls in a light brown sugar syrup or honey to keep them glossy and prevent sticking."
+      },
+      "descVariables": {},
+      "image": "images/bubble-tea/strawberry_milk_tea_pearl/man_2.jpg",
+      "tips": {
+        "th": "💡 ไข่มุกที่ต้มแล้วควรใช้ให้หมดภายใน 4-6 ชั่วโมง หากทิ้งไว้นานเกินไป ไข่มุกจะแข็งและสูญเสียความเหนียวนุ่ม",
+        "en": "💡 Cooked pearls should be used within 4-6 hours. If left too long, they will harden and lose their chewy texture."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมชานมด้วยเครื่อง",
+        "en": "Prepare milk tea with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-9 เพื่อสกัดชา {tea} ที่ 90°C เป็นเวลา 5 นาที จากนั้นเติมสตรอว์เบอร์รี่ ครีมเมอร์ และน้ำตาล แล้วลดอุณหภูมิเหลือ 10°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-9 to extract {tea} of tea at 90°C for 5 mins, then add strawberry, creamer, and sugar, and chill to 10°C."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 40,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/bubble-tea/strawberry_milk_tea_pearl/man_3.jpg",
+      "tips": {
+        "th": "💡 การแยกขั้นตอนการสกัดชาออกก่อนเติมครีมเมอร์และสตรอว์เบอร์รี่ ช่วยป้องกันไม่ให้ชาขมเกินไป และทำให้ครีมเมอร์ละลายได้เนียนสนิทโดยไม่จับตัวเป็นก้อน",
+        "en": "💡 Separating the tea extraction step before adding creamer and strawberry prevents the tea from becoming too bitter and ensures the creamer dissolves smoothly without clumping."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การประกอบแก้วและเสิร์ฟ",
+        "en": "Cup assembly and serving"
+      },
+      "desc": {
+        "th": "ตักไข่มุกประมาณ 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชานมสตรอว์เบอร์รี่ที่เตรียมไว้ตามลงไปจนเต็มแก้ว ปิดฝาและเสิร์ฟทันที พร้อมหลอดดูดไข่มุกขนาดใหญ่",
+        "en": "Scoop about 50-80g of tapioca pearls into the bottom of the cup. Fill the cup with ice. Pour the prepared strawberry milk tea over the ice until full. Seal and serve immediately with a wide boba straw."
+      },
+      "descVariables": {},
+      "image": "images/bubble-tea/strawberry_milk_tea_pearl/man_4.jpg",
+      "tips": {
+        "th": "💡 การเขย่าแก้วเบาๆ ก่อนเสิร์ฟ (Shake) จะช่วยให้กลิ่นหอมของสตรอว์เบอร์รี่และเนื้อนมผสานกันได้ดีขึ้น ให้รสชาติที่กลมกล่อมและสีสันสวยงามในทุกอึก",
+        "en": "💡 Gently shaking the cup before serving helps blend the strawberry aroma and creamy texture, ensuring a balanced flavor and beautiful color in every sip."
+      }
+    }
+  ]
+}
