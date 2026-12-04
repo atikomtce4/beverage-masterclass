@@ -1,0 +1,25 @@
+[green_tea_10L.json]
+ขอสูตรทำน้ำ ผึ้งมะนาว ขนาด 10 ลิตร ตามรูปแบบไฟล์ JSON อ้างอิงที่ผมส่งให้
+
+
+ขอ เฉพาะ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3   ไม่ต้องสร้างภาพให้ผมนะ แต่ต้องตรวจสอบ ความถูกต้อง ของ อุปกรณ์ใน prompt ต้องเหมือนกันทุกภาพ เช่น ต้มใช้เตาไฟฟ้า รุ่นเดียวกัน , หม้อใช้รุ่นเดียวกัน , วัสดุใส่น้ำต้องเป็นรูปแบบเดียวกัน  จะได้รู้สึกถึงความต่อเนื่องของภาพ
+
+Prompt: Professional food photography, a beautiful clear glass pitcher filled with light yellowish-green fresh Indian gooseberry and honey drink, fresh condensation droplets on the glass. Placed on a clean white marble counter next to a small wooden bowl of fresh green gooseberries, a wooden honey dipper dripping golden honey, and a sprig of mint. Bright natural morning light, soft shadows, clean modern kitchen background, appetizing, high detail, 8k resolution, aspect ratio 4:3.
+
+Prompt: Professional food photography, a sleek modern automated beverage machine dispensing smooth, light yellowish-green gooseberry honey drink into a clear glass. Warm inviting lighting, gentle steam rising from the glass. Background slightly blurred showing a clean commercial kitchen with stainless steel surfaces. High detail, photorealistic, commercial advertisement style, aspect ratio 4:3.
+
+Prompt: Professional food photography, top-down angled flat lay shot of fresh vibrant green Indian gooseberries, sparkling rock sugar crystals, a pinch of sea salt, a small glass jar of golden pure honey, and a small splash of light yellowish-green gooseberry drink on a clean white marble countertop. Soft diffused lighting, high detail, appetizing, minimalist composition, aspect ratio 4:3.
+
+Prompt: Professional food photography, close-up shot of fresh green Indian gooseberries being slightly crushed with a wooden pestle on a clean wooden cutting board. In the soft-focus background, a large transparent glass bowl of clean water sits on a white marble kitchen counter. Bright natural light, clean modern kitchen background, high detail, photorealistic, aspect ratio 4:3.
+
+Prompt: Professional food photography, the same large brushed stainless steel commercial brewing pot (20L capacity) filled with vigorously boiling clear water, sitting on the sleek black glass-ceramic induction cooktop with digital touch controls. Large steam bubbles rising, bright natural light, clean modern kitchen background with white marble countertops, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a long-handled wooden spoon stirring rock sugar and sea salt into the hot water inside the same large brushed stainless steel commercial brewing pot, which is sitting on the sleek black glass-ceramic induction cooktop with digital touch controls. Gentle steam rising, warm inviting lighting, clean modern kitchen background, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a fine mesh stainless steel strainer basket filled with slightly crushed fresh green gooseberries being gently lowered into the hot water inside the same large brushed stainless steel commercial brewing pot, sitting on the sleek black glass-ceramic induction cooktop. The water is starting to turn a light yellowish-green color. Warm inviting lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a hand using tongs to lift the fine mesh stainless steel strainer basket (containing crushed gooseberries) out of the same large brushed stainless steel commercial brewing pot, which sits on the sleek black glass-ceramic induction cooktop. A clear glass digital thermometer is clipped to the pot's edge, clearly displaying "50°C". Gentle steam, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, golden pure honey being poured from a clear glass jar into the light yellowish-green drink inside the same large brushed stainless steel commercial brewing pot (now turned off, sitting on the sleek black glass-ceramic induction cooktop). A long-handled wooden spoon is gently stirring the mixture. Bright clean lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, the finished light yellowish-green gooseberry honey drink being carefully poured from a matching large brushed stainless steel commercial pitcher into elegant clear glass bottles. Placed on a clean white marble counter. In the soft-focus background, the same large brushed stainless steel commercial brewing pot rests on the sleek black glass-ceramic induction cooktop. Refreshing, vibrant, commercial food photography, high detail, aspect ratio 4:3.

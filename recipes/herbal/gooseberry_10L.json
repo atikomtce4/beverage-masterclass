@@ -1,0 +1,519 @@
+{
+  "id": "gooseberry_10L",
+  "icon": "🍏",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำมะขามป้อมสด 10 ลิตร สูตร Vitamin C Bomb สกัดจากมะขามป้อมสดคุณภาพดี ผสมน้ำผึ้งแท้และเกลือเล็กน้อยเพื่อตัดรสฝาด ดื่มอุ่นๆ หรือเย็นช่วยเสริมภูมิคุ้มกัน แก้ไอ และบำรุงผิวพรรณ",
+  "total_time": 50,
+  "target_temp": 50,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_gooseberry_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำมะขามป้อมสด (วิตามินซีสูง/แก้ไอ)",
+    "en": "Fresh Indian Gooseberry Juice (High Vitamin C/Soothes Cough)"
+  },
+  "images": [
+    "images/herbal/gooseberry/main_1.jpg",
+    "images/herbal/gooseberry/main_2.jpg",
+    "images/herbal/gooseberry/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_gooseberry",
+  "prepTime": {
+    "th": "10 นาที",
+    "en": "10 mins"
+  },
+  "cookTime": {
+    "th": "40 นาที",
+    "en": "40 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "สัมผัสรสชาติเปรี้ยวฝาดอันเป็นเอกลักษณ์และสรรพคุณเสริมภูมิคุ้มกันของ น้ำมะขามป้อมสด ปริมาณ 10 ลิตร สูตรนี้ใช้มะขามป้อมสด 800 กรัม ล้างสะอาดและบุบเล็กน้อย ต้มสกัดที่ 95°C นาน 15 นาที เพื่อดึงวิตามินซีและสารแทนนินออกมาอย่างเต็มที่ ผสมน้ำผึ้งแท้ 400 กรัม ที่อุณหภูมิ 50°C เพื่อรักษาเอนไซม์ และเพิ่มเกลือเล็กน้อยเพื่อตัดรสฝาด ให้รสเปรี้ยวหวานกลมกล่อม ดื่มได้ทั้งร้อนและเย็น",
+    "en": "Experience the unique sour-astringent taste and immune-boosting benefits of Fresh Indian Gooseberry Juice in a 10-liter batch. This recipe uses 800g of fresh gooseberries, washed and slightly crushed, extracted at 95°C for 15 minutes to maximize Vitamin C and tannins. Blended with 400g of pure honey at 50°C to preserve enzymes, plus a pinch of salt to balance astringency. Smooth sour-sweet taste, enjoyable hot or iced."
+  },
+  "benefits": {
+    "th": "มะขามป้อมมีวิตามินซีสูงมาก (สูงกว่าส้ม 20 เท่า) ช่วยเสริมภูมิคุ้มกัน แก้ไอ บรรเทาอาการเจ็บคอ มีสารต้านอนุมูลอิสระสูง บำรุงผิวพรรณ และช่วยระบบย่อยอาหาร น้ำผึ้งช่วยบรรเทาอาการไอและให้พลังงานธรรมชาติ",
+    "en": "Indian gooseberry contains extremely high Vitamin C (20x more than oranges), boosts immunity, soothes coughs and sore throats. High in antioxidants, nourishes skin, and aids digestion. Honey soothes coughs and provides natural energy."
+  },
+  "warnings": {
+    "th": "⚠️ ผู้ที่มีภาวะกรดในกระเพาะสูงหรือเป็นโรคกระเพาะควรดื่มหลังอาหารและในปริมาณที่เหมาะสม มะขามป้อมมีฤทธิ์ระบายเล็กน้อย ผู้ที่มีท้องเสียง่ายควรลดปริมาณ สตรีมีครรภ์ควรปรึกษาแพทย์ก่อนดื่ม",
+    "en": "⚠️ People with high stomach acid or gastric ulcers should consume after meals and in moderation. Gooseberry has mild laxative effects; those with sensitive stomachs should reduce quantity. Pregnant women should consult a doctor before consumption."
+  },
+  "nutrition": {
+    "calories": "45 kcal",
+    "carbs": "10 g",
+    "sugar": "8 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "มะขามป้อมสด (ล้างสะอาด บุบเล็กน้อย)",
+        "en": "Fresh Indian gooseberries (washed, slightly crushed)"
+      },
+      "amount": 800,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "Sugar"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสฝาด)",
+        "en": "Salt (a pinch to balance astringency)"
+      },
+      "amount": 3,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำผึ้งแท้",
+        "en": "Pure honey"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 50,
+      "duration_unit": "minute",
+      "timeout": 100,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำพร้อมระบบวน",
+        "en": "Heat Water with Circulation"
+      },
+      "desc": {
+        "th": "เครื่องจะเริ่มต้นต้มน้ำพร้อมกับเปิดวาล์วน้ำวน เพื่อให้อุณหภูมิทั่วถึงกันอย่างรวดเร็วจนถึง 95°C",
+        "en": "The machine will start heating while activating circulation for rapid, precise heating to 95°C."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 203,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลทรายและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 203,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลายน้ำตาล",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 95°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 95°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 800,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่มะขามป้อมในตะกร้า",
+        "en": "Add gooseberries in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่มะขามป้อมสดที่บุบแล้ว {ingredient} (ในตะกร้า) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of slightly crushed fresh gooseberries (in a basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 800,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 15,
+      "duration_unit": "minute",
+      "timeout": 25,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดวิตามินซีและรสชาติ (15 นาที)",
+        "en": "Extract Vitamin C and Flavor (15 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 95°C อย่างแม่นยำเป็นเวลา 15 นาที พร้อมระบบวนน้ำและกวน เพื่อสกัดวิตามินซีและรสชาติจากมะขามป้อมออกมาอย่างเต็มที่ (ไม่ต้มนานเกินไปเพื่อรักษาสารอาหาร)",
+        "en": "Machine precisely maintains 95°C for 15 mins with circulation and stirring to fully extract Vitamin C and flavor from gooseberries (not too long to preserve nutrients)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้ามะขามป้อมออก",
+        "en": "Remove gooseberry basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้ามะขามป้อมออก แล้วกด OK (การแช่นานเกินไปอาจทำให้รสฝาดเพิ่มขึ้น)",
+        "en": "Time is up. Please remove the gooseberry basket and press OK (over-steeping may increase astringency)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 50°C (เตรียมผสมน้ำผึ้ง)",
+        "en": "Rapidly Chill to 50°C (Prepare for honey)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 50°C อย่างรวดเร็ว (ร้อนเกิน 60°C จะทำลายเอนไซม์และคุณค่าในน้ำผึ้ง)",
+        "en": "Activate cooling system to rapidly chill to 50°C (above 60°C destroys honey enzymes and nutrients)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "Add Ingredient",
+      "target_value": 400,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำผึ้ง",
+        "en": "Add honey"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำผึ้ง {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of honey, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Hold Temp",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อผสมน้ำผึ้ง",
+        "en": "Maintain Temp for Honey Blending"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 50°C ต่อเนื่องเป็นเวลา 3 นาที เพื่อให้ส่วนผสมละลายเข้ากันอย่างสมบูรณ์ โดยไม่ทำลายคุณค่าของน้ำผึ้ง",
+        "en": "The machine will maintain 50°C for 3 minutes to ensure complete blending without destroying honey's nutritional value."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 11,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำมะขามป้อมพร้อมเสิร์ฟ",
+        "en": "Gooseberry juice ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำมะขามป้อมออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Gooseberry juice out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำและมะขามป้อม",
+        "en": "Prepare water and gooseberries"
+      },
+      "desc": {
+        "th": "เตรียมน้ำสะอาด {water} ใส่หม้อต้มขนาดใหญ่ เปิดไฟกลางค่อนข้างแรง รอจนน้ำเริ่มเดือด ระหว่างนี้ให้ล้างมะขามป้อมสดให้สะอาด แล้วบุบเล็กน้อยให้แตก (ใช้สากหรือหลังมีดบุบ)",
+        "en": "Prepare {water} liters of clean water in a large pot. Heat on medium-high until it starts to boil. Meanwhile, wash fresh gooseberries thoroughly, then slightly crush them (use a pestle or back of a knife)."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/gooseberry/man_1.jpg",
+      "tips": {
+        "th": "💡 การบุบมะขามป้อมให้แตกเล็กน้อยจะช่วยให้สกัดวิตามินซีและรสชาติออกมาได้ดีขึ้น ไม่ต้องบุบจนเละ แค่ให้ผิวแตกก็พอ",
+        "en": "💡 Slightly crushing gooseberries helps extract Vitamin C and flavor better. No need to mash completely, just break the skin."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้เดือดจัด",
+        "en": "Boil the water"
+      },
+      "desc": {
+        "th": "เมื่อน้ำเดือดจัด (ประมาณ 100°C) ให้ลดไฟลงเล็กน้อยเพื่อให้น้ำเดือดปุดๆ อย่างสม่ำเสมอ ไม่ให้ล้นหม้อ",
+        "en": "When water reaches a rolling boil (around 100°C), reduce heat slightly to maintain a steady simmer without overflowing."
+      },
+      "descVariables": {},
+      "image": "images/herbal/gooseberry/man_2.jpg",
+      "tips": {
+        "th": "💡 สังเกตฟองน้ำเดือด: ถ้าฟองใหญ่และเดือดแรง แสดงว่าอุณหภูมิพร้อมแล้ว",
+        "en": "💡 Watch the bubbles: large, vigorous bubbles indicate the water is ready."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาล เกลือ และคนให้ละลาย",
+        "en": "Add sugar, salt, and stir"
+      },
+      "desc": {
+        "th": "ใส่น้ำตาลทราย {sugar} และเกลือ {salt} ลงไปในน้ำร้อน คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "Add {sugar} of sugar and {salt} of salt into the hot water. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 3,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/gooseberry/man_3.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยช่วยตัดรสฝาดตามธรรมชาติของมะขามป้อม และดึงรสเปรี้ยวหวานให้กลมกล่อมขึ้น",
+        "en": "💡 A pinch of salt cuts the natural astringency of gooseberries and enhances the sour-sweet balance."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ใส่มะขามป้อมและสกัด (15 นาที)",
+        "en": "Add gooseberries and extract (15 mins)"
+      },
+      "desc": {
+        "th": "นำมะขามป้อมสดที่บุบแล้ว {gooseberry} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว หย่อนลงไปแช่ในน้ำร้อน ปิดฝาหม้อ ลดไฟให้อ่อนที่สุด แช่ทิ้งไว้ Exactly 15 นาที น้ำจะเปลี่ยนเป็นสีเหลืองอ่อนและมีกลิ่นหอม",
+        "en": "Place {gooseberry} of slightly crushed fresh gooseberries (in a filter bag or basket) into the hot water. Cover the pot, reduce heat to the lowest setting, and steep for exactly 15 minutes. The water will turn light yellow and become fragrant."
+      },
+      "descVariables": {
+        "gooseberry": {
+          "amount": 800,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/gooseberry/man_4.jpg",
+      "tips": {
+        "th": "💡 มะขามป้อมต้องการเวลาสกัดที่สั้นกว่าสมุนไพรอื่น (เช่น ขมิ้น) เพื่อรักษาวิตามินซี ไม่ควรเกิน 20 นาทีเพื่อป้องกันรสฝาดที่มากเกินไป",
+        "en": "💡 Gooseberries need shorter extraction time than other herbs (like turmeric) to preserve Vitamin C. Do not exceed 20 minutes to avoid excessive astringency."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": true,
+      "title": {
+        "th": "ยกถุงมะขามป้อมออกและพักให้เย็น",
+        "en": "Remove gooseberry bag and cool down"
+      },
+      "desc": {
+        "th": "ครบ 15 นาที ให้ยกถุงมะขามป้อมออกทันที บีบเอาน้ำที่เหลือออกเล็กน้อย แล้วทิ้งกากไป พักน้ำมะขามป้อมไว้จนอุณหภูมิลดลงเหลือ 50°C (ใช้เทอร์โมมิเตอร์วัด)",
+        "en": "After 15 mins, remove the gooseberry bag immediately. Squeeze out remaining liquid gently, discard residue, and let cool until temperature reaches 50°C (use a thermometer)."
+      },
+      "descVariables": {},
+      "image": "images/herbal/gooseberry/man_5.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 50°C คือจุดที่สมบูรณ์แบบที่สุดในการรักษาเอนไซม์และสารต้านอนุมูลอิสระในน้ำผึ้ง ห้ามใส่น้ำผึ้งตอนน้ำร้อนเด็ดขาด",
+        "en": "💡 50°C is the perfect temperature to preserve enzymes and antioxidants in honey. Never add honey to hot water."
+      }
+    },
+    {
+      "step": 6,
+      "scalable": true,
+      "title": {
+        "th": "ผสมน้ำผึ้ง",
+        "en": "Mix honey"
+      },
+      "desc": {
+        "th": "เมื่ออุณหภูมิ 50°C เติมน้ำผึ้ง {honey} ลงไป คนให้เข้ากันจนละลายหมด",
+        "en": "When temperature is 50°C, add {honey} of honey. Stir well until fully dissolved."
+      },
+      "descVariables": {
+        "honey": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/gooseberry/man_6.jpg",
+      "tips": {
+        "th": "💡 น้ำผึ้งช่วยเพิ่มความหวานธรรมชาติและเสริมสรรพคุณแก้ไอ ทำให้รสชาติกลมกล่อมขึ้นโดยไม่กลบรสเปรี้ยวของมะขามป้อม",
+        "en": "💡 Honey adds natural sweetness and enhances cough-soothing benefits, balancing the flavor without overpowering the gooseberry's sourness."
+      }
+    },
+    {
+      "step": 7,
+      "scalable": false,
+      "title": {
+        "th": "บรรจุขวดและเสิร์ฟ",
+        "en": "Bottle and serve"
+      },
+      "desc": {
+        "th": "คนให้เข้ากันอีกครั้ง แล้วบรรจุขวดขณะยังอุ่น หรือรอให้เย็นแล้วแช่ตู้เย็น เสิร์ฟอุ่นๆ ก่อนนอนเพื่อผ่อนคลาย หรือแช่เย็นดื่มระหว่างวัน",
+        "en": "Stir once more, then bottle while still warm or let cool and refrigerate. Serve warm before bedtime for relaxation, or chill for daytime drinking."
+      },
+      "descVariables": {},
+      "image": "images/herbal/gooseberry/man_7.jpg",
+      "tips": {
+        "th": "💡 น้ำมะขามป้อมน้ำผึ้งสามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าก่อนดื่มทุกครั้ง สามารถอุ่นเล็กน้อยก่อนดื่มเพื่อรสชาติที่ดีที่สุด ควรใช้ขวดแก้วเพื่อรักษาคุณภาพ",
+        "en": "💡 Gooseberry honey juice can be stored in the fridge for 5-7 days. Shake well before drinking. Warm slightly before drinking for best taste. Use glass bottles to preserve quality."
+      }
+    }
+  ]
+}

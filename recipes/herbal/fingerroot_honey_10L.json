@@ -1,0 +1,533 @@
+{
+  "id": "fingerroot_honey_10L",
+  "icon": "🫚",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำกระชายน้ำผึ้ง 10 ลิตร สูตรภูมิคุ้มกันทองคำ สกัดจากกระชายสดคุณภาพดี ผสมน้ำผึ้งแท้และพริกไทยดำเล็กน้อยเพื่อเพิ่มการดูดซึมสารแพนดูราทิน เอ (Panduratin A) ดื่มอุ่นๆ ช่วยขับลม บำรุงร่างกาย และเสริมภูมิต้านทาน",
+  "total_time": 45,
+  "target_temp": 50,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_fingerroot_honey_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำกระชายน้ำผึ้ง (เสริมภูมิคุ้มกัน/ขับลม)",
+    "en": "Fingerroot Honey Tonic (Immune Boost/Relieves Bloating)"
+  },
+  "images": [
+    "images/herbal/fingerroot_honey/main_1.jpg",
+    "images/herbal/fingerroot_honey/main_2.jpg",
+    "images/herbal/fingerroot_honey/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_fingerroot_honey",
+  "prepTime": {
+    "th": "15 นาที",
+    "en": "15 mins"
+  },
+  "cookTime": {
+    "th": "30 นาที",
+    "en": "30 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "สัมผัสความหอมเผ็ดร้อนอันเป็นเอกลักษณ์และสรรพคุณเสริมภูมิคุ้มกันของ น้ำกระชายน้ำผึ้ง ปริมาณ 10 ลิตร สูตรนี้ใช้กระชายสดล้างสะอาดหั่นแว่น 400 กรัม ต้มสกัดที่ 95°C นาน 15 นาที เพื่อดึงสารแพนดูราทิน เอ (Panduratin A) ออกมาอย่างเต็มที่ ผสมน้ำผึ้งแท้ 500 กรัม ที่อุณหภูมิ 50°C เพื่อรักษาเอนไซม์ และเพิ่มพริกไทยดำป่น 3 กรัม ช่วยเพิ่มการดูดซึม ให้รสหอมหวานกลมกล่อม ดื่มได้ทั้งร้อนและเย็น",
+    "en": "Experience the unique spicy aroma and immune-boosting benefits of Fingerroot Honey Tonic in a 10-liter batch. This recipe uses 400g of washed, sliced fresh fingerroot, extracted at 95°C for 15 minutes to maximize Panduratin A. Blended with 500g of pure honey at 50°C to preserve enzymes, plus 3g of black pepper to boost absorption. Smooth, sweet, and spicy taste, enjoyable hot or iced."
+  },
+  "benefits": {
+    "th": "กระชายมีสารแพนดูราทิน เอ (Panduratin A) และโบเซนเบอร์จิน ที่ช่วยต้านไวรัส เสริมภูมิคุ้มกัน ขับลม แก้ท้องอืด และบำรุงร่างกาย น้ำผึ้งช่วยบรรเทาอาการไอและให้พลังงานธรรมชาติ",
+    "en": "Fingerroot contains Panduratin A and Boesenbergin, which help fight viruses, boost immunity, relieve bloating, and nourish the body. Honey soothes coughs and provides natural energy."
+  },
+  "warnings": {
+    "th": "⚠️ ผู้ที่มีภาวะร้อนในบ่อยครั้ง มีแผลในกระเพาะอาหาร หรือความดันโลหิตสูงควรดื่มในปริมาณที่เหมาะสม กระชายมีฤทธิ์ร้อน อาจทำให้ร่างกายร้อนเกินไปหากดื่มมากเกินไป สตรีมีครรภ์ควรปรึกษาแพทย์",
+    "en": "⚠️ People who frequently experience internal heat, have stomach ulcers, or high blood pressure should consume in moderation. Fingerroot has heating properties. Pregnant women should consult a doctor."
+  },
+  "nutrition": {
+    "calories": "45 kcal",
+    "carbs": "10 g",
+    "sugar": "8 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "กระชายสด (ล้างสะอาด หั่นแว่นบาง)",
+        "en": "Fresh fingerroot (washed, thinly sliced)"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "Sugar"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสเฝื่อน)",
+        "en": "Salt (a pinch to balance earthiness)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำผึ้งแท้",
+        "en": "Pure honey"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "พริกไทยดำป่น (เพิ่มการดูดซึมสารสำคัญ)",
+        "en": "Ground black pepper (Boosts active compound absorption)"
+      },
+      "amount": 3,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 50,
+      "duration_unit": "minute",
+      "timeout": 100,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำพร้อมระบบวน",
+        "en": "Heat Water with Circulation"
+      },
+      "desc": {
+        "th": "เครื่องจะเริ่มต้นต้มน้ำพร้อมกับเปิดวาล์วน้ำวน เพื่อให้อุณหภูมิทั่วถึงกันอย่างรวดเร็วจนถึง 95°C",
+        "en": "The machine will start heating while activating circulation for rapid, precise heating to 95°C."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 202,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลทรายและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 202,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลายน้ำตาล",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 95°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 95°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 400,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่กระชายสดในตะกร้า",
+        "en": "Add fresh fingerroot in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่กระชายสดหั่นแว่น {ingredient} (ในตะกร้า) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of sliced fresh fingerroot (in a basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 15,
+      "duration_unit": "minute",
+      "timeout": 25,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดสารแพนดูราทิน เอ และรสชาติ (15 นาที)",
+        "en": "Extract Panduratin A and Flavor (15 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 95°C อย่างแม่นยำเป็นเวลา 15 นาที พร้อมระบบวนน้ำและกวน เพื่อสกัดสารสำคัญและรสชาติหอมเผ็ดจากกระชายออกมาอย่างเต็มที่",
+        "en": "Machine precisely maintains 95°C for 15 mins with circulation and stirring to fully extract active compounds and spicy aroma from fingerroot."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้ากระชายออก",
+        "en": "Remove fingerroot basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้ากระชายออก แล้วกด OK (การแช่นานเกินไปอาจทำให้รสขมเฝื่อนเพิ่มขึ้น)",
+        "en": "Time is up. Please remove the fingerroot basket and press OK (over-steeping may increase bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 50°C (เตรียมผสมน้ำผึ้ง)",
+        "en": "Rapidly Chill to 50°C (Prepare for honey)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 50°C อย่างรวดเร็ว (ร้อนเกิน 60°C จะทำลายเอนไซม์และคุณค่าในน้ำผึ้ง)",
+        "en": "Activate cooling system to rapidly chill to 50°C (above 60°C destroys honey enzymes and nutrients)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "Add Ingredient",
+      "target_value": 503,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำผึ้งและพริกไทยดำ",
+        "en": "Add honey and black pepper"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำผึ้งและพริกไทยดำป่นรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of honey and ground black pepper, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 503,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Hold Temp",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อผสมน้ำผึ้ง",
+        "en": "Maintain Temp for Honey Blending"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 50°C ต่อเนื่องเป็นเวลา 3 นาที เพื่อให้ส่วนผสมละลายเข้ากันอย่างสมบูรณ์ โดยไม่ทำลายคุณค่าของน้ำผึ้ง",
+        "en": "The machine will maintain 50°C for 3 minutes to ensure complete blending without destroying honey's nutritional value."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 11,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำกระชายน้ำผึ้งพร้อมเสิร์ฟ",
+        "en": "Fingerroot Honey Tonic ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำกระชายน้ำผึ้งออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Fingerroot Honey Tonic out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำและกระชาย",
+        "en": "Prepare water and fingerroot"
+      },
+      "desc": {
+        "th": "เตรียมน้ำสะอาด {water} ใส่หม้อต้มขนาดใหญ่ เปิดไฟกลางค่อนข้างแรง รอจนน้ำเริ่มเดือด ระหว่างนี้ให้ล้างกระชายสดให้สะอาด ตัดหัว-ท้ายที่ดำออก แล้วหั่นเป็นแว่นบางๆ",
+        "en": "Prepare {water} liters of clean water in a large pot. Heat on medium-high until it starts to boil. Meanwhile, wash fresh fingerroot thoroughly, trim dark ends, and slice thinly."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/fingerroot_honey/man_1.jpg",
+      "tips": {
+        "th": "💡 การหั่นกระชายเป็นแว่นบางๆ จะช่วยเพิ่มพื้นที่ผิว ทำให้สกัดสารแพนดูราทิน เอ ออกมาได้ดีขึ้น",
+        "en": "💡 Slicing fingerroot thinly increases surface area for better Panduratin A extraction."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้เดือดจัด",
+        "en": "Boil the water"
+      },
+      "desc": {
+        "th": "เมื่อน้ำเดือดจัด (ประมาณ 100°C) ให้ลดไฟลงเล็กน้อยเพื่อให้น้ำเดือดปุดๆ อย่างสม่ำเสมอ ไม่ให้ล้นหม้อ",
+        "en": "When water reaches a rolling boil (around 100°C), reduce heat slightly to maintain a steady simmer without overflowing."
+      },
+      "descVariables": {},
+      "image": "images/herbal/fingerroot_honey/man_2.jpg",
+      "tips": {
+        "th": "💡 สังเกตฟองน้ำเดือด: ถ้าฟองใหญ่และเดือดแรง แสดงว่าอุณหภูมิพร้อมแล้ว",
+        "en": "💡 Watch the bubbles: large, vigorous bubbles indicate the water is ready."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาล เกลือ และคนให้ละลาย",
+        "en": "Add sugar, salt, and stir"
+      },
+      "desc": {
+        "th": "ใส่น้ำตาลทราย {sugar} และเกลือ {salt} ลงไปในน้ำร้อน คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "Add {sugar} of sugar and {salt} of salt into the hot water. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/fingerroot_honey/man_3.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยช่วยตัดรสเฝื่อนตามธรรมชาติของกระชาย และดึงรสหวานให้กลมกล่อมขึ้น",
+        "en": "💡 A pinch of salt cuts the natural earthiness of fingerroot and enhances the sweetness balance."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ใส่กระชายและสกัด (15 นาที)",
+        "en": "Add fingerroot and extract (15 mins)"
+      },
+      "desc": {
+        "th": "นำกระชายสดหั่นแว่น {fingerroot} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว หย่อนลงไปแช่ในน้ำร้อน ปิดฝาหม้อ ลดไฟให้อ่อนที่สุด แช่ทิ้งไว้ Exactly 15 นาที น้ำจะเปลี่ยนเป็นสีเหลืองอำพันและมีกลิ่นหอมเผ็ดร้อน",
+        "en": "Place {fingerroot} of sliced fresh fingerroot (in a filter bag or basket) into the hot water. Cover the pot, reduce heat to the lowest setting, and steep for exactly 15 minutes. The water will turn amber and become fragrant and spicy."
+      },
+      "descVariables": {
+        "fingerroot": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/fingerroot_honey/man_4.jpg",
+      "tips": {
+        "th": "💡 กระชายต้องการเวลาสกัดที่พอดี (15-20 นาที) เพื่อให้ได้สารสำคัญโดยไม่ทำให้รสขมเฝื่อนมากเกินไป",
+        "en": "💡 Fingerroot needs precise extraction time (15-20 mins) to release active compounds without becoming overly bitter."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": true,
+      "title": {
+        "th": "ยกถุงกระชายออกและพักให้เย็น",
+        "en": "Remove fingerroot bag and cool down"
+      },
+      "desc": {
+        "th": "ครบ 15 นาที ให้ยกถุงกระชายออกทันที บีบเอาน้ำที่เหลือออกเล็กน้อย แล้วทิ้งกากไป พักน้ำกระชายไว้จนอุณหภูมิลดลงเหลือ 50°C (ใช้เทอร์โมมิเตอร์วัด)",
+        "en": "After 15 mins, remove the fingerroot bag immediately. Squeeze out remaining liquid gently, discard residue, and let cool until temperature reaches 50°C (use a thermometer)."
+      },
+      "descVariables": {},
+      "image": "images/herbal/fingerroot_honey/man_5.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 50°C คือจุดที่สมบูรณ์แบบที่สุดในการรักษาเอนไซม์และสารต้านอนุมูลอิสระในน้ำผึ้ง ห้ามใส่น้ำผึ้งตอนน้ำร้อนเด็ดขาด",
+        "en": "💡 50°C is the perfect temperature to preserve enzymes and antioxidants in honey. Never add honey to hot water."
+      }
+    },
+    {
+      "step": 6,
+      "scalable": true,
+      "title": {
+        "th": "ผสมน้ำผึ้งและพริกไทยดำ",
+        "en": "Mix honey and black pepper"
+      },
+      "desc": {
+        "th": "เมื่ออุณหภูมิ 50°C เติมน้ำผึ้ง {honey} และพริกไทยดำป่น {pepper} ลงไป คนให้เข้ากันจนละลายหมด",
+        "en": "When temperature is 50°C, add {honey} of honey and {pepper} of ground black pepper. Stir well until fully dissolved."
+      },
+      "descVariables": {
+        "honey": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "pepper": {
+          "amount": 3,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/fingerroot_honey/man_6.jpg",
+      "tips": {
+        "th": "💡 พริกไทยดำมีสารไพเพอรีน (Piperine) ที่ช่วยเพิ่มการดูดซึมสารแพนดูราทิน เอ จากกระชายเข้าสู่ร่างกายได้ดีขึ้น เป็นเคล็ดลับระดับมืออาชีพ",
+        "en": "💡 Black pepper contains Piperine, which boosts the absorption of Panduratin A from fingerroot. This is a professional secret for maximum efficacy."
+      }
+    },
+    {
+      "step": 7,
+      "scalable": false,
+      "title": {
+        "th": "บรรจุขวดและเสิร์ฟ",
+        "en": "Bottle and serve"
+      },
+      "desc": {
+        "th": "คนให้เข้ากันอีกครั้ง แล้วบรรจุขวดขณะยังอุ่น หรือรอให้เย็นแล้วแช่ตู้เย็น เสิร์ฟอุ่นๆ ก่อนนอนเพื่อผ่อนคลาย หรือแช่เย็นดื่มระหว่างวัน",
+        "en": "Stir once more, then bottle while still warm or let cool and refrigerate. Serve warm before bedtime for relaxation, or chill for daytime drinking."
+      },
+      "descVariables": {},
+      "image": "images/herbal/fingerroot_honey/man_7.jpg",
+      "tips": {
+        "th": "💡 น้ำกระชายน้ำผึ้งสามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าก่อนดื่มทุกครั้ง สามารถอุ่นเล็กน้อยก่อนดื่มเพื่อรสชาติที่ดีที่สุด ควรใช้ขวดแก้วเพื่อรักษาคุณภาพ",
+        "en": "💡 Fingerroot honey tonic can be stored in the fridge for 5-7 days. Shake well before drinking. Warm slightly before drinking for best taste. Use glass bottles to preserve quality."
+      }
+    }
+  ]
+}
