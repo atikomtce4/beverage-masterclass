@@ -1,0 +1,474 @@
+{
+  "id": "safflower_10L",
+  "icon": "🌼",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำดอกคำฝอย 10 ลิตร สูตรบำรุงเลือด สีเหลืองส้มธรรมชาติ สกัดจากดอกคำฝอยแห้งคุณภาพดี ผสมน้ำตาลกรวดและใบเตยเพื่อเพิ่มกลิ่นหอม ดื่มอุ่นๆ ช่วยบำรุงโลหิต ลดไขมันในเลือด และต้านอนุมูลอิสระ",
+  "total_time": 40,
+  "target_temp": 90,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_safflower_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำดอกคำฝอย (บำรุงเลือด/ลดไขมัน)",
+    "en": "Safflower Tea (Blood Health/Lowers Lipids)"
+  },
+  "images": [
+    "images/herbal/safflower/main_1.jpg",
+    "images/herbal/safflower/main_2.jpg",
+    "images/herbal/safflower/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_safflower",
+  "prepTime": {
+    "th": "10 นาที",
+    "en": "10 mins"
+  },
+  "cookTime": {
+    "th": "30 นาที",
+    "en": "30 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "สัมผัสสีเหลืองส้มสวยงามและสรรพคุณบำรุงโลหิตของ น้ำดอกคำฝอย ปริมาณ 10 ลิตร สูตรนี้ใช้ดอกคำฝอยแห้ง 60 กรัม แช่สกัดในน้ำร้อน 90°C นาน 10 นาที เพื่อดึงสารซาฟลอร์เหลือง (Safflor Yellow) และสารต้านอนุมูลอิสระออกมาอย่างเต็มที่ โดยไม่ต้มเดือดจนเสียรสชาติ ผสมน้ำตาลกรวด 300 กรัม และใบเตยหอม เพื่อความกลมกล่อม ดื่มได้ทั้งร้อนและเย็น",
+    "en": "Experience the beautiful orange-yellow color and blood-nourishing benefits of Safflower Tea in a 10-liter batch. This recipe uses 60g of dried safflower, steeped at 90°C for 10 minutes to maximize Safflor Yellow and antioxidants without boiling away the flavor. Blended with 300g of rock sugar and pandan leaves for a smooth, aromatic taste. Enjoyable hot or iced."
+  },
+  "benefits": {
+    "th": "ดอกคำฝอยมีสารซาฟลอร์เหลือง (Safflor Yellow) และสารต้านอนุมูลอิสระ ช่วยบำรุงโลหิต ขับประจำเดือน ลดไขมันในเลือด และป้องกันหลอดเลือดอุดตัน ใบเตยช่วยเพิ่มความหอมและบำรุงหัวใจ",
+    "en": "Safflower contains Safflor Yellow and antioxidants, which help nourish the blood, improve circulation, lower blood lipids, and prevent arterial blockages. Pandan adds aroma and supports heart health."
+  },
+  "warnings": {
+    "th": "⚠️ สตรีมีครรภ์ควรหลีกเลี่ยงการดื่มน้ำดอกคำฝอยโดยเด็ดขาด เนื่องจากมีฤทธิ์กระตุ้นการไหลเวียนเลือดและอาจทำให้มดลูกหดตัว ผู้ที่กำลังรับประทานยาละลายลิ่มเลือดหรือมีประจำเดือนมามากควรปรึกษาแพทย์ก่อนดื่ม",
+    "en": "⚠️ Pregnant women must strictly avoid safflower tea as it stimulates blood circulation and may cause uterine contractions. Those on blood thinners or with heavy menstruation should consult a doctor before consumption."
+  },
+  "nutrition": {
+    "calories": "35 kcal",
+    "carbs": "8 g",
+    "sugar": "7 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ดอกคำฝอยแห้ง",
+        "en": "Dried safflower"
+      },
+      "amount": 60,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลกรวด",
+        "en": "Rock sugar"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรส)",
+        "en": "Salt (a pinch to balance flavor)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบเตยหอม (มัดปม)",
+        "en": "Pandan leaves (tied)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 50,
+      "duration_unit": "minute",
+      "timeout": 100,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำพร้อมระบบวน",
+        "en": "Heat Water with Circulation"
+      },
+      "desc": {
+        "th": "เครื่องจะเริ่มต้นต้มน้ำพร้อมกับเปิดวาล์วน้ำวน เพื่อให้อุณหภูมิทั่วถึงกันอย่างรวดเร็วจนถึง 95°C",
+        "en": "The machine will start heating while activating circulation for rapid, precise heating to 95°C."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 352,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวด เกลือ และใบเตย",
+        "en": "Add rock sugar, salt, and pandan"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลกรวด เกลือ และใบเตยมัดปมรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of rock sugar, salt, and tied pandan leaves, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 352,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลายน้ำตาลและสกัดใบเตย",
+        "en": "Maintain Temp for Dissolution and Pandan Extraction"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 95°C ต่อเนื่องเป็นเวลา 5 นาที เพื่อให้กลิ่นหอมของใบเตยออกมาและน้ำตาลละลายหมด",
+        "en": "The machine will maintain 95°C for 5 minutes to extract pandan aroma and ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 90°C (เตรียมใส่ดอกคำฝอย)",
+        "en": "Cool down to 90°C (Prepare for safflower)"
+      },
+      "desc": {
+        "th": "ลดอุณหภูมิน้ำลงเหลือ 90°C เพื่อเตรียมแช่ดอกคำฝอย (น้ำเดือดจัด 100°C จะทำลายสารออกฤทธิ์และทำให้น้ำขม)",
+        "en": "Cool water down to 90°C to prepare for safflower (boiling at 100°C destroys active compounds and causes bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 60,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่ดอกคำฝอยในตะกร้า",
+        "en": "Add safflower in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ดอกคำฝอยแห้ง {ingredient} (ในตะกร้า) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of dried safflower (in a basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 60,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดสีและสารสำคัญ (10 นาที)",
+        "en": "Extract Color and Active Compounds (10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 90°C อย่างแม่นยำเป็นเวลา 10 นาที พร้อมระบบวนน้ำ เพื่อดึงสีเหลืองส้มและสารซาฟลอร์เหลืองออกมาอย่างเต็มที่",
+        "en": "Machine precisely maintains 90°C for 10 mins with circulation to fully extract the orange-yellow color and Safflor Yellow."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 8,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าดอกคำฝอยและใบเตยออก",
+        "en": "Remove safflower and pandan baskets"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าดอกคำฝอยและใบเตยออก แล้วกด OK (การแช่นานเกินไปอาจทำให้รสเฝื่อนและขม)",
+        "en": "Time is up. Please remove the safflower and pandan baskets and press OK (over-steeping may cause an earthy and bitter taste)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 45,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 45°C (พร้อมดื่มแบบอุ่น)",
+        "en": "Cool down to 45°C (Ready for warm serving)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 45°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดสำหรับการดื่มน้ำสมุนไพรเพื่อสุขภาพ",
+        "en": "Activate cooling system to chill to 45°C, the optimal temperature for drinking herbal health tonics."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำดอกคำฝอยพร้อมเสิร์ฟ",
+        "en": "Safflower Tea ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำดอกคำฝอยออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Safflower Tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำและวัตถุดิบ",
+        "en": "Prepare water and ingredients"
+      },
+      "desc": {
+        "th": "เตรียมน้ำสะอาด {water} ใส่หม้อต้มขนาดใหญ่ เปิดไฟกลางค่อนข้างแรง รอจนน้ำเริ่มเดือด ระหว่างนี้ให้ล้างใบเตยและมัดเป็นปม เตรียมดอกคำฝอยแห้งใส่ในถุงกรองหรือตะกร้า",
+        "en": "Prepare {water} liters of clean water in a large pot. Heat on medium-high until it starts to boil. Meanwhile, wash pandan leaves, tie them into a knot, and place dried safflower in a filter bag or basket."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/safflower/man_1.jpg",
+      "tips": {
+        "th": "💡 ดอกคำฝอยมีน้ำหนักเบามากและฟุ้งกระจายง่าย การใส่ในถุงกรองหรือตะกร้าตาถี่จะช่วยให้เก็บกากออกได้ง่ายและน้ำใสสะอาด",
+        "en": "💡 Safflower is very light and easily scatters. Using a fine filter bag or basket makes it easy to remove and keeps the tea clear."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำและสกัดใบเตย",
+        "en": "Boil water and extract pandan"
+      },
+      "desc": {
+        "th": "เมื่อน้ำเดือดจัด (ประมาณ 100°C) ให้ใส่ใบเตยมัดปม {pandan} ลงไป ลดไฟลงเล็กน้อย ต้มต่อ 5 นาทีเพื่อให้กลิ่นหอมของใบเตยออกมากับน้ำ",
+        "en": "When water reaches a rolling boil (around 100°C), add {pandan} of tied pandan leaves. Reduce heat slightly and boil for 5 minutes to infuse the water with pandan aroma."
+      },
+      "descVariables": {
+        "pandan": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/safflower/man_2.jpg",
+      "tips": {
+        "th": "💡 การต้มใบเตยก่อนใส่ดอกคำฝอย จะช่วยสร้างฐานน้ำที่หอมหวานธรรมชาติ เข้ากันได้ดีกับกลิ่นสมุนไพรของคำฝอย",
+        "en": "💡 Boiling pandan first creates a naturally sweet and aromatic base that pairs beautifully with the herbal scent of safflower."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวดและเกลือ",
+        "en": "Add rock sugar and salt"
+      },
+      "desc": {
+        "th": "ใส่น้ำตาลกรวด {sugar} และเกลือ {salt} ลงไปในน้ำร้อน คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "Add {sugar} of rock sugar and {salt} of salt into the hot water. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/safflower/man_3.jpg",
+      "tips": {
+        "th": "💡 น้ำตาลกรวดให้ความหวานที่นุ่มนวลและใสกว่าน้ำตาลทรายขาว เหมาะกับการทำน้ำสมุนไพรที่ต้องการความละมุน",
+        "en": "💡 Rock sugar provides a smoother, clearer sweetness than white sugar, perfect for herbal drinks requiring a delicate taste."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "พักน้ำและใส่ดอกคำฝอย (90°C)",
+        "en": "Cool slightly and add safflower (90°C)"
+      },
+      "desc": {
+        "th": "ปิดไฟหรือลดไฟให้อ่อนที่สุด รอให้อุณหภูมิน้ำลดลงเหลือประมาณ 90°C (น้ำหยุดเดือดปุดๆ) แล้วนำดอกคำฝอย {safflower} ในตะกร้าหย่อนลงไปแช่ ปิดฝาหม้อ",
+        "en": "Turn off the heat or reduce to the lowest setting. Wait until the water temperature drops to about 90°C (no longer vigorously boiling), then lower the {safflower} basket into the water. Cover the pot."
+      },
+      "descVariables": {
+        "safflower": {
+          "amount": 60,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/safflower/man_4.jpg",
+      "tips": {
+        "th": "💡 ห้ามใส่ดอกคำฝอยตอนน้ำเดือดจัด 100°C เด็ดขาด เพราะความร้อนสูงจะทำลายสารซาฟลอร์เหลืองและทำให้น้ำมีรสขมเฝื่อน",
+        "en": "💡 Never add safflower to boiling water at 100°C, as high heat destroys Safflor Yellow and makes the tea bitter and earthy."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": true,
+      "title": {
+        "th": "แช่สกัดสีและรสชาติ (10 นาที)",
+        "en": "Steep for color and flavor (10 mins)"
+      },
+      "desc": {
+        "th": "แช่ดอกคำฝอยทิ้งไว้ Exactly 10 นาที น้ำจะค่อยๆ เปลี่ยนเป็นสีเหลืองส้มสวยงามและโปร่งแสง ครบเวลาให้ยกตะกร้าออกทันที",
+        "en": "Steep for exactly 10 minutes. The water will gradually turn a beautiful, translucent orange-yellow. Remove the basket immediately when time is up."
+      },
+      "descVariables": {},
+      "image": "images/herbal/safflower/man_5.jpg",
+      "tips": {
+        "th": "💡 การแช่เพียง 10 นาทีที่ 90°C คือจุดที่สมบูรณ์แบบที่สุด ดึงสีและสารต้านอนุมูลอิสระได้สูงสุดโดยไม่ดึงรสขมออกมา",
+        "en": "💡 Steeping for just 10 minutes at 90°C is the perfect sweet spot, maximizing color and antioxidants without extracting bitterness."
+      }
+    },
+    {
+      "step": 6,
+      "scalable": false,
+      "title": {
+        "th": "บรรจุขวดและเสิร์ฟ",
+        "en": "Bottle and serve"
+      },
+      "desc": {
+        "th": "คนให้เข้ากันอีกครั้ง แล้วบรรจุขวดขณะยังอุ่น (45-50°C) ดื่มอุ่นๆ จะช่วยเรื่องระบบไหลเวียนเลือดได้ดีที่สุด หรือรอให้เย็นแล้วแช่ตู้เย็นเพื่อเพิ่มความสดชื่น",
+        "en": "Stir once more, then bottle while still warm (45-50°C). Drinking it warm is best for blood circulation, or let it cool and refrigerate for a refreshing drink."
+      },
+      "descVariables": {},
+      "image": "images/herbal/safflower/man_6.jpg",
+      "tips": {
+        "th": "💡 น้ำดอกคำฝอยสามารถเก็บในตู้เย็นได้นาน 3-5 วัน สีอาจจะเข้มขึ้นเล็กน้อยเมื่อโดนอากาศซึ่งเป็นปกติของสารต้านอนุมูลอิสระ ควรใช้ขวดแก้วเพื่อรักษาคุณภาพ",
+        "en": "💡 Safflower tea can be stored in the fridge for 3-5 days. The color may darken slightly when exposed to air, which is normal for antioxidants. Use glass bottles to preserve quality."
+      }
+    }
+  ]
+}
