@@ -1,0 +1,465 @@
+{
+  "id": "lemon_black_tea_10L",
+  "icon": "🍋",
+  "category": "tea",
+  "machineCompatible": true,
+  "description": "ชาดำมะนาว 10 ลิตร สูตรสดชื่น หอมกลิ่นชาดำแท้ ผสมน้ำมะนาวสดคั้นใหม่ๆ ให้รสเปรี้ยวหวานลงตัว ดื่มเย็นช่วยคลายร้อน เติมวิตามินซี และกระตุ้นการตื่นตัว",
+  "total_time": 30,
+  "target_temp": 15,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_lemon_black_tea_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชาดำมะนาว 10 ลิตร (สดชื่น/วิตามินซี)",
+    "en": "10L Lemon Black Tea (Refreshing/Vitamin C)"
+  },
+  "images": [
+    "images/tea/lemon_black_tea/main_1.jpg",
+    "images/tea/lemon_black_tea/main_2.jpg",
+    "images/tea/lemon_black_tea/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_lemon_black_tea",
+  "prepTime": {
+    "th": "10 นาที + 20 นาที (เครื่อง)",
+    "en": "10 mins + 20 mins (machine)"
+  },
+  "cookTime": {
+    "th": "30 นาที (รวมเตรียมและเครื่อง)",
+    "en": "30 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "ชาดำมะนาวสูตรสดชื่น ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะต้มน้ำที่ 95°C เพื่อชงชาดำให้ได้รสชาติและสีที่สมบูรณ์แบบ (ไม่ขม) แช่สกัด 5 นาที จากนั้นลดอุณหภูมิลงเหลือ 50°C ก่อนเติมน้ำมะนาวสดคั้นและน้ำตาล เพื่อรักษาวิตามินซีและป้องกันความขมจากเปลือกมะนาว คนให้เข้ากันแล้วทำให้เย็น 15°C พร้อมเสิร์ฟเย็นคลายร้อน",
+    "en": "Refreshing Lemon Black Tea made easy with AllDrinks System: Machine heats water to 95°C to brew black tea perfectly (no bitterness), steeps for 5 mins, then cools to 50°C before adding fresh squeezed lemon juice and sugar. This preserves Vitamin C and prevents rind bitterness. Mixed well and chilled to 15°C, ready to serve ice-cold."
+  },
+  "benefits": {
+    "th": "ชาดำมีคาเฟอีนและสารต้านอนุมูลอิสระ (โพลีฟีนอล) ช่วยกระตุ้นการตื่นตัวและบำรุงหัวใจ มะนาวสดอุดมไปด้วยวิตามินซีสูง ช่วยเสริมภูมิคุ้มกัน บำรุงผิวพรรณ และช่วยระบบย่อยอาหาร",
+    "en": "Black tea contains caffeine and antioxidants (polyphenols) that boost alertness and support heart health. Fresh lemon is high in Vitamin C, boosts immunity, nourishes the skin, and aids digestion."
+  },
+  "warnings": {
+    "th": "⚠️ มีความเป็นกรดจากมะนาว ผู้ที่มีปัญหากรดไหลย้อนหรือแผลในกระเพาะควรดื่มหลังอาหารและในปริมาณที่เหมาะสม มีคาเฟอีน ผู้ที่ไวต่อคาเฟอีนควรระวัง",
+    "en": "⚠️ Contains citric acid from lemon. Those with acid reflux or stomach ulcers should consume after meals and in moderation. Contains caffeine; those sensitive to caffeine should be cautious."
+  },
+  "nutrition": {
+    "calories": "35 kcal",
+    "carbs": "9 g",
+    "sugar": "8 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบชาดำ (เกรดพรีเมียม)",
+        "en": "Black tea leaves (premium grade)"
+      },
+      "amount": 120,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "Sugar"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหวาน)",
+        "en": "Salt (a pinch to balance and enhance sweetness)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสดคั้น (กรองเมล็ดออก)",
+        "en": "Fresh squeezed lemon juice (seeds removed)"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 95°C (อุณหภูมิชงชาดำ)",
+        "en": "Heat Water to 95°C (Black Tea Brewing Temp)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มน้ำที่อุณหภูมิ 95°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาดำให้ได้รสชาติเต็มที่ไม่ขมเฝื่อน",
+        "en": "The machine heats water to 95°C, the optimal temperature for brewing black tea to extract full flavor without bitterness."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ใส่ใบชาดำในตะกร้า",
+        "en": "Add black tea leaves in basket"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 95°C พร้อมแล้ว! กรุณาใส่ใบชาดำ {tea} (ในตะกร้า) ลงไป แล้วกด OK เพื่อให้เครื่องเริ่มแช่สกัด",
+        "en": "✅ Temperature is ready at 95°C! Please add {tea} of black tea leaves (in a basket), then press OK to start steeping."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 120,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "แช่สกัดชาดำ (5 นาที)",
+        "en": "Steep Black Tea (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 95°C ต่อเนื่อง 5 นาที พร้อมระบบวนน้ำและกวน เพื่อดึงรสชาติและสีอำพันจากชาดำออกมาอย่างเต็มที่",
+        "en": "Machine maintains 95°C for 5 mins with circulation and stirring to fully extract flavor and amber color from black tea."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าชาดำออก",
+        "en": "Remove black tea basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าชาดำออก แล้วกด OK (การแช่นานเกินไปจะทำให้ขม)",
+        "en": "Time is up. Please remove the black tea basket and press OK (over-steeping will cause bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Chill",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 50°C (เตรียมใส่มะนาว)",
+        "en": "Cool down to 50°C (Prepare for lemon)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 50°C อย่างรวดเร็ว (ร้อนเกิน 60°C จะทำให้มะนาวขมและทำลายวิตามินซี)",
+        "en": "Activate cooling system to rapidly chill to 50°C (above 60°C makes lemon bitter and destroys Vitamin C)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เติมน้ำตาล เกลือ และน้ำมะนาวสด",
+        "en": "Add sugar, salt, and fresh lemon juice"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 50°C พร้อมแล้ว! กรุณาเติมน้ำตาล {sugar}, เกลือ {salt} และน้ำมะนาวสด {lemon_juice} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Temperature is ready at 50°C! Please add {sugar} of sugar, {salt} of salt, and {lemon_juice} of fresh lemon juice, then press OK to mix."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "lemon_juice": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Hold Temp",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้ละลายเข้ากัน (3 นาที)",
+        "en": "Mix and Dissolve (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 50°C ต่อเนื่อง 3 นาที พร้อมระบบวนน้ำและกวน เพื่อให้น้ำตาลละลายและรสชาติผสมผสานกันอย่างสมบูรณ์",
+        "en": "Machine maintains 50°C for 3 mins with circulation and stirring to ensure sugar dissolves and flavors blend perfectly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 15°C พร้อมเสิร์ฟ",
+        "en": "Chill to 15°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 15°C พร้อมระบบกวน เพื่อให้ได้ชาดำมะนาวที่เย็นสดชื่น พร้อมเสิร์ฟทันที",
+        "en": "Machine chills the mixture to 15°C with stirring, ensuring a refreshing iced lemon black tea ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชาดำมะนาวพร้อมเสิร์ฟ",
+        "en": "Lemon Black Tea ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชาดำมะนาวออกจากหม้อต้ม กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Lemon Black Tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 95°C",
+        "en": "Heat water to 95°C"
+      },
+      "desc": {
+        "th": "ต้มน้ำสะอาด {water} ให้ร้อนถึง 95°C (มีฟองเล็กๆ ลอยขึ้นแต่ยังไม่เดือดพล่าน) เพื่อเตรียมชงชาดำ",
+        "en": "Heat {water} of clean water to 95°C (small bubbles rising but not rolling boil) to prepare for brewing black tea."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/lemon_black_tea/man_1.jpg",
+      "tips": {
+        "th": "💡 การใช้น้ำร้อน 95°C (ไม่ใช่น้ำเดือด 100°C) เป็นเคล็ดลับสำคัญที่ทำให้ชาดำไม่ขมเฝื่อนจากแทนนิน",
+        "en": "💡 Using 95°C water (not boiling 100°C) is the key secret to prevent bitterness from tannins in black tea."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ใส่ชาดำและแช่สกัด",
+        "en": "Add black tea and steep"
+      },
+      "desc": {
+        "th": "ใส่ใบชาดำ {tea} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว ลงในน้ำร้อน ปิดฝา แช่ทิ้งไว้ Exactly 5 นาที น้ำจะเปลี่ยนเป็นสีอำพันสวยงาม",
+        "en": "Place {tea} of black tea leaves (in a filter bag or basket) into the hot water. Cover and steep for exactly 5 minutes. The water will turn a beautiful amber color."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 120,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/lemon_black_tea/man_2.jpg",
+      "tips": {
+        "th": "💡 เวลา 5 นาทีคือจุดที่สมบูรณ์แบบที่สุดในการดึงรสชาติชาดำออกมา โดยไม่ดึงรสขมออกมาเกินความจำเป็น",
+        "en": "💡 5 minutes is the perfect sweet spot to extract black tea flavor without pulling out excessive bitterness."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ยกตะกร้าออกและพักให้เย็น",
+        "en": "Remove tea basket and cool down"
+      },
+      "desc": {
+        "th": "ครบ 5 นาที ให้ยกตะกร้าชาออกทันที พักน้ำชาไว้จนอุณหภูมิลดลงเหลือ 50°C (ใช้เทอร์โมมิเตอร์วัด)",
+        "en": "After 5 minutes, remove the tea basket immediately. Let the tea cool until temperature reaches 50°C (use a thermometer)."
+      },
+      "descVariables": {},
+      "image": "images/tea/lemon_black_tea/man_3.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 50°C คือจุดที่ปลอดภัยที่สุดในการใส่มะนาว ร้อนกว่านี้จะทำให้เปลือกมะนาวปล่อยรสขมและทำลายวิตามินซี",
+        "en": "💡 50°C is the safest temperature to add lemon. Hotter than this will cause the rind to release bitterness and destroy Vitamin C."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาล เกลือ และน้ำมะนาวสด",
+        "en": "Add sugar, salt, and fresh lemon juice"
+      },
+      "desc": {
+        "th": "เติมน้ำตาล {sugar}, เกลือ {salt} และน้ำมะนาวสดคั้น {lemon_juice} ลงไป คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนน้ำตาลละลายหมด",
+        "en": "Add {sugar} of sugar, {salt} of salt, and {lemon_juice} of fresh squeezed lemon juice. Stir continuously with a long-handled ladle until sugar is completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "lemon_juice": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/lemon_black_tea/man_4.jpg",
+      "tips": {
+        "th": "💡 เกลือเพียงเล็กน้อยจะช่วย 'ตัดรส' และทำให้ความหวานกับรสเปรี้ยวของมะนาวกลมกล่อมและโดดเด่นขึ้น (ไม่รู้สึกเค็ม)",
+        "en": "💡 A tiny pinch of salt acts as a flavor enhancer, making the sweetness and lemon sourness more well-rounded and prominent (it won't taste salty)."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เทใส่แก้วที่มีน้ำแข็งเต็มแก้ว เสิร์ฟเย็นๆ คลายร้อน สามารถตกแต่งด้วยฝานมะนาวบางๆ หรือใบสะระแหน่ด้านบนเพื่อเพิ่มเสน่ห์",
+        "en": "Pour into a glass filled with ice. Serve cold and refreshing. Garnish with thin lemon slices or mint leaves on top for extra charm."
+      },
+      "descVariables": {},
+      "image": "images/tea/lemon_black_tea/man_5.jpg",
+      "tips": {
+        "th": "💡 ชาดำมะนาวสามารถเก็บในตู้เย็นได้นาน 2-3 วัน เขย่าก่อนดื่มทุกครั้ง หากต้องการรสชาติเข้มข้นขึ้น สามารถเพิ่มใบชาได้อีก 10-20%",
+        "en": "💡 Lemon black tea can be stored in the fridge for 2-3 days. Shake well before drinking. For a stronger flavor, you can increase tea leaves by 10-20%."
+      }
+    }
+  ]
+}

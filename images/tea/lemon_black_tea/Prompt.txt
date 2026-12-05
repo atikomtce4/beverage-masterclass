@@ -1,0 +1,23 @@
+[green_tea_10L.json]
+ขอสูตรทำน้ำ ผึ้งมะนาว ขนาด 10 ลิตร ตามรูปแบบไฟล์ JSON อ้างอิงที่ผมส่งให้
+
+
+ขอ เฉพาะ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3   ไม่ต้องสร้างภาพให้ผมนะ แต่ต้องตรวจสอบ ความถูกต้อง ของ อุปกรณ์ใน prompt ต้องเหมือนกันทุกภาพ เช่น ต้มใช้เตาไฟฟ้า รุ่นเดียวกัน , หม้อใช้รุ่นเดียวกัน , วัสดุใส่น้ำต้องเป็นรูปแบบเดียวกัน  จะได้รู้สึกถึงความต่อเนื่องของภาพ
+
+
+Prompt: Professional food photography, a beautiful clear glass pitcher filled with clear amber-brown iced lemon black tea, fresh condensation droplets on the glass. Placed on a clean white marble counter next to a small wooden bowl of dried black tea leaves, fresh sliced lemons, and sparkling rock sugar crystals. Bright natural morning light, soft shadows, clean modern kitchen background, appetizing, high detail, 8k resolution, aspect ratio 4:3.
+
+Prompt: Professional food photography, a sleek modern automated beverage machine dispensing smooth, clear amber-brown lemon black tea into a clear glass filled with ice cubes. Warm inviting lighting, gentle chill mist rising from the glass. Background slightly blurred showing a clean commercial kitchen with stainless steel surfaces. High detail, photorealistic, commercial advertisement style, aspect ratio 4:3.
+
+Prompt: Professional food photography, top-down angled flat lay shot of premium dried black tea leaves, vibrant fresh whole and sliced lemons, sparkling rock sugar crystals, a tiny pinch of sea salt, and a small splash of clear amber-brown lemon black tea on a clean white marble countertop. Soft diffused lighting, high detail, appetizing, minimalist composition, aspect ratio 4:3.
+
+Prompt: Professional food photography, the same large brushed stainless steel commercial brewing pot (20L capacity) filled with clear water, sitting on the sleek black glass-ceramic induction cooktop with digital touch controls. A clear glass digital thermometer is clipped to the pot's edge, clearly displaying "95°C". Small gentle bubbles rising, bright natural light, clean modern kitchen background with white marble countertops, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a hand using tongs to gently lower a fine mesh stainless steel strainer basket (filled with dried black tea leaves) into the hot water inside the same large brushed stainless steel commercial brewing pot, sitting on the sleek black glass-ceramic induction cooktop. The water is starting to turn a clear amber-brown color. Warm inviting lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a hand using tongs to lift the fine mesh stainless steel strainer basket (containing steeped black tea leaves) out of the same large brushed stainless steel commercial brewing pot, which sits on the sleek black glass-ceramic induction cooktop. A clear glass digital thermometer is clipped to the pot's edge, clearly displaying a cooling "50°C". Gentle steam, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, fresh golden lemon juice being poured from a small clear glass pitcher into the amber-brown tea inside the same large brushed stainless steel commercial brewing pot, which is sitting on the sleek black glass-ceramic induction cooktop (turned off). A long-handled wooden spoon is gently stirring the mixture, with rock sugar and a pinch of sea salt visible nearby. Bright clean lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, the finished clear amber-brown lemon black tea being carefully poured from a matching large brushed stainless steel commercial pitcher into an elegant tall clear glass filled with ice cubes and garnished with a fresh lemon slice. Placed on a clean white marble counter. In the soft-focus background, the same large brushed stainless steel commercial brewing pot rests on the sleek black glass-ceramic induction cooktop. Refreshing, vibrant, commercial food photography, high detail, aspect ratio 4:3.
+
