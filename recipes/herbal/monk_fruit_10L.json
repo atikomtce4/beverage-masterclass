@@ -1,0 +1,444 @@
+{
+  "id": "monk_fruit_10L",
+  "icon": "🍵",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำหล่อฮังก๊วย 10 ลิตร สูตรหวานธรรมชาติ 0% น้ำตาลเติมเต็ม สกัดจากผลหล่อฮังก๊วยแห้งคุณภาพดี ทุบแตกแล้วต้มสกัด ดื่มเย็นหรืออุ่นช่วยแก้ไอ ขับเสมหะ บำรุงปอด และเหมาะสำหรับผู้ควบคุมน้ำหนัก",
+  "total_time": 45,
+  "target_temp": 95,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_monk_fruit_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำหล่อฮังก๊วย (หวานธรรมชาติ/บำรุงปอด)",
+    "en": "Monk Fruit Tea (Natural Sweetness/Lung Health)"
+  },
+  "images": [
+    "images/herbal/monk_fruit/main_1.jpg",
+    "images/herbal/monk_fruit/main_2.jpg",
+    "images/herbal/monk_fruit/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_monk_fruit",
+  "prepTime": {
+    "th": "10 นาที",
+    "en": "10 mins"
+  },
+  "cookTime": {
+    "th": "35 นาที",
+    "en": "35 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "สัมผัสความหวานละมุนจากธรรมชาติโดยไร้น้ำตาลเติมเต็มของ น้ำหล่อฮังก๊วย ปริมาณ 10 ลิตร สูตรนี้ใช้ผลหล่อฮังก๊วยแห้ง 150 กรัม ทุบเปลือกและเนื้อในให้แตก แล้วสกัดในน้ำร้อน 95°C นาน 20 นาที เพื่อดึงสารโมโกรไซด์ (Mogrosides) ที่ให้ความหวานและสรรพคุณทางยาออกมาอย่างเต็มที่ เติมเกลือป่น 2 กรัม เพื่อตัดรสและดึงความหวานให้กลมกล่อม ดื่มได้ทั้งร้อนและเย็น",
+    "en": "Experience the smooth, natural sweetness with zero added sugar of Monk Fruit Tea in a 10-liter batch. This recipe uses 150g of dried monk fruit, cracked open, and extracted at 95°C for 20 minutes to maximize Mogrosides for sweetness and health benefits. Added with 2g of salt to balance and enhance the sweet flavor. Enjoyable hot or iced."
+  },
+  "benefits": {
+    "th": "หล่อฮังก๊วยมีสารโมโกรไซด์ซึ่งให้ความหวานแต่ไม่กระทบระดับน้ำตาลในเลือด ช่วยแก้ไอ ขับเสมหะ บำรุงปอดและลำคอ ลดความร้อนในร่างกาย (แก้ร้อนใน) และมีสารต้านอนุมูลอิสระสูง",
+    "en": "Monk fruit contains Mogrosides, which provide sweetness without spiking blood sugar. It soothes coughs, clears phlegm, nourishes the lungs and throat, reduces internal heat, and is high in antioxidants."
+  },
+  "warnings": {
+    "th": "⚠️ หล่อฮังก๊วยมีฤทธิ์เย็น ผู้ที่มีระบบย่อยอาหารอ่อนแอ ท้องเสียง่าย หรือมีภาวะร่างกายเย็น (มือเท้าเย็น) ควรดื่มในปริมาณที่เหมาะสมหรือดื่มแบบอุ่นผสมขิงเล็กน้อย",
+    "en": "⚠️ Monk fruit has cooling properties. Those with weak digestion, prone to diarrhea, or a 'cold' body constitution should consume in moderation or drink it warm with a little ginger."
+  },
+  "nutrition": {
+    "calories": "10 kcal",
+    "carbs": "2 g",
+    "sugar": "0 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ผลหล่อฮังก๊วยแห้ง (ทุบเปลือกและเนื้อในให้แตก)",
+        "en": "Dried monk fruit (shell and pulp cracked)"
+      },
+      "amount": 150,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหวาน)",
+        "en": "Salt (a pinch to balance and enhance sweetness)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 50,
+      "duration_unit": "minute",
+      "timeout": 100,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำพร้อมระบบวน",
+        "en": "Heat Water with Circulation"
+      },
+      "desc": {
+        "th": "เครื่องจะเริ่มต้นต้มน้ำพร้อมกับเปิดวาล์วน้ำวน เพื่อให้อุณหภูมิทั่วถึงกันอย่างรวดเร็วจนถึง 95°C",
+        "en": "The machine will start heating while activating circulation for rapid, precise heating to 95°C."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 2,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมเกลือป่น",
+        "en": "Add salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่เกลือป่น {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลายเกลือ",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 95°C ต่อเนื่องเป็นเวลา 3 นาที เพื่อให้เกลือละลายหมด",
+        "en": "The machine will maintain 95°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 150,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่หล่อฮังก๊วยในตะกร้า",
+        "en": "Add monk fruit in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ผลหล่อฮังก๊วยแห้งที่ทุบแตกแล้ว {ingredient} (ในตะกร้า) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of cracked dried monk fruit (in a basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 20,
+      "duration_unit": "minute",
+      "timeout": 30,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดความหวานและสรรพคุณ (20 นาที)",
+        "en": "Extract Sweetness and Benefits (20 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 95°C อย่างแม่นยำเป็นเวลา 20 นาที พร้อมระบบวนน้ำ เพื่อดึงสารโมโกรไซด์และรสชาติหวานละมุนจากหล่อฮังก๊วยออกมาอย่างเต็มที่",
+        "en": "Machine precisely maintains 95°C for 20 mins with circulation to fully extract Mogrosides and smooth sweetness from monk fruit."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าหล่อฮังก๊วยออก",
+        "en": "Remove monk fruit basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าหล่อฮังก๊วยออก แล้วกด OK (การแช่นานเกินไปอาจทำให้รสขมเฝื่อนจากเมล็ดเพิ่มขึ้น)",
+        "en": "Time is up. Please remove the monk fruit basket and press OK (over-steeping may increase bitterness from the seeds)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิน้ำหล่อฮังก๊วยเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ (หรือสามารถหยุดที่ 45°C หากต้องการเสิร์ฟแบบอุ่น)",
+        "en": "Machine cools monk fruit tea to 4°C, ready to serve ice-cold (or stop at 45°C for warm serving)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำหล่อฮังก๊วยพร้อมเสิร์ฟ",
+        "en": "Monk fruit tea ready to serve"
+      },
+      "desc": {
+        "th": "✅ น้ำหล่อฮังก๊วย 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Monk fruit tea at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนน้ำหล่อฮังก๊วยออกสู่ภาชนะ",
+        "en": "Transfer monk fruit tea to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำหล่อฮังก๊วยออกจากถัง กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring monk fruit tea out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำและหล่อฮังก๊วย",
+        "en": "Prepare water and monk fruit"
+      },
+      "desc": {
+        "th": "เตรียมน้ำสะอาด {water} ใส่หม้อต้มขนาดใหญ่ เปิดไฟกลางค่อนข้างแรง รอจนน้ำเริ่มเดือด ระหว่างนี้ให้ล้างผลหล่อฮังก๊วยแห้ง {monk_fruit} ให้สะอาด แล้วใช้สากหรือค้อนทุบให้เปลือกและเนื้อในแตกออก (ไม่ต้องละเอียดมาก) ใส่ในถุงกรองหรือตะกร้า",
+        "en": "Prepare {water} liters of clean water in a large pot. Heat on medium-high until it starts to boil. Meanwhile, wash {monk_fruit} of dried monk fruit thoroughly, then use a pestle or mallet to crack the shell and inner pulp (no need to pulverize). Place in a filter bag or basket."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "monk_fruit": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/monk_fruit/man_1.jpg",
+      "tips": {
+        "th": "💡 การทุบให้แตกเป็นขั้นตอนที่สำคัญที่สุด เพราะความหวานและสรรพคุณอยู่ที่เนื้อในและเมล็ด หากไม่ทุบ น้ำจะไม่มีรสชาติ",
+        "en": "💡 Cracking the fruit is the most crucial step, as the sweetness and benefits are in the inner pulp and seeds. If uncracked, the water will have no flavor."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้เดือดจัด",
+        "en": "Boil the water"
+      },
+      "desc": {
+        "th": "เมื่อน้ำเดือดจัด (ประมาณ 100°C) ให้ลดไฟลงเล็กน้อยเพื่อให้น้ำเดือดปุดๆ อย่างสม่ำเสมอ ไม่ให้ล้นหม้อ",
+        "en": "When water reaches a rolling boil (around 100°C), reduce heat slightly to maintain a steady simmer without overflowing."
+      },
+      "descVariables": {},
+      "image": "images/herbal/monk_fruit/man_2.jpg",
+      "tips": {
+        "th": "💡 สังเกตฟองน้ำเดือด: ถ้าฟองใหญ่และเดือดแรง แสดงว่าอุณหภูมิพร้อมแล้ว",
+        "en": "💡 Watch the bubbles: large, vigorous bubbles indicate the water is ready."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เติมเกลือและคนให้ละลาย",
+        "en": "Add salt and stir"
+      },
+      "desc": {
+        "th": "ใส่เกลือป่น {salt} ลงไปในน้ำร้อน คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "Add {salt} of salt into the hot water. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/monk_fruit/man_3.jpg",
+      "tips": {
+        "th": "💡 เกลือเพียงเล็กน้อยจะช่วย 'ตัดรส' และทำให้ความหวานตามธรรมชาติของหล่อฮังก๊วยเด่นชัดและกลมกล่อมขึ้น (ไม่รู้สึกเค็ม)",
+        "en": "💡 A tiny pinch of salt acts as a flavor enhancer, making the natural sweetness of monk fruit more prominent and well-rounded (it won't taste salty)."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ใส่หล่อฮังก๊วยและสกัด (20 นาที)",
+        "en": "Add monk fruit and extract (20 mins)"
+      },
+      "desc": {
+        "th": "นำถุงหล่อฮังก๊วยที่เตรียมไว้หย่อนลงไปแช่ในน้ำร้อน ปิดฝาหม้อ ลดไฟให้อ่อนที่สุด แช่ทิ้งไว้ Exactly 20 นาที น้ำจะเปลี่ยนเป็นสีน้ำตาลอำพันสวยและมีกลิ่นหอมหวาน",
+        "en": "Place the prepared monk fruit bag into the hot water. Cover the pot, reduce heat to the lowest setting, and steep for exactly 20 minutes. The water will turn a beautiful amber brown with a sweet aroma."
+      },
+      "descVariables": {},
+      "image": "images/herbal/monk_fruit/man_4.jpg",
+      "tips": {
+        "th": "💡 เวลา 20 นาทีที่อุณหภูมิ 95°C คือจุดที่สมบูรณ์แบบที่สุดในการดึงความหวานออกมา โดยไม่ดึงรสขมเฝื่อนจากเมล็ดออกมาเกินความจำเป็น",
+        "en": "💡 20 minutes at 95°C is the perfect sweet spot to extract sweetness without pulling out excessive bitterness from the seeds."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": true,
+      "title": {
+        "th": "ยกถุงหล่อฮังก๊วยออกและพักให้เย็น",
+        "en": "Remove monk fruit bag and cool down"
+      },
+      "desc": {
+        "th": "ครบ 20 นาที ให้ยกถุงหล่อฮังก๊วยออกทันที บีบเอาน้ำที่เหลือออกเล็กน้อย แล้วทิ้งกากไป พักน้ำหล่อฮังก๊วยไว้จนอุณหภูมิลดลงตามความต้องการ",
+        "en": "After 20 mins, remove the monk fruit bag immediately. Squeeze out remaining liquid gently, discard residue, and let cool to the desired temperature."
+      },
+      "descVariables": {},
+      "image": "images/herbal/monk_fruit/man_5.jpg",
+      "tips": {
+        "th": "💡 การยกออกทันทีเมื่อครบเวลาจะช่วยรักษารสชาติที่หวานละมุน ไม่ขมติดคอ",
+        "en": "💡 Removing the bag immediately when time is up helps maintain a smooth, sweet taste without a bitter aftertaste."
+      }
+    },
+    {
+      "step": 6,
+      "scalable": false,
+      "title": {
+        "th": "บรรจุขวดและเสิร์ฟ",
+        "en": "Bottle and serve"
+      },
+      "desc": {
+        "th": "คนให้เข้ากันอีกครั้ง แล้วบรรจุขวดขณะยังอุ่น หรือรอให้เย็นแล้วแช่ตู้เย็น เสิร์ฟอุ่นๆ เพื่อ soothing ลำคอ หรือแช่เย็นดื่มระหว่างวันเพื่อสดชื่น",
+        "en": "Stir once more, then bottle while still warm or let cool and refrigerate. Serve warm to soothe the throat, or chill for a refreshing daytime drink."
+      },
+      "descVariables": {},
+      "image": "images/herbal/monk_fruit/man_6.jpg",
+      "tips": {
+        "th": "💡 น้ำหล่อฮังก๊วยสามารถเก็บในตู้เย็นได้นาน 5-7 วัน ควรใช้ขวดแก้วทึบแสงเพื่อรักษาคุณภาพของสารต้านอนุมูลอิสระให้ได้นานที่สุด",
+        "en": "💡 Monk fruit tea can be stored in the fridge for 5-7 days. Use opaque glass bottles to preserve the quality of antioxidants for as long as possible."
+      }
+    }
+  ]
+}

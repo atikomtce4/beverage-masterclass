@@ -1,0 +1,458 @@
+{
+  "id": "mulberry_leaf_10L",
+  "icon": "🍃",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำใบหม่อน 10 ลิตร สูตรควบคุมระดับน้ำตาล สกัดจากใบหม่อนแห้งคุณภาพดี หอมละมุน ดื่มเย็นหรืออุ่นช่วยต้านอนุมูลอิสระ บำรุงร่างกาย และดีต่อสุขภาพโดยรวม",
+  "total_time": 40,
+  "target_temp": 95,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_mulberry_leaf_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำใบหม่อน (ควบคุมระดับน้ำตาล/ต้านอนุมูลอิสระ)",
+    "en": "Mulberry Leaf Tea (Blood Sugar Control/Antioxidant)"
+  },
+  "images": [
+    "images/herbal/mulberry_leaf/main_1.jpg",
+    "images/herbal/mulberry_leaf/main_2.jpg",
+    "images/herbal/mulberry_leaf/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_mulberry_leaf",
+  "prepTime": {
+    "th": "10 นาที",
+    "en": "10 mins"
+  },
+  "cookTime": {
+    "th": "30 นาที",
+    "en": "30 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "สัมผัสความหอมละมุนและสรรพคุณดีๆ ของ น้ำใบหม่อน ปริมาณ 10 ลิตร สูตรนี้ใช้ใบหม่อนแห้ง 200 กรัม แช่สกัดในน้ำร้อน 95°C นาน 15 นาที เพื่อดึงสารดีเอ็นเจ (DNJ - 1-Deoxynojirimycin) ที่ช่วยควบคุมระดับน้ำตาล และสารต้านอนุมูลอิสระออกมาอย่างเต็มที่ ผสมน้ำตาลกรวด 200 กรัม เพื่อความกลมกล่อม ดื่มได้ทั้งร้อนและเย็น",
+    "en": "Experience the smooth aroma and health benefits of Mulberry Leaf Tea in a 10-liter batch. This recipe uses 200g of dried mulberry leaves, steeped at 95°C for 15 minutes to maximize DNJ (1-Deoxynojirimycin) for blood sugar control and antioxidants. Blended with 200g of rock sugar for a smooth taste. Enjoyable hot or iced."
+  },
+  "benefits": {
+    "th": "ใบหม่อนมีสารดีเอ็นเจ (DNJ) ที่ช่วยชะลอการดูดซึมน้ำตาลเข้าสู่กระแสเลือด อุดมไปด้วยสารต้านอนุมูลอิสระ (ฟลาโวนอยด์) ช่วยบำรุงหลอดเลือด บำรุงสายตา และเสริมสร้างภูมิคุ้มกัน",
+    "en": "Mulberry leaves contain DNJ, which helps slow down sugar absorption into the bloodstream. Rich in antioxidants (flavonoids), supports blood vessels, eye health, and boosts immunity."
+  },
+  "warnings": {
+    "th": "⚠️ ผู้ที่รับประทานยาควบคุมระดับน้ำตาลในเลือดควรปรึกษาแพทย์ก่อนดื่มเป็นประจำ เนื่องจากใบหม่อนอาจเสริมฤทธิ์ยาทำให้ระดับน้ำตาลต่ำเกินไป สตรีมีครรภ์ควรดื่มในปริมาณที่เหมาะสม",
+    "en": "⚠️ People taking blood sugar-lowering medications should consult a doctor before regular consumption, as mulberry leaves may enhance the drug's effect, causing hypoglycemia. Pregnant women should consume in moderation."
+  },
+  "nutrition": {
+    "calories": "15 kcal",
+    "carbs": "3 g",
+    "sugar": "2 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบหม่อนแห้ง (ล้างผ่านน้ำเร็วๆ)",
+        "en": "Dried mulberry leaves (rinsed quickly)"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลกรวด",
+        "en": "Rock sugar"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรส)",
+        "en": "Salt (a pinch to balance flavor)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 50,
+      "duration_unit": "minute",
+      "timeout": 100,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำพร้อมระบบวน",
+        "en": "Heat Water with Circulation"
+      },
+      "desc": {
+        "th": "เครื่องจะเริ่มต้นต้มน้ำพร้อมกับเปิดวาล์วน้ำวน เพื่อให้อุณหภูมิทั่วถึงกันอย่างรวดเร็วจนถึง 95°C",
+        "en": "The machine will start heating while activating circulation for rapid, precise heating to 95°C."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 202,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวดและเกลือ",
+        "en": "Add rock sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลกรวดและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of rock sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 202,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลายน้ำตาล",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 95°C ต่อเนื่องเป็นเวลา 3 นาที เพื่อให้ละลายหมด",
+        "en": "The machine will maintain 95°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 200,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่ใบหม่อนแห้งในตะกร้า",
+        "en": "Add dried mulberry leaves in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่ใบหม่อนแห้ง {ingredient} (ในตะกร้า) ลงไปแช่ในน้ำร้อน",
+        "en": "System alerts to add {ingredient} of dried mulberry leaves (in a basket) into the hot water."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 15,
+      "duration_unit": "minute",
+      "timeout": 25,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "สกัดสาร DNJ และรสชาติ (15 นาที)",
+        "en": "Extract DNJ and Flavor (15 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 95°C อย่างแม่นยำเป็นเวลา 15 นาที พร้อมระบบวนน้ำ เพื่อดึงสารดีเอ็นเจและรสชาติหอมละมุนจากใบหม่อนออกมาอย่างเต็มที่",
+        "en": "Machine precisely maintains 95°C for 15 mins with circulation to fully extract DNJ and smooth flavor from mulberry leaves."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าใบหม่อนออก",
+        "en": "Remove mulberry leaf basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบหม่อนออก แล้วกด OK (การแช่นานเกินไปอาจทำให้รสขมเฝื่อนเพิ่มขึ้น)",
+        "en": "Time is up. Please remove the mulberry leaf basket and press OK (over-steeping may increase bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิน้ำใบหม่อนเหลือ 4°C พร้อมเสิร์ฟเย็นชื่นใจ (หรือสามารถหยุดที่ 45°C หากต้องการเสิร์ฟแบบอุ่น)",
+        "en": "Machine cools mulberry leaf tea to 4°C, ready to serve ice-cold (or stop at 45°C for warm serving)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 9,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำใบหม่อนพร้อมเสิร์ฟ",
+        "en": "Mulberry leaf tea ready to serve"
+      },
+      "desc": {
+        "th": "✅ น้ำใบหม่อน 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Mulberry leaf tea at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนน้ำใบหม่อนออกสู่ภาชนะ",
+        "en": "Transfer mulberry leaf tea to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำใบหม่อนออกจากถัง กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring mulberry leaf tea out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำและใบหม่อน",
+        "en": "Prepare water and mulberry leaves"
+      },
+      "desc": {
+        "th": "เตรียมน้ำสะอาด {water} ใส่หม้อต้มขนาดใหญ่ เปิดไฟกลางค่อนข้างแรง รอจนน้ำเริ่มเดือด ระหว่างนี้ให้นำใบหม่อนแห้ง {mulberry} มาล้างผ่านน้ำสะอาดเร็วๆ 1 รอบเพื่อล้างฝุ่น แล้วใส่ในถุงกรองหรือตะกร้า",
+        "en": "Prepare {water} liters of clean water in a large pot. Heat on medium-high until it starts to boil. Meanwhile, quickly rinse {mulberry} of dried mulberry leaves with clean water once to remove dust, then place in a filter bag or basket."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "mulberry": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/mulberry_leaf/man_1.jpg",
+      "tips": {
+        "th": "💡 การล้างใบหม่อนแห้งผ่านน้ำเร็วๆ ช่วยกำจัดฝุ่นละอองโดยไม่ทำให้สารสำคัญละลายหายไปมาก",
+        "en": "💡 Quickly rinsing dried mulberry leaves removes dust without washing away significant active compounds."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้เดือดจัด",
+        "en": "Boil the water"
+      },
+      "desc": {
+        "th": "เมื่อน้ำเดือดจัด (ประมาณ 100°C) ให้ลดไฟลงเล็กน้อยเพื่อให้น้ำเดือดปุดๆ อย่างสม่ำเสมอ ไม่ให้ล้นหม้อ",
+        "en": "When water reaches a rolling boil (around 100°C), reduce heat slightly to maintain a steady simmer without overflowing."
+      },
+      "descVariables": {},
+      "image": "images/herbal/mulberry_leaf/man_2.jpg",
+      "tips": {
+        "th": "💡 สังเกตฟองน้ำเดือด: ถ้าฟองใหญ่และเดือดแรง แสดงว่าอุณหภูมิพร้อมแล้ว",
+        "en": "💡 Watch the bubbles: large, vigorous bubbles indicate the water is ready."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลกรวดและเกลือ",
+        "en": "Add rock sugar and salt"
+      },
+      "desc": {
+        "th": "ใส่น้ำตาลกรวด {sugar} และเกลือ {salt} ลงไปในน้ำร้อน คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "Add {sugar} of rock sugar and {salt} of salt into the hot water. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/mulberry_leaf/man_3.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยช่วยตัดรสเฝื่อนตามธรรมชาติของใบไม้ และดึงรสหวานของน้ำตาลกรวดให้กลมกล่อมขึ้น",
+        "en": "💡 A pinch of salt cuts the natural earthiness of leaves and enhances the smooth sweetness of rock sugar."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ใส่ใบหม่อนและสกัด (15 นาที)",
+        "en": "Add mulberry leaves and extract (15 mins)"
+      },
+      "desc": {
+        "th": "นำถุงใบหม่อนที่เตรียมไว้หย่อนลงไปแช่ในน้ำร้อน ปิดฝาหม้อ ลดไฟให้อ่อนที่สุด แช่ทิ้งไว้ Exactly 15 นาที น้ำจะเปลี่ยนเป็นสีเหลืองอำพันอ่อนและมีกลิ่นหอมสมุนไพร",
+        "en": "Place the prepared mulberry leaf bag into the hot water. Cover the pot, reduce heat to the lowest setting, and steep for exactly 15 minutes. The water will turn a light amber color with a herbal aroma."
+      },
+      "descVariables": {},
+      "image": "images/herbal/mulberry_leaf/man_4.jpg",
+      "tips": {
+        "th": "💡 เวลา 15 นาทีที่อุณหภูมิ 95°C คือจุดที่สมบูรณ์แบบที่สุดในการดึงสาร DNJ ออกมา โดยไม่ดึงรสขมหรือเฝื่อนออกมาเกินความจำเป็น",
+        "en": "💡 15 minutes at 95°C is the perfect sweet spot to extract DNJ without pulling out excessive bitterness or earthiness."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": true,
+      "title": {
+        "th": "ยกถุงใบหม่อนออกและพักให้เย็น",
+        "en": "Remove mulberry leaf bag and cool down"
+      },
+      "desc": {
+        "th": "ครบ 15 นาที ให้ยกถุงใบหม่อนออกทันที บีบเอาน้ำที่เหลือออกเล็กน้อย แล้วทิ้งกากไป พักน้ำใบหม่อนไว้จนอุณหภูมิลดลงตามต้องการ",
+        "en": "After 15 mins, remove the mulberry leaf bag immediately. Squeeze out remaining liquid gently, discard residue, and let cool to the desired temperature."
+      },
+      "descVariables": {},
+      "image": "images/herbal/mulberry_leaf/man_5.jpg",
+      "tips": {
+        "th": "💡 การยกออกทันทีเมื่อครบเวลาจะช่วยรักษารสชาติที่ละมุน ไม่ขมติดคอ",
+        "en": "💡 Removing the bag immediately when time is up helps maintain a smooth taste without a bitter aftertaste."
+      }
+    },
+    {
+      "step": 6,
+      "scalable": false,
+      "title": {
+        "th": "บรรจุขวดและเสิร์ฟ",
+        "en": "Bottle and serve"
+      },
+      "desc": {
+        "th": "คนให้เข้ากันอีกครั้ง แล้วบรรจุขวดขณะยังอุ่น หรือรอให้เย็นแล้วแช่ตู้เย็น เสิร์ฟอุ่นๆ เพื่อความผ่อนคลาย หรือแช่เย็นดื่มระหว่างวันเพื่อสดชื่น",
+        "en": "Stir once more, then bottle while still warm or let cool and refrigerate. Serve warm for relaxation, or chill for a refreshing daytime drink."
+      },
+      "descVariables": {},
+      "image": "images/herbal/mulberry_leaf/man_6.jpg",
+      "tips": {
+        "th": "💡 น้ำใบหม่อนสามารถเก็บในตู้เย็นได้นาน 5-7 วัน ควรใช้ขวดแก้วทึบแสงเพื่อรักษาคุณภาพของสารต้านอนุมูลอิสระให้ได้นานที่สุด",
+        "en": "💡 Mulberry leaf tea can be stored in the fridge for 5-7 days. Use opaque glass bottles to preserve the quality of antioxidants for as long as possible."
+      }
+    }
+  ]
+}
