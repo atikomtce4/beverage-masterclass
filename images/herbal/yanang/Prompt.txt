@@ -1,0 +1,21 @@
+[green_tea_10L.json]
+ขอสูตรทำน้ำ ผึ้งมะนาว ขนาด 10 ลิตร ตามรูปแบบไฟล์ JSON อ้างอิงที่ผมส่งให้
+
+
+ขอ เฉพาะ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3   ไม่ต้องสร้างภาพให้ผมนะ แต่ต้องตรวจสอบ ความถูกต้อง ของ อุปกรณ์ใน prompt ต้องเหมือนกันทุกภาพ เช่น ต้มใช้เตาไฟฟ้า รุ่นเดียวกัน , หม้อใช้รุ่นเดียวกัน , วัสดุใส่น้ำต้องเป็นรูปแบบเดียวกัน  จะได้รู้สึกถึงความต่อเนื่องของภาพ
+
+Prompt: Professional food photography, a beautiful clear glass pitcher filled with vibrant deep green cold-pressed yanang juice, fresh condensation droplets on the glass. Placed on a clean white marble counter next to a small wooden bowl of fresh green yanang leaves and a small pinch of sea salt. Bright natural morning light, soft shadows, clean modern kitchen background, appetizing, high detail, 8k resolution, aspect ratio 4:3.
+
+Prompt: Professional food photography, a sleek modern automated beverage machine dispensing smooth, vibrant deep green cold-pressed yanang juice into a clear glass. Warm inviting lighting, gentle chill mist rising from the glass. Background slightly blurred showing a clean commercial kitchen with stainless steel surfaces. High detail, photorealistic, commercial advertisement style, aspect ratio 4:3.
+
+Prompt: Professional food photography, top-down angled flat lay shot of fresh vibrant green yanang leaves, a small pinch of sea salt, sparkling water droplets, and a small splash of vibrant deep green yanang juice on a clean white marble countertop. Soft diffused lighting, high detail, appetizing, minimalist composition, aspect ratio 4:3.
+
+Prompt: Professional food photography, close-up shot of hands gently washing fresh vibrant green yanang leaves in a large transparent glass bowl filled with clean water. In the soft-focus background, the same large brushed stainless steel commercial brewing pot (20L capacity) sits on the sleek black glass-ceramic induction cooktop with digital touch controls. Bright natural light, clean modern kitchen background with white marble countertops, high detail, photorealistic, aspect ratio 4:3.
+
+Prompt: Professional food photography, a high-speed transparent blender filled with a vibrant deep green yanang juice mixture, sitting on a clean white marble kitchen counter. The blender is actively blending, showing a smooth green vortex inside. Bright natural light, dynamic splashes of green juice captured in mid-air. In the soft-focus background, the same large brushed stainless steel commercial brewing pot rests on the sleek black glass-ceramic induction cooktop. High detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, vibrant deep green yanang juice being poured through a fine mesh stainless steel strainer lined with white cheesecloth into a large clear glass bowl. In the soft-focus background, the same large brushed stainless steel commercial brewing pot sits on the sleek black glass-ceramic induction cooktop with digital touch controls. Bright clean lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a long-handled wooden spoon gently stirring a pinch of sea salt into the vibrant deep green yanang juice inside the same large brushed stainless steel commercial brewing pot (20L capacity), which is sitting on the sleek black glass-ceramic induction cooktop (turned off). A clear glass digital thermometer is clipped to the pot's edge, displaying a cool "25°C". Bright natural light, clean modern kitchen background, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, the finished vibrant deep green cold-pressed yanang juice being carefully poured from a matching large brushed stainless steel commercial pitcher into elegant clear glass bottles filled with ice cubes. Placed on a clean white marble counter. In the soft-focus background, the same large brushed stainless steel commercial brewing pot rests on the sleek black glass-ceramic induction cooktop. Refreshing, vibrant, commercial food photography, high detail, aspect ratio 4:3.

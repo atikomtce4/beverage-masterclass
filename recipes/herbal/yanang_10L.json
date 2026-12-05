@@ -1,0 +1,408 @@
+{
+  "id": "yanang_10L",
+  "icon": "🌿",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำใบย่านางสกัดเย็น 10 ลิตร สูตรคลอโรฟิลล์เข้มข้น สกัดจากใบย่านางสดคุณภาพดี ผสมเกลือเล็กน้อยเพื่อรักษาสีเขียวสดและรสชาติ ดื่มเย็นช่วยปรับสมดุลกรดด่าง ขับสารพิษ และให้ความรู้สึกเย็นสดชื่น",
+  "total_time": 30,
+  "target_temp": 35,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_yanang_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำใบย่านางสกัดเย็น (ปรับสมดุล/ขับสารพิษ)",
+    "en": "Cold-Pressed Yanang Juice (Alkaline Balance/Detox)"
+  },
+  "images": [
+    "images/herbal/yanang/main_1.jpg",
+    "images/herbal/yanang/main_2.jpg",
+    "images/herbal/yanang/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_yanang",
+  "prepTime": {
+    "th": "15 นาที",
+    "en": "15 mins"
+  },
+  "cookTime": {
+    "th": "15 นาที",
+    "en": "15 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.7",
+  "intro": {
+    "th": "สัมผัสความเขียวสดชื่นและสรรพคุณปรับสมดุลร่างกายของ น้ำใบย่านางสกัดเย็น ปริมาณ 10 ลิตร สูตรนี้ใช้ใบย่านางสด 500 กรัม ปั่นสกัดกับน้ำสะอาดโดยไม่ผ่านความร้อนสูง เพื่อรักษาคลอโรฟิลล์และฤทธิ์เย็นตามธรรมชาติ ผสมเกลือป่น 2 กรัม เพื่อช่วยรักษาสีเขียวสดและตัดรสเฝื่อน ให้รสชาติละมุน ดื่มเย็นยิ่งสดชื่น",
+    "en": "Experience the vibrant green freshness and body-balancing benefits of Cold-Pressed Yanang Juice in a 10-liter batch. This recipe uses 500g of fresh yanang leaves, blended with clean water without high heat to preserve chlorophyll and natural cooling properties. Mixed with 2g of salt to maintain the vibrant green color and cut earthiness. Smooth taste, best served cold."
+  },
+  "benefits": {
+    "th": "ใบย่านางมีคลอโรฟิลล์สูง ช่วยปรับสมดุลกรดด่างในร่างกาย (Alkaline) ขับสารพิษตกค้าง ลดความร้อนในร่างกาย (แก้ร้อนใน) และอุดมไปด้วยสารต้านอนุมูลอิสระที่ช่วยชะลอวัย",
+    "en": "Yanang leaves are high in chlorophyll, helping to balance the body's pH (Alkaline), detoxify, reduce internal heat, and rich in antioxidants that support anti-aging."
+  },
+  "warnings": {
+    "th": "⚠️ ใบย่านางมีฤทธิ์เย็น ผู้ที่มีภาวะร่างกายเย็นอยู่แล้ว (มือเท้าเย็นง่าย, ความดันต่ำ, หรือประจำเดือนมาไม่ปกติ) ควรดื่มในปริมาณน้อยหรือผสมน้ำขิงอุ่นๆ สตรีมีครรภ์ควรปรึกษาแพทย์ก่อนดื่ม",
+    "en": "⚠️ Yanang has cooling properties. Those with a naturally 'cold' body constitution (cold hands/feet, low blood pressure, or irregular menstruation) should consume in moderation or mix with warm ginger tea. Pregnant women should consult a doctor."
+  },
+  "nutrition": {
+    "calories": "15 kcal",
+    "carbs": "2 g",
+    "sugar": "0 g",
+    "protein": "1 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด (สำหรับปั่น)",
+        "en": "Clean water (for blending)"
+      },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำสะอาด (สำหรับเติมในเครื่อง)",
+        "en": "Clean water (for machine filling)"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบย่านางสด (ล้างสะอาด เด็ดก้านแข็งออก)",
+        "en": "Fresh yanang leaves (washed, tough stems removed)"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อรักษาสีเขียวและตัดรส)",
+        "en": "Salt (a pinch to preserve green color and balance flavor)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบเตยหอม (ไม่บังคับ, เพิ่มกลิ่นหอม)",
+        "en": "Pandan leaves (optional, for extra aroma)"
+      },
+      "amount": 30,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เตรียมและปั่นใบย่านาง",
+        "en": "Prepare and blend yanang leaves"
+      },
+      "desc": {
+        "th": "✅ กรุณาเตรียมใบย่านาง: ล้างสะอาด เด็ดก้านแข็งออก ปั่นกับน้ำสะอาด {water_blend} จนได้น้ำเขียวเข้ม แล้วเทลงในถังของเครื่อง จากนั้นกด OK",
+        "en": "✅ Please prepare yanang leaves: wash thoroughly, remove tough stems, blend with {water_blend} of clean water until deep green juice is extracted, then pour into the machine tank and press OK."
+      },
+      "descVariables": {
+        "water_blend": {
+          "amount": 2,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 2,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำสะอาดส่วนที่เหลือ",
+        "en": "Fill remaining clean water"
+      },
+      "desc": {
+        "th": "เครื่องจะเติมน้ำสะอาด {water_fill} ลงในถัง เพื่อปรับความเข้มข้นให้ได้ปริมาณรวม 10 ลิตร",
+        "en": "Machine fills {water_fill} of clean water into the tank to adjust concentration to a total of 10 liters."
+      },
+      "descVariables": {
+        "water_fill": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 2,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมเกลือป่น",
+        "en": "Add salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่เกลือป่น {ingredient} ลงไป พร้อมเปิดระบบกวนเพื่อผสมให้เข้ากัน",
+        "en": "System alerts to add {ingredient} of salt, while activating the stirrer to mix thoroughly."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 35,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คลุกเคล้าที่อุณหภูมิห้อง (ไม่เกิน 35°C)",
+        "en": "Mix at ambient temperature (max 35°C)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไม่เกิน 35°C เป็นเวลา 5 นาที เพื่อคลุกเคล้าส่วนผสมให้เข้ากันโดยไม่ทำลายคลอโรฟิลล์และฤทธิ์เย็นของใบย่านาง",
+        "en": "Machine maintains temperature below 35°C for 5 mins to blend ingredients without destroying chlorophyll and the natural cooling properties of yanang."
+      },
+      "descVariables": {},
+      "outputs_csv": "Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองกากใบย่านางออก",
+        "en": "Filter out yanang pulp"
+      },
+      "desc": {
+        "th": "ระบบจะกรองกากใยใบย่านางออกผ่านตะแกรงละเอียด ได้น้ำใบย่านางสีเขียวสดใสสะอาด",
+        "en": "System filters out yanang fibers through fine mesh, yielding clear, vibrant green yanang juice."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 6,
+      "function": "Chill",
+      "target_value": 4,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 4°C พร้อมเสิร์ฟ",
+        "en": "Cool down to 4°C, ready to serve"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิน้ำใบย่านางเหลือ 4°C เพื่อคงความสดชื่นและยืดอายุการเก็บรักษา",
+        "en": "Machine cools yanang juice to 4°C to maintain freshness and extend shelf life."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำใบย่านางพร้อมเสิร์ฟ",
+        "en": "Yanang juice ready to serve"
+      },
+      "desc": {
+        "th": "✅ น้ำใบย่านาง 4°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Yanang juice at 4°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนน้ำใบย่านางออกสู่ภาชนะ",
+        "en": "Transfer yanang juice to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำใบย่านางออกจากถัง กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring yanang juice out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมและล้างใบย่านาง",
+        "en": "Prepare and wash yanang leaves"
+      },
+      "desc": {
+        "th": "นำใบย่านางสด {yanang_amount} มาล้างน้ำสะอาดหลายๆ รอบเพื่อล้างฝุ่นและดินออกให้หมด จากนั้นเด็ดก้านแข็งๆ ออก เหลือแต่ใบอ่อนและก้านนุ่ม",
+        "en": "Wash {yanang_amount} of fresh yanang leaves thoroughly in clean water multiple times to remove dust and soil. Then, remove tough stems, keeping only soft leaves and tender stems."
+      },
+      "descVariables": {
+        "yanang_amount": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/yanang/man_1.jpg",
+      "tips": {
+        "th": "💡 การล้างให้สะอาดเป็นขั้นตอนสำคัญที่สุด เพราะใบย่านางมักมีฝุ่นดินเกาะอยู่ การล้างดีๆ จะทำให้น้ำที่ได้ไม่มีกลิ่นคาวดิน",
+        "en": "💡 Thorough washing is the most crucial step, as yanang leaves often have soil dust. Proper washing ensures the juice has no earthy odor."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ปั่นสกัดน้ำเขียว",
+        "en": "Blend to extract green juice"
+      },
+      "desc": {
+        "th": "นำใบย่านางที่เตรียมไว้ใส่เครื่องปั่น เติมน้ำสะอาด {water_blend} ปั่นด้วยความเร็วสูงจนละเอียดเป็นน้ำเขียวเข้ม",
+        "en": "Place prepared yanang leaves in a blender, add {water_blend} of clean water, and blend on high speed until it becomes a deep green liquid."
+      },
+      "descVariables": {
+        "water_blend": {
+          "amount": 2,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/yanang/man_2.jpg",
+      "tips": {
+        "th": "💡 สามารถใส่ใบเตยหอมลงไปปั่นพร้อมกัน 30 กรัม เพื่อเพิ่มกลิ่นหอมและเสริมฤทธิ์เย็นได้",
+        "en": "💡 You can add 30g of pandan leaves during blending to enhance the aroma and boost the cooling effect."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "กรองกากออกให้หมด",
+        "en": "Strain out all pulp"
+      },
+      "desc": {
+        "th": "เทน้ำที่ปั่นได้ผ่านผ้าขาวบางหรือถุงกรองตาถี่ 2-3 รอบ บีบคั้นเอาแต่น้ำเขียวใสๆ ทิ้งกากใยไป",
+        "en": "Pour the blended liquid through a cheesecloth or fine filter bag 2-3 times, squeezing to extract only the clear green juice. Discard the fibrous pulp."
+      },
+      "descVariables": {},
+      "image": "images/herbal/yanang/man_3.jpg",
+      "tips": {
+        "th": "💡 การกรองหลายรอบจะทำให้น้ำใบย่านางเนียนละเอียด ไม่สากคอ และเก็บรักษาในตู้เย็นได้นานขึ้นโดยไม่แยกชั้นเร็ว",
+        "en": "💡 Straining multiple times ensures a smooth, non-gritty texture and helps the juice stay fresh longer in the fridge without quick separation."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ปรุงรสด้วยเกลือ",
+        "en": "Season with salt"
+      },
+      "desc": {
+        "th": "เติมน้ำสะอาดส่วนที่เหลือ {water_fill} ลงไปคนให้เข้ากัน จากนั้นเติมเกลือป่น {salt_amount} คนให้ละลาย เกลือจะช่วยรักษาสีเขียวสดและตัดรสเฝื่อน",
+        "en": "Add the remaining {water_fill} of clean water and stir. Then add {salt_amount} of salt and stir until dissolved. Salt helps preserve the vibrant green color and balances the earthy taste."
+      },
+      "descVariables": {
+        "water_fill": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "salt_amount": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/yanang/man_4.jpg",
+      "tips": {
+        "th": "💡 ห้ามใส่น้ำตาลในน้ำใบย่านางแท้ๆ เพราะจะลดสรรพคุณการขับสารพิษ หากต้องการความหวาน ให้เติมน้ำเชื่อมแยกตอนดื่ม",
+        "en": "💡 Do not add sugar to pure yanang juice, as it reduces detoxifying properties. If sweetness is desired, add syrup separately when serving."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "แช่เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "บรรจุขวดแก้วทึบแสงทันที แล้วนำเข้าตู้เย็น เสิร์ฟเย็นจัด จะให้ความสดชื่นและฤทธิ์เย็นที่ดีที่สุด",
+        "en": "Bottle immediately in opaque glass containers and refrigerate. Serve ice-cold for maximum freshness and cooling benefits."
+      },
+      "descVariables": {},
+      "image": "images/herbal/yanang/man_5.jpg",
+      "tips": {
+        "th": "💡 น้ำใบย่านางสดควรดื่มให้หมดภายใน 2-3 วัน และต้องเก็บในตู้เย็นเสมอ แสงแดดและความร้อนจะทำให้สีเปลี่ยนเป็นน้ำตาลและเสียคุณค่าอย่างรวดเร็ว",
+        "en": "💡 Fresh yanang juice should be consumed within 2-3 days and must be kept refrigerated. Sunlight and heat will quickly turn the color brown and degrade its nutritional value."
+      }
+    }
+  ]
+}
