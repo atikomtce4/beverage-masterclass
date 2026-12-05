@@ -1,0 +1,476 @@
+{
+  "id": "reishi_mushroom_10L",
+  "icon": "🍄",
+  "category": "herbal",
+  "machineCompatible": true,
+  "description": "น้ำเห็ดหลินจือสกัด 10 ลิตร สูตรพรีเมียม บำรุงร่างกายและเสริมภูมิคุ้มกัน สกัดจากเห็ดหลินจือแดงแห้งคุณภาพดี เคี่ยวนานพร้อมพุทราจีนและเก๋ากี้เพื่อลดความขมและเพิ่มรสหวานธรรมชาติ ดื่มอุ่นๆ ช่วยให้นอนหลับสบายและฟื้นฟูร่างกาย",
+  "total_time": 60,
+  "target_temp": 95,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_reishi_mushroom_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "น้ำเห็ดหลินจือสกัด (บำรุงร่างกาย/ช่วยการนอนหลับ)",
+    "en": "Reishi Mushroom Extract Tea (Vitality Boost/Sleep Aid)"
+  },
+  "images": [
+    "images/herbal/reishi_mushroom/main_1.jpg",
+    "images/herbal/reishi_mushroom/main_2.jpg",
+    "images/herbal/reishi_mushroom/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_reishi_mushroom",
+  "prepTime": {
+    "th": "10 นาที",
+    "en": "10 mins"
+  },
+  "cookTime": {
+    "th": "50 นาที",
+    "en": "50 mins"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "สัมผัสสรรพคุณระดับพรีเมียมของ น้ำเห็ดหลินจือสกัด ปริมาณ 10 ลิตร สูตรนี้ใช้เห็ดหลินจือแดงแห้งหั่นแว่น 150 กรัม เคี่ยวสกัดที่ 95°C นาน 30 นาที เพื่อดึงสารเบต้ากลูแคน (Beta-glucans) และไตรเทอร์พีน (Triterpenes) ออกมาอย่างเต็มที่ จากนั้นเติมพุทราจีน 100 กรัม เก๋ากี้ 50 กรัม และน้ำตาลกรวด 200 กรัม ต้มต่ออีก 10 นาที เพื่อลดความขมและเพิ่มรสหวานกลมกล่อมจากธรรมชาติ ดื่มอุ่นๆ ก่อนนอนจะช่วยให้นอนหลับลึกและฟื้นฟูร่างกาย",
+    "en": "Experience the premium benefits of Reishi Mushroom Extract Tea in a 10-liter batch. This recipe uses 150g of sliced dried red reishi, simmered at 95°C for 30 minutes to maximize Beta-glucans and Triterpenes. Then, 100g of red dates, 50g of goji berries, and 200g of rock sugar are added and boiled for another 10 minutes to reduce bitterness and add natural sweetness. Drink warm before bed for deep sleep and body recovery."
+  },
+  "benefits": {
+    "th": "เห็ดหลินจืออุดมไปด้วยสารเบต้ากลูแคนที่ช่วยปรับสมดุลภูมิคุ้มกัน สารไตรเทอร์พีนช่วยบำรุงตับและลดการอักเสบ ช่วยให้นอนหลับสบาย ลดความเครียด และชะลอวัย พุทราจีนและเก๋ากี้ช่วยบำรุงเลือดและสายตา",
+    "en": "Reishi mushroom is rich in Beta-glucans that balance the immune system, and Triterpenes that support liver health and reduce inflammation. It promotes restful sleep, reduces stress, and anti-aging. Red dates and goji berries nourish the blood and eyes."
+  },
+  "warnings": {
+    "th": "⚠️ ผู้ที่รับประทานยาละลายลิ่มเลือด ยากดภูมิคุ้มกัน หรือยาลดความดันโลหิต ควรปรึกษาแพทย์ก่อนดื่มเป็นประจำ เห็ดหลินจืออาจทำให้ปากแห้งหรือคอแห้งในบางคน ควรดื่มน้ำเปล่าตามมากๆ สตรีมีครรภ์ควรหลีกเลี่ยง",
+    "en": "⚠️ People taking blood thinners, immunosuppressants, or blood pressure medications should consult a doctor before regular consumption. Reishi may cause dry mouth/throat in some; drink plenty of water. Pregnant women should avoid it."
+  },
+  "nutrition": {
+    "calories": "25 kcal",
+    "carbs": "6 g",
+    "sugar": "4 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เห็ดหลินจือแดงแห้ง (หั่นแว่น)",
+        "en": "Dried red reishi mushroom (sliced)"
+      },
+      "amount": 150,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "พุทราจีนแห้ง (เอาเม็ดออก)",
+        "en": "Dried red dates (pitted)"
+      },
+      "amount": 100,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เก๋ากี้",
+        "en": "Goji berries"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลกรวด",
+        "en": "Rock sugar"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+        "en": "Start by adding {water} of clean water into the tank automatically."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 50,
+      "duration_unit": "minute",
+      "timeout": 100,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำพร้อมระบบวน",
+        "en": "Heat Water with Circulation"
+      },
+      "desc": {
+        "th": "เครื่องจะเริ่มต้นต้มน้ำพร้อมกับเปิดวาล์วน้ำวน เพื่อให้อุณหภูมิทั่วถึงกันอย่างรวดเร็วจนถึง 95°C",
+        "en": "The machine will start heating while activating circulation for rapid, precise heating to 95°C."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 150,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "ใส่เห็ดหลินจือในตะกร้า",
+        "en": "Add reishi mushroom in basket"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่เห็ดหลินจือแห้งหั่นแว่น {ingredient} (ในตะกร้า) ลงไปแช่ในน้ำร้อนเพื่อเริ่มกระบวนการสกัด",
+        "en": "System alerts to add {ingredient} of sliced dried reishi mushroom (in a basket) into the hot water to begin extraction."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 30,
+      "duration_unit": "minute",
+      "timeout": 40,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เคี่ยวสกัดสารสำคัญจากเห็ดหลินจือ (30 นาที)",
+        "en": "Simmer to extract Reishi compounds (30 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 95°C อย่างแม่นยำเป็นเวลา 30 นาที พร้อมระบบวนน้ำ เพื่อดึงสารเบต้ากลูแคนและไตรเทอร์พีนออกจากเนื้อเห็ดหลินจืออย่างเต็มที่",
+        "en": "Machine precisely maintains 95°C for 30 mins with circulation to fully extract Beta-glucans and Triterpenes from the reishi mushroom."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+    },
+    {
+      "step": 5,
+      "function": "Add Ingredient",
+      "target_value": 350,
+      "unit": "Gram",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมพุทราจีน เก๋ากี้ และน้ำตาลกรวด",
+        "en": "Add red dates, goji berries, and rock sugar"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่พุทราจีน เก๋ากี้ และน้ำตาลกรวดรวม {ingredient} ลงไป (ใส่ในตะกร้าแยกหรือโดยตรง) เพื่อเพิ่มรสหวานและลดความขม",
+        "en": "System alerts to add {ingredient} of red dates, goji berries, and rock sugar (in a separate basket or directly) to enhance sweetness and reduce bitterness."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 350,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Hold Temp",
+      "target_value": 95,
+      "unit": "°C",
+      "duration": 10,
+      "duration_unit": "minute",
+      "timeout": 15,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เคี่ยวรวมรสชาติ (10 นาที)",
+        "en": "Simmer to blend flavors (10 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิ 95°C ต่อเนื่องเป็นเวลา 10 นาที เพื่อให้รสหวานจากพุทราจีนและเก๋ากี้ผสมผสานกับน้ำเห็ดหลินจืออย่างกลมกล่อม",
+        "en": "The machine will maintain 95°C for 10 minutes to allow the natural sweetness of red dates and goji berries to blend smoothly with the reishi tea."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าวัตถุดิบออก",
+        "en": "Remove ingredient baskets"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าเห็ดหลินจือ พุทราจีน และเก๋ากี้ ออก แล้วกด OK",
+        "en": "Time is up. Please remove the reishi, red date, and goji berry baskets and press OK."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Filter",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "กรองเศษละเอียดออก",
+        "en": "Filter out fine residues"
+      },
+      "desc": {
+        "th": "ระบบจะกรองผ่านตะแกรงละเอียดเพื่อกำจัดเศษเล็กๆ ที่อาจหลงเหลือ ให้น้ำเห็ดหลินจือที่ใสสะอาด",
+        "en": "System filters through fine mesh to remove any tiny residues, yielding clear reishi tea."
+      },
+      "descVariables": {},
+      "outputs_csv": "Pump,Valve_CIRC"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 45,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 45°C (พร้อมดื่มแบบอุ่น)",
+        "en": "Cool down to 45°C (Ready for warm serving)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 45°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดสำหรับการดื่มสมุนไพรบำรุงร่างกายก่อนนอน",
+        "en": "Activate cooling system to chill to 45°C, the optimal temperature for drinking herbal tonics before bed."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 10,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "น้ำเห็ดหลินจือพร้อมเสิร์ฟ",
+        "en": "Reishi tea ready to serve"
+      },
+      "desc": {
+        "th": "✅ น้ำเห็ดหลินจือ 45°C พร้อมแล้ว! กรุณาเตรียมภาชนะรองรับ เครื่องจะโอนถ่ายออกให้",
+        "en": "✅ Reishi tea at 45°C is ready! Please prepare a container. The machine will transfer it out."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 11,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "โอนน้ำเห็ดหลินจือออกสู่ภาชนะ",
+        "en": "Transfer reishi tea to container"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายน้ำเห็ดหลินจือออกจากถัง กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+        "en": "System is transferring reishi tea out of the tank. Please wait until complete."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมวัตถุดิบ",
+        "en": "Prepare ingredients"
+      },
+      "desc": {
+        "th": "ล้างเห็ดหลินจือแห้งหั่นแว่น {reishi} พุทราจีน {dates} และเก๋ากี้ {goji} ให้สะอาด หากพุทราจีนมีเม็ดให้เอาออก เตรียมใส่ในถุงกรองหรือตะกร้าแยกกัน",
+        "en": "Wash {reishi} of sliced dried reishi, {dates} of red dates, and {goji} of goji berries thoroughly. Remove pits from red dates if any. Place in separate filter bags or baskets."
+      },
+      "descVariables": {
+        "reishi": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "dates": {
+          "amount": 100,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "goji": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/reishi_mushroom/man_1.jpg",
+      "tips": {
+        "th": "💡 การแยกตะกร้าเห็ดหลินจือออกจากพุทราจีนและเก๋ากี้ ช่วยให้ควบคุมเวลาการต้มได้แม่นยำ เห็ดหลินจือต้องการเวลาต้มนานกว่ามาก",
+        "en": "💡 Separating the reishi basket from red dates and goji berries allows precise control over boiling time, as reishi requires much longer simmering."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำและใส่เห็ดหลินจือ",
+        "en": "Boil water and add reishi"
+      },
+      "desc": {
+        "th": "เตรียมน้ำสะอาด {water} ใส่หม้อต้มขนาดใหญ่ ต้มให้เดือดจัด (100°C) แล้วลดไฟลงให้อ่อนที่สุด หย่อนตะกร้าเห็ดหลินจือลงไป ปิดฝาหม้อ เคี่ยวทิ้งไว้ 30 นาที",
+        "en": "Prepare {water} liters of clean water in a large pot. Bring to a rolling boil (100°C), then reduce heat to the lowest setting. Lower the reishi basket in, cover the pot, and simmer for 30 minutes."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/reishi_mushroom/man_2.jpg",
+      "tips": {
+        "th": "💡 เห็ดหลินจือมีเนื้อไม้ที่แข็ง การเคี่ยวไฟอ่อนเป็นเวลานานเป็นวิธีเดียวที่จะดึงสารเบต้ากลูแคนออกมาได้หมดจด",
+        "en": "💡 Reishi mushroom has a woody texture. Simmering on low heat for an extended period is the only way to fully extract Beta-glucans."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "เติมพุทราจีน เก๋ากี้ และน้ำตาล",
+        "en": "Add red dates, goji berries, and sugar"
+      },
+      "desc": {
+        "th": "หลังจากเคี่ยวเห็ดหลินจือครบ 30 นาที ให้เติมตะกร้าพุทราจีน เก๋ากี้ และน้ำตาลกรวด {sugar} ลงไป เคี่ยวต่ออีก 10 นาที",
+        "en": "After simmering reishi for 30 minutes, add the red date and goji berry basket, along with {sugar} of rock sugar. Simmer for another 10 minutes."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/herbal/reishi_mushroom/man_3.jpg",
+      "tips": {
+        "th": "💡 การใส่พุทราจีนและเก๋ากี้ใน 10 นาทีสุดท้าย ป้องกันไม่ให้ผลไม้แห้งเปื่อยยุ่ยจนเกินไป และช่วยรักษาสารอาหารไว้ได้ครบถ้วน",
+        "en": "💡 Adding red dates and goji berries in the last 10 minutes prevents them from becoming overly mushy and preserves their nutrients."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "ยกตะกร้าออกและกรอง",
+        "en": "Remove baskets and strain"
+      },
+      "desc": {
+        "th": "ครบ 40 นาที ให้ยกตะกร้าวัตถุดิบทั้งหมดออก บีบเอาน้ำที่เหลือออกเล็กน้อย ทิ้งกาก แล้วกรองน้ำที่ได้ผ่านผ้าขาวบางหรือกระชอนตาถี่อีกครั้ง",
+        "en": "After 40 minutes, remove all ingredient baskets. Squeeze out remaining liquid gently, discard residue, and strain the liquid through cheesecloth or a fine mesh sieve once more."
+      },
+      "descVariables": {},
+      "image": "images/herbal/reishi_mushroom/man_4.jpg",
+      "tips": {
+        "th": "💡 กากเห็ดหลินจือที่ต้มแล้วสามารถนำไปตากแห้งและต้มซ้ำได้อีก 1 รอบ (แต่รสชาติจะจางลง) หรือนำไปฝังโคนต้นไม้เป็นปุ๋ยชั้นดี",
+        "en": "💡 The boiled reishi residue can be dried and boiled one more time (though the flavor will be weaker), or buried at the base of trees as excellent fertilizer."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "บรรจุขวดและเสิร์ฟ",
+        "en": "Bottle and serve"
+      },
+      "desc": {
+        "th": "คนให้เข้ากันอีกครั้ง แล้วบรรจุขวดขณะยังอุ่น (45-50°C) ดื่มอุ่นๆ ก่อนนอน 30 นาที เพื่อผลลัพธ์ในการนอนหลับและฟื้นฟูร่างกายที่ดีที่สุด",
+        "en": "Stir once more, then bottle while still warm (45-50°C). Drink warm 30 minutes before bedtime for the best sleep and recovery results."
+      },
+      "descVariables": {},
+      "image": "images/herbal/reishi_mushroom/man_5.jpg",
+      "tips": {
+        "th": "💡 น้ำเห็ดหลินจือสามารถเก็บในตู้เย็นได้นาน 5-7 วัน ควรใช้ขวดแก้วทึบแสงเพื่อรักษาคุณภาพของสารต้านอนุมูลอิสระ หากดื่มเย็นสามารถอุ่นในไมโครเวฟได้",
+        "en": "💡 Reishi tea can be stored in the fridge for 5-7 days. Use opaque glass bottles to preserve antioxidant quality. If drinking cold, it can be warmed in the microwave."
+      }
+    }
+  ]
+}
