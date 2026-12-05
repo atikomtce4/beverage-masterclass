@@ -1,0 +1,486 @@
+{
+  "id": "thai_green_tea_10L",
+  "icon": "🍵",
+  "category": "tea",
+  "machineCompatible": true,
+  "description": "ชาเขียวเย็น 10 ลิตร สูตรต้นตำรับไทย หอมมันละมุน ทำง่ายด้วยเครื่อง AllDrinks System ใช้ชาเขียวผงคุณภาพดีชงที่อุณหภูมิ 85°C ผสมใบเตยเพื่อสีเขียวธรรมชาติ เติมนมข้นหวานและนมจืดให้รสชาตินุ่มลึก พร้อมเสิร์ฟเย็นชื่นใจ",
+  "total_time": 25,
+  "target_temp": 85,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_thai_green_tea_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชาเขียวเย็น 10 ลิตร (ต้นตำรับไทย)",
+    "en": "Thai Green Tea (Cha Kiew Yen) 10L"
+  },
+  "images": [
+    "images/tea/thai_green_tea/main_1.jpg",
+    "images/tea/thai_green_tea/main_2.jpg",
+    "images/tea/thai_green_tea/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_thai_green_tea",
+  "prepTime": {
+    "th": "5 นาที + 20 นาที (เครื่อง)",
+    "en": "5 mins + 20 mins (machine)"
+  },
+  "cookTime": {
+    "th": "25 นาที (รวมเตรียมและเครื่อง)",
+    "en": "25 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "ชาเขียวเย็นสูตรต้นตำรับไทย หอมมันละมุน ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะต้มน้ำให้ร้อน 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาเขียว (ไม่ขม) พร้อมใส่ชาเขียวผงและใบเตยหอมเพื่อสีเขียวธรรมชาติ แช่สกัด 5 นาที จากนั้นเติมน้ำตาล นมข้นหวาน และนมจืด คนให้เข้ากัน แล้วทำให้เย็น 15°C พร้อมเสิร์ฟทันที",
+    "en": "Authentic Thai Green Tea, smooth and creamy, made easy with AllDrinks System: Machine heats water to 85°C (optimal for green tea without bitterness), adds green tea powder and pandan leaves for natural green color, steeps for 5 minutes, then adds sugar, condensed milk, and fresh milk, mixes thoroughly, and chills to 15°C. Ready to serve immediately."
+  },
+  "benefits": {
+    "th": "ชาเขียวอุดมไปด้วยสารต้านอนุมูลอิสระ (คาเทชิน) ช่วยกระตุ้นการเผาผลาญ บำรุงสมอง และให้พลังงานที่ sustained release ใบเตยช่วยบำรุงหัวใจและให้ความหอมสดชื่น",
+    "en": "Green tea is rich in antioxidants (catechins), boosts metabolism, supports brain health, and provides sustained energy release. Pandan leaves nourish the heart and add a refreshing aroma."
+  },
+  "warnings": {
+    "th": "⚠️ มีคาเฟอีนและน้ำตาล ผู้ที่ไวต่อคาเฟอีนหรือผู้ป่วยเบาหวานควรบริโภคในปริมาณที่เหมาะสม สตรีมีครรภ์ควรปรึกษาแพทย์ก่อนดื่ม มีนมเป็นส่วนประกอบ ผู้ที่แพ้นมวัวควรหลีกเลี่ยง",
+    "en": "⚠️ Contains caffeine and sugar. Those sensitive to caffeine or diabetic patients should consume in moderation. Pregnant women should consult a doctor. Contains dairy; those with cow's milk allergy should avoid."
+  },
+  "nutrition": {
+    "calories": "85 kcal",
+    "carbs": "15 g",
+    "sugar": "12 g",
+    "protein": "2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 7,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ชาเขียวผง (เกรดพรีเมียม)",
+        "en": "Green tea powder (premium grade)"
+      },
+      "amount": 150,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบเตยหอม (ล้างสะอาด มัดปม)",
+        "en": "Pandan leaves (washed, tied)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "Sugar"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "นมข้นหวาน",
+        "en": "Sweetened condensed milk"
+      },
+      "amount": 600,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "นมจืด (สำหรับผสมสุดท้าย)",
+        "en": "Fresh milk (for final mix)"
+      },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 7,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 85°C (อุณหภูมิชงชา)",
+        "en": "Heat Water to 85°C (Tea Brewing Temp)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาเขียว (ไม่ขมและไม่ทำลายสารต้านอนุมูลอิสระ)",
+        "en": "The machine heats water to 85°C, the optimal temperature for brewing green tea (no bitterness, preserves antioxidants)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ใส่ชาเขียวและใบเตยในตะกร้า",
+        "en": "Add green tea and pandan in basket"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 85°C พร้อมแล้ว! กรุณาใส่ชาเขียวผง {tea} และใบเตย {pandan} (ในตะกร้า) ลงไป แล้วกด OK เพื่อให้เครื่องเริ่มแช่สกัด",
+        "en": "✅ Temperature is ready at 85°C! Please add {tea} of green tea powder and {pandan} of pandan leaves (in a basket), then press OK to start steeping."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "pandan": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "แช่สกัดชาเขียวและใบเตย (5 นาที)",
+        "en": "Steep Green Tea and Pandan (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 85°C ต่อเนื่อง 5 นาที พร้อมระบบวนน้ำและกวน เพื่อดึงรสชาติและสีเขียวธรรมชาติจากชาเขียวและใบเตยออกมาอย่างเต็มที่",
+        "en": "Machine maintains 85°C for 5 mins with circulation and stirring to fully extract flavor and natural green color from green tea and pandan."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าชาและใบเตยออก",
+        "en": "Remove tea and pandan basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าชาและใบเตยออก แล้วกด OK (การแช่นานเกินไปอาจทำให้ขม)",
+        "en": "Time is up. Please remove the tea and pandan basket and press OK (over-steeping may cause bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1000,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและนมข้นหวาน",
+        "en": "Add sugar and condensed milk"
+      },
+      "desc": {
+        "th": "✅ กรุณาเติมน้ำตาล {sugar} และนมข้นหวาน {condensed_milk} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Please add {sugar} of sugar and {condensed_milk} of condensed milk, then press OK to mix."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "condensed_milk": {
+          "amount": 600,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้ละลายเข้ากัน (3 นาที)",
+        "en": "Mix and Dissolve (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 85°C ต่อเนื่อง 3 นาที พร้อมระบบวนน้ำและกวน เพื่อให้น้ำตาลและนมข้นหวานละลายเป็นเนื้อเดียวกันอย่างสมบูรณ์",
+        "en": "Machine maintains 85°C for 3 mins with circulation and stirring to ensure sugar and condensed milk are completely dissolved and blended."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Add Ingredient",
+      "target_value": 2,
+      "unit": "Liter",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมนมจืด",
+        "en": "Add fresh milk"
+      },
+      "desc": {
+        "th": "✅ กรุณาเติมนมจืด {fresh_milk} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Please add {fresh_milk} of fresh milk, then press OK to mix."
+      },
+      "descVariables": {
+        "fresh_milk": {
+          "amount": 2,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 15°C พร้อมเสิร์ฟ",
+        "en": "Chill to 15°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 15°C พร้อมระบบกวน เพื่อให้ได้ชาเขียวเย็นที่หอมมันละมุน พร้อมเสิร์ฟทันที",
+        "en": "Machine chills the mixture to 15°C with stirring, ensuring a smooth, creamy Thai green tea ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชาเขียวเย็นพร้อมเสิร์ฟ",
+        "en": "Thai Green Tea ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชาเขียวเย็นออกจากหม้อต้ม กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Thai Green Tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 85°C",
+        "en": "Heat water to 85°C"
+      },
+      "desc": {
+        "th": "ต้มน้ำสะอาด {water} ให้ร้อนถึง 85°C (มีฟองเล็กๆ ลอยขึ้นแต่ยังไม่เดือดพล่าน) เพื่อเตรียมชงชาเขียว",
+        "en": "Heat {water} of clean water to 85°C (small bubbles rising but not rolling boil) to prepare for brewing green tea."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/thai_green_tea/man_1.jpg",
+      "tips": {
+        "th": "💡 การใช้น้ำร้อน 85°C (ไม่ใช่น้ำเดือด 100°C) เป็นเคล็ดลับสำคัญที่ทำให้ชาเขียวไม่ขม และคงสารต้านอนุมูลอิสระไว้ได้เต็มที่",
+        "en": "💡 Using 85°C water (not boiling 100°C) is the key secret to prevent bitterness and preserve antioxidants in green tea."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ใส่ชาเขียวและใบเตย แช่สกัด",
+        "en": "Add green tea and pandan, steep"
+      },
+      "desc": {
+        "th": "ใส่ชาเขียวผง {tea} และใบเตยมัดปม {pandan} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว ลงในน้ำร้อน ปิดฝา แช่ทิ้งไว้ Exactly 5 นาที น้ำจะเปลี่ยนเป็นสีเขียวสดใสพร้อมกลิ่นหอม",
+        "en": "Place {tea} of green tea powder and {pandan} of tied pandan leaves (in a filter bag or basket) into the hot water. Cover and steep for exactly 5 minutes. The water will turn vibrant green with a fragrant aroma."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "pandan": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/thai_green_tea/man_2.jpg",
+      "tips": {
+        "th": "💡 ใบเตยช่วยเพิ่มสีเขียวธรรมชาติที่ปลอดภัยและหอมกว่าสีผสมอาหาร หากต้องการสีส้มแดงแบบชาไทยดั้งเดิม สามารถข้ามใบเตยได้",
+        "en": "💡 Pandan leaves add safe, natural green color and aroma compared to food coloring. For traditional orange-red Thai tea color, skip the pandan."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ยกตะกร้าออกและเติมน้ำตาลนม",
+        "en": "Remove basket and add sugar-milk"
+      },
+      "desc": {
+        "th": "ครบ 5 นาที ให้ยกตะกร้าชาและใบเตยออกทันที แล้วเติมน้ำตาล {sugar} และนมข้นหวาน {condensed_milk} ลงไป คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "After 5 minutes, remove the tea and pandan basket immediately. Then add {sugar} of sugar and {condensed_milk} of condensed milk. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "condensed_milk": {
+          "amount": 600,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/thai_green_tea/man_3.jpg",
+      "tips": {
+        "th": "💡 การยกออกทันทีเมื่อครบเวลาช่วยป้องกันความขมที่อาจเกิดขึ้นหากแช่นานเกินไป นมข้นหวานช่วยให้ชาเขียวมีรสชาตินุ่มลึกแบบต้นตำรับ",
+        "en": "💡 Removing the basket immediately when time is up prevents bitterness from over-steeping. Condensed milk gives the authentic smooth, deep flavor of Thai green tea."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "เติมนมจืดและคนให้เข้ากัน",
+        "en": "Add fresh milk and mix"
+      },
+      "desc": {
+        "th": "เติมนมจืด {fresh_milk} ลงไป คนให้เข้ากันจนได้ชาเขียวที่มีสีอ่อนลงและเนื้อครีมมี่",
+        "en": "Add {fresh_milk} of fresh milk. Stir well until the tea lightens in color and becomes creamy."
+      },
+      "descVariables": {
+        "fresh_milk": {
+          "amount": 2,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/thai_green_tea/man_4.jpg",
+      "tips": {
+        "th": "💡 นมจืดช่วยปรับความเข้มข้นและเพิ่มรสสัมผัสที่ละมุน หากต้องการแบบ 'ชาเขียวสด' สามารถเพิ่มนมจืดได้อีก 10-20%",
+        "en": "💡 Fresh milk adjusts the intensity and adds a smooth mouthfeel. For a 'fresh milk green tea' style, you can increase fresh milk by 10-20%."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เทใส่แก้วที่มีน้ำแข็งเต็มแก้ว เสิร์ฟเย็นๆ คลายร้อน สามารถตกแต่งด้วยใบสะระแหน่หรือฝอยทองด้านบนเพื่อเพิ่มเสน่ห์",
+        "en": "Pour into a glass filled with ice. Serve cold and refreshing. Garnish with mint leaves or golden threads on top for extra charm."
+      },
+      "descVariables": {},
+      "image": "images/tea/thai_green_tea/man_5.jpg",
+      "tips": {
+        "th": "💡 ชาเขียวเย็นสามารถเก็บในตู้เย็นได้นาน 2-3 วัน เขย่าก่อนดื่มทุกครั้ง หากต้องการรสชาติเข้มข้นขึ้น สามารถลดน้ำลง 10% ได้",
+        "en": "💡 Thai green tea can be stored in the fridge for 2-3 days. Shake well before drinking. For a stronger flavor, you can reduce water by 10%."
+      }
+    }
+  ]
+}
