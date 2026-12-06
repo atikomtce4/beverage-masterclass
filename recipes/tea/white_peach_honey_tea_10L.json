@@ -1,0 +1,465 @@
+{
+  "id": "white_peach_honey_tea_10L",
+  "icon": "🍑",
+  "category": "tea",
+  "machineCompatible": true,
+  "description": "ชาขาวพีชน้ำผึ้ง 10 ลิตร สูตรหอมผลไม้ต้านอนุมูลอิสระสูง ใช้ใบชาขาวเกรดพรีเมียมชงที่อุณหภูมิ 85°C ผสมพีชเพียวเร่และน้ำผึ้งแท้ ให้รสชาติหวานละมุน สดชื่น คาเฟอีนต่ำ เหมาะกับทุกวัย",
+  "total_time": 35,
+  "target_temp": 15,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_white_peach_honey_tea_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชาขาวพีชน้ำผึ้ง 10 ลิตร (หอมผลไม้/คาเฟอีนต่ำ)",
+    "en": "10L White Peach Honey Tea (Fruity Aroma/Low Caffeine)"
+  },
+  "images": [
+    "images/tea/white_peach_honey_tea/main_1.jpg",
+    "images/tea/white_peach_honey_tea/main_2.jpg",
+    "images/tea/white_peach_honey_tea/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_white_peach_honey_tea",
+  "prepTime": {
+    "th": "10 นาที + 25 นาที (เครื่อง)",
+    "en": "10 mins + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "35 นาที (รวมเตรียมและเครื่อง)",
+    "en": "35 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "ชาขาวพีชน้ำผึ้งสูตรหอมผลไม้ ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะต้มน้ำที่ 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาขาว (ไม่ขมและรักษาสารต้านอนุมูลอิสระ) แช่สกัด 5 นาที จากนั้นลดอุณหภูมิลงเหลือ 50°C ก่อนเติมพีชเพียวเร่และน้ำผึ้งแท้ เพื่อรักษาเอนไซม์และกลิ่นหอมของผลไม้ คนให้เข้ากันแล้วทำให้เย็น 15°C พร้อมเสิร์ฟทันที",
+    "en": "Fruity White Peach Honey Tea made easy with AllDrinks System: Machine heats water to 85°C (optimal for white tea without bitterness), steeps for 5 mins, then cools to 50°C before adding peach puree and pure honey. This preserves enzymes and fruit aroma. Mixed well and chilled to 15°C, ready to serve immediately."
+  },
+  "benefits": {
+    "th": "ชาขาวมีสารต้านอนุมูลอิสระ (โพลีฟีนอล) สูงที่สุดในบรรดาชาทั้งหมด ช่วยชะลอวัยและบำรุงผิวพรรณ พีชอุดมไปด้วยวิตามินเอและซี บำรุงสายตาและผิวพรรณ น้ำผึ้งช่วยเสริมภูมิคุ้มกันและให้พลังงานธรรมชาติ",
+    "en": "White tea has the highest antioxidant (polyphenol) content among all teas, helping anti-aging and skin health. Peach is rich in Vitamin A and C, nourishing eyes and skin. Honey boosts immunity and provides natural energy."
+  },
+  "warnings": {
+    "th": "⚠️ มีน้ำตาลจากน้ำผึ้งและพีช ผู้ป่วยเบาหวานควรบริโภคในปริมาณที่เหมาะสม มีคาเฟอีนต่ำแต่ผู้ที่มีอาการแพ้อาหารควรตรวจสอบส่วนประกอบ",
+    "en": "⚠️ Contains sugar from honey and peach. Diabetic patients should consume in moderation. Low in caffeine, but those with food allergies should check ingredients."
+  },
+  "nutrition": {
+    "calories": "45 kcal",
+    "carbs": "11 g",
+    "sugar": "10 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบชาขาว (เกรดพรีเมียม)",
+        "en": "White tea leaves (premium grade)"
+      },
+      "amount": 120,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "พีชเพียวเร่ หรือ แยมพีชเนื้อละเอียด",
+        "en": "Peach puree or fine peach jam"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำผึ้งแท้",
+        "en": "Pure honey"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (เล็กน้อยเพื่อตัดเลี่ยน)",
+        "en": "Fresh lemon juice (a little to cut richness)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 85°C (อุณหภูมิชงชาขาว)",
+        "en": "Heat Water to 85°C (White Tea Brewing Temp)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาขาว (ไม่ขมและรักษาสารต้านอนุมูลอิสระ)",
+        "en": "The machine heats water to 85°C, the optimal temperature for brewing white tea (no bitterness, preserves antioxidants)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ใส่ใบชาขาวในตะกร้า",
+        "en": "Add white tea leaves in basket"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 85°C พร้อมแล้ว! กรุณาใส่ใบชาขาว {tea} (ในตะกร้า) ลงไป แล้วกด OK เพื่อให้เครื่องเริ่มแช่สกัด",
+        "en": "✅ Temperature is ready at 85°C! Please add {tea} of white tea leaves (in a basket), then press OK to start steeping."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 120,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "แช่สกัดชาขาว (5 นาที)",
+        "en": "Steep White Tea (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 85°C ต่อเนื่อง 5 นาที พร้อมระบบวนน้ำและกวน เพื่อดึงรสชาติและสารต้านอนุมูลอิสระจากชาขาวออกมาอย่างเต็มที่",
+        "en": "Machine maintains 85°C for 5 mins with circulation and stirring to fully extract flavor and antioxidants from white tea."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าชาขาวออก",
+        "en": "Remove white tea basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าชาขาวออก แล้วกด OK (การแช่นานเกินไปอาจทำให้ขม)",
+        "en": "Time is up. Please remove the white tea basket and press OK (over-steeping may cause bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Chill",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 50°C (เตรียมผสมผลไม้และน้ำผึ้ง)",
+        "en": "Cool down to 50°C (Prepare for fruit and honey)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 50°C อย่างรวดเร็ว (ร้อนเกิน 60°C จะทำลายเอนไซม์ในน้ำผึ้งและกลิ่นหอมของพีช)",
+        "en": "Activate cooling system to rapidly chill to 50°C (above 60°C destroys honey enzymes and peach aroma)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เติมพีชเพียวเร่ น้ำผึ้ง และน้ำมะนาว",
+        "en": "Add peach puree, honey, and lemon juice"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 50°C พร้อมแล้ว! กรุณาเติมพีชเพียวเร่ {peach}, น้ำผึ้ง {honey} และน้ำมะนาว {lemon} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Temperature is ready at 50°C! Please add {peach} of peach puree, {honey} of honey, and {lemon} of lemon juice, then press OK to mix."
+      },
+      "descVariables": {
+        "peach": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "honey": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "lemon": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Hold Temp",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้ละลายเข้ากัน (3 นาที)",
+        "en": "Mix and Dissolve (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 50°C ต่อเนื่อง 3 นาที พร้อมระบบวนน้ำและกวน เพื่อให้ส่วนผสมละลายและรสชาติผสมผสานกันอย่างสมบูรณ์",
+        "en": "Machine maintains 50°C for 3 mins with circulation and stirring to ensure ingredients dissolve and flavors blend perfectly."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 15°C พร้อมเสิร์ฟ",
+        "en": "Chill to 15°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 15°C พร้อมระบบกวน เพื่อให้ได้ชาขาวพีชน้ำผึ้งที่เย็นสดชื่น พร้อมเสิร์ฟทันที",
+        "en": "Machine chills the mixture to 15°C with stirring, ensuring a refreshing iced white peach honey tea ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชาขาวพีชน้ำผึ้งพร้อมเสิร์ฟ",
+        "en": "White Peach Honey Tea ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชาขาวพีชน้ำผึ้งออกจากหม้อต้ม กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring White Peach Honey Tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 85°C",
+        "en": "Heat water to 85°C"
+      },
+      "desc": {
+        "th": "ต้มน้ำสะอาด {water} ให้ร้อนถึง 85°C (มีฟองเล็กๆ ลอยขึ้นแต่ยังไม่เดือดพล่าน) เพื่อเตรียมชงชาขาว",
+        "en": "Heat {water} of clean water to 85°C (small bubbles rising but not rolling boil) to prepare for brewing white tea."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/white_peach_honey_tea/man_1.jpg",
+      "tips": {
+        "th": "💡 การใช้น้ำร้อน 85°C (ไม่ใช่น้ำเดือด 100°C) เป็นเคล็ดลับสำคัญที่ทำให้ชาขาวไม่ขม และคงสารต้านอนุมูลอิสระไว้ได้เต็มที่",
+        "en": "💡 Using 85°C water (not boiling 100°C) is the key secret to prevent bitterness and preserve antioxidants in white tea."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ใส่ชาขาวและแช่สกัด",
+        "en": "Add white tea and steep"
+      },
+      "desc": {
+        "th": "ใส่ใบชาขาว {tea} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว ลงในน้ำร้อน ปิดฝา แช่ทิ้งไว้ Exactly 5 นาที น้ำจะเปลี่ยนเป็นสีเหลืองอ่อนใสพร้อมกลิ่นหอมละมุน",
+        "en": "Place {tea} of white tea leaves (in a filter bag or basket) into the hot water. Cover and steep for exactly 5 minutes. The water will turn clear light yellow with a delicate aroma."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 120,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/white_peach_honey_tea/man_2.jpg",
+      "tips": {
+        "th": "💡 เวลา 5 นาทีคือจุดที่สมบูรณ์แบบที่สุดในการดึงรสชาติชาขาวออกมา โดยไม่ดึงรสขมจากแทนนินออกมาเกินความจำเป็น",
+        "en": "💡 5 minutes is the perfect sweet spot to extract white tea flavor without pulling out excessive bitterness from tannins."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ยกตะกร้าออกและพักให้เย็น",
+        "en": "Remove tea basket and cool down"
+      },
+      "desc": {
+        "th": "ครบ 5 นาที ให้ยกตะกร้าชาออกทันที พักน้ำชาไว้จนอุณหภูมิลดลงเหลือ 50°C (ใช้เทอร์โมมิเตอร์วัด)",
+        "en": "After 5 minutes, remove the tea basket immediately. Let the tea cool until temperature reaches 50°C (use a thermometer)."
+      },
+      "descVariables": {},
+      "image": "images/tea/white_peach_honey_tea/man_3.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 50°C คือจุดที่ปลอดภัยที่สุดในการใส่น้ำผึ้งและผลไม้ ร้อนกว่านี้จะทำลายเอนไซม์และกลิ่นหอมของพีช",
+        "en": "💡 50°C is the safest temperature to add honey and fruit. Hotter than this will destroy enzymes and peach aroma."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "เติมพีชเพียวเร่ น้ำผึ้ง และน้ำมะนาว",
+        "en": "Add peach puree, honey, and lemon juice"
+      },
+      "desc": {
+        "th": "เติมพีชเพียวเร่ {peach}, น้ำผึ้ง {honey} และน้ำมะนาว {lemon} ลงไป คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนเข้ากันดี",
+        "en": "Add {peach} of peach puree, {honey} of honey, and {lemon} of lemon juice. Stir continuously with a long-handled ladle until well combined."
+      },
+      "descVariables": {
+        "peach": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "honey": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "lemon": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/white_peach_honey_tea/man_4.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวเพียงเล็กน้อยจะช่วย 'ตัดเลี่ยน' และทำให้รสหวานของพีชและน้ำผึ้งสดใสและกลมกล่อมขึ้น",
+        "en": "💡 A little lemon juice acts as a flavor enhancer, making the sweetness of peach and honey more vibrant and well-rounded."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เทใส่แก้วที่มีน้ำแข็งเต็มแก้ว เสิร์ฟเย็นๆ คลายร้อน สามารถตกแต่งด้วยชิ้นพีชสดหรือใบมินต์ด้านบนเพื่อเพิ่มเสน่ห์",
+        "en": "Pour into a glass filled with ice. Serve cold and refreshing. Garnish with fresh peach slices or mint leaves on top for extra charm."
+      },
+      "descVariables": {},
+      "image": "images/tea/white_peach_honey_tea/man_5.jpg",
+      "tips": {
+        "th": "💡 ชาขาวพีชน้ำผึ้งสามารถเก็บในตู้เย็นได้นาน 2-3 วัน เขย่าก่อนดื่มทุกครั้ง หากต้องการรสชาติผลไม้เข้มข้นขึ้น สามารถเพิ่มพีชเพียวเร่ได้อีก 10-20%",
+        "en": "💡 White peach honey tea can be stored in the fridge for 2-3 days. Shake well before drinking. For a stronger fruit flavor, you can increase peach puree by 10-20%."
+      }
+    }
+  ]
+}
