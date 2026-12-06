@@ -1,0 +1,22 @@
+[green_tea_10L.json]
+ขอสูตรทำน้ำ ผึ้งมะนาว ขนาด 10 ลิตร ตามรูปแบบไฟล์ JSON อ้างอิงที่ผมส่งให้
+
+
+ขอ เฉพาะ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3   ไม่ต้องสร้างภาพให้ผมนะ แต่ต้องตรวจสอบ ความถูกต้อง ของ อุปกรณ์ใน prompt ต้องเหมือนกันทุกภาพ เช่น ต้มใช้เตาไฟฟ้า รุ่นเดียวกัน , หม้อใช้รุ่นเดียวกัน , วัสดุใส่น้ำต้องเป็นรูปแบบเดียวกัน  จะได้รู้สึกถึงความต่อเนื่องของภาพ
+
+
+Prompt: Professional food photography, a beautiful clear glass pitcher filled with creamy amber-brown Ceylon milk tea, fresh condensation droplets on the glass. Placed on a clean white marble counter next to a small wooden bowl of premium dried Ceylon black tea leaves, a small glass jar of sweetened condensed milk, and a splash of fresh milk. Bright natural morning light, soft shadows, clean modern kitchen background, appetizing, high detail, 8k resolution, aspect ratio 4:3.
+
+Prompt: Professional food photography, a sleek modern automated beverage machine dispensing smooth, creamy amber-brown Ceylon milk tea into a clear glass filled with ice cubes. Warm inviting lighting, gentle chill mist rising from the glass. Background slightly blurred showing a clean commercial kitchen with stainless steel surfaces. High detail, photorealistic, commercial advertisement style, aspect ratio 4:3.
+
+Prompt: Professional food photography, top-down angled flat lay shot of premium dried Ceylon black tea leaves, sparkling white sugar, a small glass bowl of sweetened condensed milk, fresh milk splashes, and a small splash of creamy amber-brown Ceylon milk tea on a clean white marble countertop. Soft diffused lighting, high detail, appetizing, minimalist composition, aspect ratio 4:3.
+
+Prompt: Professional food photography, the same large brushed stainless steel commercial brewing pot (20L capacity) filled with clear water, sitting on the sleek black glass-ceramic induction cooktop with digital touch controls. A clear glass digital thermometer is clipped to the pot's edge, clearly displaying "95°C". Small gentle steam rising, bright natural light, clean modern kitchen background with white marble countertops, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, a hand using tongs to gently lower a fine mesh stainless steel strainer basket (filled with premium dried Ceylon black tea leaves) into the hot water inside the same large brushed stainless steel commercial brewing pot, sitting on the sleek black glass-ceramic induction cooktop. The water is starting to turn a creamy amber-brown color. Warm inviting lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, thick creamy sweetened condensed milk being poured from a clear glass jar into the creamy amber-brown tea inside the same large brushed stainless steel commercial brewing pot, which is sitting on the sleek black glass-ceramic induction cooktop. A long-handled wooden spoon is gently stirring the mixture. In the soft-focus background, the fine mesh stainless steel strainer basket rests on a clean ceramic saucer. Bright clean lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, fresh white milk being poured from a clear glass pitcher into the same large brushed stainless steel commercial brewing pot on the sleek black glass-ceramic induction cooktop. The liquid inside is transforming into a beautiful, creamy amber-brown color with milky swirls. A long-handled wooden spoon is stirring the mixture smoothly. Warm inviting lighting, high detail, aspect ratio 4:3.
+
+Prompt: Professional food photography, the finished creamy amber-brown Ceylon milk tea being carefully poured from a matching large brushed stainless steel commercial pitcher into an elegant tall clear glass filled with ice cubes. Placed on a clean white marble counter. In the soft-focus background, the same large brushed stainless steel commercial brewing pot rests on the sleek black glass-ceramic induction cooktop. Refreshing, vibrant, commercial food photography, high detail, aspect ratio 4:3.
