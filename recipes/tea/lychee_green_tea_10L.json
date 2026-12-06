@@ -1,0 +1,484 @@
+{
+  "id": "lychee_green_tea_10L",
+  "icon": "🍈",
+  "category": "tea",
+  "machineCompatible": true,
+  "description": "ชาเขียวลิ้นจี่ 10 ลิตร สูตรหอมหวานสดชื่น ใช้ใบชาเขียวเกรดพรีเมียมชงที่อุณหภูมิ 85°C ผสมกับเนื้อลิ้นจี่แท้และน้ำเชื่อมลิ้นจี่ ให้รสชาติหวานหอมธรรมชาติ ดื่มเย็นช่วยคลายร้อนและเติมความสดชื่น",
+  "total_time": 35,
+  "target_temp": 15,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_lychee_green_tea_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชาเขียวลิ้นจี่ 10 ลิตร (หอมหวาน/สดชื่น)",
+    "en": "10L Lychee Green Tea (Sweet & Refreshing)"
+  },
+  "images": [
+    "images/tea/lychee_green_tea/main_1.jpg",
+    "images/tea/lychee_green_tea/main_2.jpg",
+    "images/tea/lychee_green_tea/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_lychee_green_tea",
+  "prepTime": {
+    "th": "10 นาที + 25 นาที (เครื่อง)",
+    "en": "10 mins + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "35 นาที (รวมเตรียมและเครื่อง)",
+    "en": "35 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "ชาเขียวลิ้นจี่สูตรหอมหวานสดชื่น ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะต้มน้ำที่ 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาเขียว (ไม่ขมและรักษาสารต้านอนุมูลอิสระ) แช่สกัด 5 นาที จากนั้นลดอุณหภูมิลงเหลือ 50°C ก่อนเติมเนื้อลิ้นจี่แท้ น้ำเชื่อมลิ้นจี่ และน้ำมะนาวเล็กน้อย เพื่อรักษากลิ่นหอมสดชื่นของผลไม้ คนให้เข้ากันแล้วทำให้เย็น 15°C พร้อมเสิร์ฟทันที",
+    "en": "Sweet and refreshing Lychee Green Tea made easy with AllDrinks System: Machine heats water to 85°C (optimal for green tea without bitterness), steeps for 5 mins, then cools to 50°C before adding real lychee pulp, lychee syrup, and a splash of lemon juice. This preserves the fresh fruit aroma. Mixed well and chilled to 15°C, ready to serve immediately."
+  },
+  "benefits": {
+    "th": "ชาเขียวอุดมไปด้วยสารต้านอนุมูลอิสระ (คาเทชิน) ช่วยกระตุ้นการเผาผลาญและบำรุงสมอง ลิ้นจี่มีวิตามินซีสูง ทองแดง และโพแทสเซียม ช่วยเสริมภูมิคุ้มกัน บำรุงผิวพรรณ และบำรุงหลอดเลือด",
+    "en": "Green tea is rich in antioxidants (catechins) that boost metabolism and support brain health. Lychee is high in Vitamin C, copper, and potassium, boosting immunity, nourishing skin, and supporting blood vessels."
+  },
+  "warnings": {
+    "th": "⚠️ มีน้ำตาลจากน้ำเชื่อมลิ้นจี่ ผู้ป่วยเบาหวานควรบริโภคในปริมาณที่เหมาะสม มีคาเฟอีน ผู้ที่ไวต่อคาเฟอีนควรระวัง ลิ้นจี่อาจทำให้ร้อนในได้หากบริโภคมากเกินไป",
+    "en": "⚠️ Contains sugar from lychee syrup. Diabetic patients should consume in moderation. Contains caffeine; those sensitive should be cautious. Excessive lychee may cause internal heat."
+  },
+  "nutrition": {
+    "calories": "50 kcal",
+    "carbs": "12 g",
+    "sugar": "11 g",
+    "protein": "0 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 10,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบชาเขียว (เกรดพรีเมียม)",
+        "en": "Green tea leaves (premium grade)"
+      },
+      "amount": 120,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เนื้อลิ้นจี่แท้ (สดหรือในน้ำเชื่อม)",
+        "en": "Real lychee pulp (fresh or in syrup)"
+      },
+      "amount": 800,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำเชื่อมลิ้นจี่",
+        "en": "Lychee syrup"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับได้ตามความหวานลิ้นจี่)",
+        "en": "Sugar (adjust based on lychee sweetness)"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (เล็กน้อยเพื่อตัดเลี่ยน)",
+        "en": "Fresh lemon juice (a little to cut richness)"
+      },
+      "amount": 30,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 10,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 85°C (อุณหภูมิชงชาเขียว)",
+        "en": "Heat Water to 85°C (Green Tea Brewing Temp)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาเขียว (ไม่ขมและรักษาสารต้านอนุมูลอิสระ)",
+        "en": "The machine heats water to 85°C, the optimal temperature for brewing green tea (no bitterness, preserves antioxidants)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ใส่ใบชาเขียวในตะกร้า",
+        "en": "Add green tea leaves in basket"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 85°C พร้อมแล้ว! กรุณาใส่ใบชาเขียว {tea} (ในตะกร้า) ลงไป แล้วกด OK เพื่อให้เครื่องเริ่มแช่สกัด",
+        "en": "✅ Temperature is ready at 85°C! Please add {tea} of green tea leaves (in a basket), then press OK to start steeping."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 120,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 5,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "แช่สกัดชาเขียว (5 นาที)",
+        "en": "Steep Green Tea (5 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 85°C ต่อเนื่อง 5 นาที พร้อมระบบวนน้ำและกวน เพื่อดึงรสชาติและสารต้านอนุมูลอิสระจากชาเขียวออกมาอย่างเต็มที่",
+        "en": "Machine maintains 85°C for 5 mins with circulation and stirring to fully extract flavor and antioxidants from green tea."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าชาเขียวออก",
+        "en": "Remove green tea basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าชาเขียวออก แล้วกด OK (การแช่นานเกินไปอาจทำให้ขม)",
+        "en": "Time is up. Please remove the green tea basket and press OK (over-steeping may cause bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Chill",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 50°C (เตรียมใส่ลิ้นจี่)",
+        "en": "Cool down to 50°C (Prepare for lychee)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 50°C อย่างรวดเร็ว (ร้อนเกิน 60°C จะทำให้ลิ้นจี่สุกเสียกลิ่นหอมสดชื่นและวิตามินซี)",
+        "en": "Activate cooling system to rapidly chill to 50°C (above 60°C cooks the lychee, destroying fresh aroma and Vitamin C)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 7,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "เติมลิ้นจี่ น้ำเชื่อม น้ำตาล และน้ำมะนาว",
+        "en": "Add lychee, syrup, sugar, and lemon juice"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 50°C พร้อมแล้ว! กรุณาเติมเนื้อลิ้นจี่ {lychee}, น้ำเชื่อมลิ้นจี่ {syrup}, น้ำตาล {sugar} และน้ำมะนาว {lemon} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Temperature is ready at 50°C! Please add {lychee} of lychee pulp, {syrup} of lychee syrup, {sugar} of sugar, and {lemon} of lemon juice, then press OK to mix."
+      },
+      "descVariables": {
+        "lychee": {
+          "amount": 800,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "syrup": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "lemon": {
+          "amount": 30,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 8,
+      "function": "Hold Temp",
+      "target_value": 50,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้ละลายเข้ากัน (3 นาที)",
+        "en": "Mix and Dissolve (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 50°C ต่อเนื่อง 3 นาที พร้อมระบบวนน้ำและกวน เพื่อให้น้ำตาลละลายและรสชาติผสมผสานกันอย่างสมบูรณ์โดยไม่ทำลายคุณค่าผลไม้",
+        "en": "Machine maintains 50°C for 3 mins with circulation and stirring to ensure sugar dissolves and flavors blend perfectly without destroying fruit nutrients."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 15°C พร้อมเสิร์ฟ",
+        "en": "Chill to 15°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 15°C พร้อมระบบกวน เพื่อให้ได้ชาเขียวลิ้นจี่ที่เย็นสดชื่น พร้อมเสิร์ฟทันที",
+        "en": "Machine chills the mixture to 15°C with stirring, ensuring a refreshing iced lychee green tea ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชาเขียวลิ้นจี่พร้อมเสิร์ฟ",
+        "en": "Lychee Green Tea ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชาเขียวลิ้นจี่ออกจากหม้อต้ม กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Lychee Green Tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 85°C",
+        "en": "Heat water to 85°C"
+      },
+      "desc": {
+        "th": "ต้มน้ำสะอาด {water} ให้ร้อนถึง 85°C (มีฟองเล็กๆ ลอยขึ้นแต่ยังไม่เดือดพล่าน) เพื่อเตรียมชงชาเขียว",
+        "en": "Heat {water} of clean water to 85°C (small bubbles rising but not rolling boil) to prepare for brewing green tea."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 10,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/lychee_green_tea/man_1.jpg",
+      "tips": {
+        "th": "💡 การใช้น้ำร้อน 85°C (ไม่ใช่น้ำเดือด 100°C) เป็นเคล็ดลับสำคัญที่ทำให้ชาเขียวไม่ขม และคงสารต้านอนุมูลอิสระไว้ได้เต็มที่",
+        "en": "💡 Using 85°C water (not boiling 100°C) is the key secret to prevent bitterness and preserve antioxidants in green tea."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ใส่ชาเขียวและแช่สกัด",
+        "en": "Add green tea and steep"
+      },
+      "desc": {
+        "th": "ใส่ใบชาเขียว {tea} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว ลงในน้ำร้อน ปิดฝา แช่ทิ้งไว้ Exactly 5 นาที น้ำจะเปลี่ยนเป็นสีเขียวอ่อนใสพร้อมกลิ่นหอม",
+        "en": "Place {tea} of green tea leaves (in a filter bag or basket) into the hot water. Cover and steep for exactly 5 minutes. The water will turn clear light green with a fragrant aroma."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 120,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/lychee_green_tea/man_2.jpg",
+      "tips": {
+        "th": "💡 เวลา 5 นาทีคือจุดที่สมบูรณ์แบบที่สุดในการดึงรสชาติชาเขียวออกมา โดยไม่ดึงรสขมจากแทนนินออกมาเกินความจำเป็น",
+        "en": "💡 5 minutes is the perfect sweet spot to extract green tea flavor without pulling out excessive bitterness from tannins."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ยกตะกร้าออกและพักให้เย็น",
+        "en": "Remove tea basket and cool down"
+      },
+      "desc": {
+        "th": "ครบ 5 นาที ให้ยกตะกร้าชาออกทันที พักน้ำชาไว้จนอุณหภูมิลดลงเหลือ 50°C (ใช้เทอร์โมมิเตอร์วัด)",
+        "en": "After 5 minutes, remove the tea basket immediately. Let the tea cool until temperature reaches 50°C (use a thermometer)."
+      },
+      "descVariables": {},
+      "image": "images/tea/lychee_green_tea/man_3.jpg",
+      "tips": {
+        "th": "💡 อุณหภูมิ 50°C คือจุดที่ปลอดภัยที่สุดในการใส่ลิ้นจี่ ร้อนกว่านี้จะทำให้ผลไม้สุก เสียกลิ่นหอมสดชื่น และทำลายวิตามินซี",
+        "en": "💡 50°C is the safest temperature to add lychee. Hotter than this will cook the fruit, destroy fresh aroma, and ruin Vitamin C."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "เติมลิ้นจี่ น้ำเชื่อม น้ำตาล และน้ำมะนาว",
+        "en": "Add lychee, syrup, sugar, and lemon juice"
+      },
+      "desc": {
+        "th": "เติมเนื้อลิ้นจี่ {lychee}, น้ำเชื่อมลิ้นจี่ {syrup}, น้ำตาล {sugar} และน้ำมะนาว {lemon} ลงไป คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนน้ำตาลละลายหมด",
+        "en": "Add {lychee} of lychee pulp, {syrup} of lychee syrup, {sugar} of sugar, and {lemon} of lemon juice. Stir continuously with a long-handled ladle until sugar is completely dissolved."
+      },
+      "descVariables": {
+        "lychee": {
+          "amount": 800,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "syrup": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 200,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "lemon": {
+          "amount": 30,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/lychee_green_tea/man_4.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวเพียงเล็กน้อยจะช่วย 'ตัดเลี่ยน' และทำให้รสหวานของลิ้นจี่สดใสและกลมกล่อมขึ้น เป็นเคล็ดลับระดับมืออาชีพ",
+        "en": "💡 A little lemon juice acts as a flavor enhancer, making the sweetness of lychee more vibrant and well-rounded. This is a professional secret."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เทใส่แก้วที่มีน้ำแข็งเต็มแก้ว เสิร์ฟเย็นๆ คลายร้อน สามารถตกแต่งด้วยเนื้อลิ้นจี่สดหรือใบสะระแหน่ด้านบนเพื่อเพิ่มเสน่ห์",
+        "en": "Pour into a glass filled with ice. Serve cold and refreshing. Garnish with fresh lychee pulp or mint leaves on top for extra charm."
+      },
+      "descVariables": {},
+      "image": "images/tea/lychee_green_tea/man_5.jpg",
+      "tips": {
+        "th": "💡 ชาเขียวลิ้นจี่สามารถเก็บในตู้เย็นได้นาน 2-3 วัน เขย่าก่อนดื่มทุกครั้ง (เนื้อลิ้นจี่อาจจมอยู่ด้านล่าง) หากต้องการรสชาติเข้มข้นขึ้น สามารถเพิ่มใบชาได้อีก 10-20%",
+        "en": "💡 Lychee green tea can be stored in the fridge for 2-3 days. Shake well before drinking (lychee pulp may settle at the bottom). For a stronger flavor, you can increase tea leaves by 10-20%."
+      }
+    }
+  ]
+}
