@@ -1,0 +1,467 @@
+{
+  "id": "roasted_oolong_milk_tea_10L",
+  "icon": "🍂",
+  "category": "tea",
+  "machineCompatible": true,
+  "description": "ชานมอู่หลงคั่ว 10 ลิตร สูตรหอมกลิ่นคั่ว นุ่มลึก ทำง่ายด้วยเครื่อง AllDrinks System ใช้ใบชาอู่หลงคั่วเกรดพรีเมียมชงที่อุณหภูมิ 90°C ผสมนมข้นหวานและนมสดให้รสชาตินุ่มนวล พร้อมเสิร์ฟเย็นคลายร้อน",
+  "total_time": 30,
+  "target_temp": 15,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_roasted_oolong_milk_tea_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ชานมอู่หลงคั่ว 10 ลิตร (หอมกลิ่นคั่ว/นุ่มลึก)",
+    "en": "10L Roasted Oolong Milk Tea (Roasted Aroma/Deep Smoothness)"
+  },
+  "images": [
+    "images/tea/roasted_oolong_milk_tea/main_1.jpg",
+    "images/tea/roasted_oolong_milk_tea/main_2.jpg",
+    "images/tea/roasted_oolong_milk_tea/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_roasted_oolong_milk_tea",
+  "prepTime": {
+    "th": "5 นาที + 25 นาที (เครื่อง)",
+    "en": "5 mins + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "30 นาที (รวมเตรียมและเครื่อง)",
+    "en": "30 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "ชานมอู่หลงคั่วสูตรหอมกลิ่นคั่ว นุ่มลึก ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะต้มน้ำที่ 90°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาอู่หลงคั่ว (ดึงกลิ่นหอมคั่วโดยไม่ขม) แช่สกัด 6 นาที จากนั้นเติมน้ำตาล นมข้นหวาน และนมสด คนให้เข้ากัน แล้วทำให้เย็น 15°C พร้อมเสิร์ฟทันที",
+    "en": "Roasted Oolong Milk Tea with deep, smooth aroma, made easy with AllDrinks System: Machine heats water to 90°C (optimal for roasted oolong without bitterness), steeps for 6 mins, then adds sugar, condensed milk, and fresh milk, mixes thoroughly, and chills to 15°C. Ready to serve immediately."
+  },
+  "benefits": {
+    "th": "ชาอู่หลงมีสารโพลีฟีนอล (Oolong polymerized polyphenols) ที่ช่วยเร่งการเผาผลาญไขมัน บำรุงหัวใจ และให้กลิ่นหอมที่ผ่อนคลาย นมให้แคลเซียมและโปรตีน",
+    "en": "Oolong tea contains polymerized polyphenols that help boost fat metabolism, support heart health, and provide a relaxing aroma. Milk provides calcium and protein."
+  },
+  "warnings": {
+    "th": "⚠️ มีคาเฟอีนและน้ำตาล ผู้ที่ไวต่อคาเฟอีนหรือผู้ป่วยเบาหวานควรบริโภคในปริมาณที่เหมาะสม มีนมเป็นส่วนประกอบ ผู้ที่แพ้นมวัวหรือแลคโตสควรหลีกเลี่ยง",
+    "en": "⚠️ Contains caffeine and sugar. Those sensitive to caffeine or diabetic patients should consume in moderation. Contains dairy; those with cow's milk or lactose allergy should avoid."
+  },
+  "nutrition": {
+    "calories": "85 kcal",
+    "carbs": "15 g",
+    "sugar": "12 g",
+    "protein": "2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 7,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ใบชาอู่หลงคั่ว (เกรดพรีเมียม)",
+        "en": "Roasted oolong tea leaves (premium grade)"
+      },
+      "amount": 150,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "Sugar"
+      },
+      "amount": 300,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "นมข้นหวาน",
+        "en": "Sweetened condensed milk"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "นมสด",
+        "en": "Fresh milk"
+      },
+      "amount": 2,
+      "unit": "Liter",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 7,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 90°C (อุณหภูมิชงชาอู่หลง)",
+        "en": "Heat Water to 90°C (Oolong Brewing Temp)"
+      },
+      "desc": {
+        "th": "เครื่องจะต้มน้ำที่อุณหภูมิ 90°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการชงชาอู่หลงคั่ว (ดึงกลิ่นหอมคั่วโดยไม่ขม)",
+        "en": "The machine heats water to 90°C, the optimal temperature for brewing roasted oolong tea (extracts roasted aroma without bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ใส่ใบชาอู่หลงคั่วในตะกร้า",
+        "en": "Add roasted oolong tea in basket"
+      },
+      "desc": {
+        "th": "✅ อุณหภูมิ 90°C พร้อมแล้ว! กรุณาใส่ใบชาอู่หลงคั่ว {tea} (ในตะกร้า) ลงไป แล้วกด OK เพื่อให้เครื่องเริ่มแช่สกัด",
+        "en": "✅ Temperature is ready at 90°C! Please add {tea} of roasted oolong tea leaves (in a basket), then press OK to start steeping."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 6,
+      "duration_unit": "minute",
+      "timeout": 10,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "แช่สกัดชาอู่หลงคั่ว (6 นาที)",
+        "en": "Steep Roasted Oolong Tea (6 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 90°C ต่อเนื่อง 6 นาที พร้อมระบบวนน้ำและกวน เพื่อดึงรสชาติและกลิ่นหอมคั่วจากชาอู่หลงออกมาอย่างเต็มที่",
+        "en": "Machine maintains 90°C for 6 mins with circulation and stirring to fully extract flavor and roasted aroma from oolong tea."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "User Alert",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ยกตะกร้าชาออก",
+        "en": "Remove tea basket"
+      },
+      "desc": {
+        "th": "ครบเวลาแล้ว กรุณายกตะกร้าชาออก แล้วกด OK (การแช่นานเกินไปอาจทำให้ขม)",
+        "en": "Time is up. Please remove the tea basket and press OK (over-steeping may cause bitterness)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 800,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและนมข้นหวาน",
+        "en": "Add sugar and condensed milk"
+      },
+      "desc": {
+        "th": "✅ กรุณาเติมน้ำตาล {sugar} และนมข้นหวาน {condensed_milk} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Please add {sugar} of sugar and {condensed_milk} of condensed milk, then press OK to mix."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "condensed_milk": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 90,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้ละลายเข้ากัน (3 นาที)",
+        "en": "Mix and Dissolve (3 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 90°C ต่อเนื่อง 3 นาที พร้อมระบบวนน้ำและกวน เพื่อให้น้ำตาลและนมข้นหวานละลายเป็นเนื้อเดียวกันอย่างสมบูรณ์",
+        "en": "Machine maintains 90°C for 3 mins with circulation and stirring to ensure sugar and condensed milk are completely dissolved and blended."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Add Ingredient",
+      "target_value": 2,
+      "unit": "Liter",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมนมสด",
+        "en": "Add fresh milk"
+      },
+      "desc": {
+        "th": "✅ กรุณาเติมนมสด {fresh_milk} ลงไป แล้วกด OK เพื่อให้เครื่องกวนผสม",
+        "en": "✅ Please add {fresh_milk} of fresh milk, then press OK to mix."
+      },
+      "descVariables": {
+        "fresh_milk": {
+          "amount": 2,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Buzzer"
+    },
+    {
+      "step": 9,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 15°C พร้อมเสิร์ฟ",
+        "en": "Chill to 15°C for Iced Serving"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 15°C พร้อมระบบกวน เพื่อให้ได้ชานมอู่หลงที่หอมมันละมุน พร้อมเสิร์ฟทันที",
+        "en": "Machine chills the mixture to 15°C with stirring, ensuring a smooth, creamy roasted oolong milk tea ready to serve."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 10,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ชานมอู่หลงคั่วพร้อมเสิร์ฟ",
+        "en": "Roasted Oolong Milk Tea ready to serve"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายชานมอู่หลงคั่วออกจากหม้อต้ม กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring Roasted Oolong Milk Tea out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "ต้มน้ำให้ร้อน 90°C",
+        "en": "Heat water to 90°C"
+      },
+      "desc": {
+        "th": "ต้มน้ำสะอาด {water} ให้ร้อนถึง 90°C (มีฟองเล็กๆ ลอยขึ้นแต่ยังไม่เดือดพล่าน) เพื่อเตรียมชงชาอู่หลงคั่ว",
+        "en": "Heat {water} of clean water to 90°C (small bubbles rising but not rolling boil) to prepare for brewing roasted oolong tea."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 7,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/roasted_oolong_milk_tea/man_1.jpg",
+      "tips": {
+        "th": "💡 การใช้น้ำร้อน 90°C (ไม่ใช่น้ำเดือด 100°C) เป็นเคล็ดลับสำคัญที่ทำให้ชาอู่หลงคงกลิ่นหอมคั่วที่ลึกและนุ่มนวล โดยไม่ดึงรสขมเฝื่อนออกมา",
+        "en": "💡 Using 90°C water (not boiling 100°C) is the key secret to preserve the deep, smooth roasted aroma of oolong tea without extracting bitterness."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "ใส่ชาอู่หลงคั่วและแช่สกัด",
+        "en": "Add roasted oolong tea and steep"
+      },
+      "desc": {
+        "th": "ใส่ใบชาอู่หลงคั่ว {tea} ที่ใส่ในถุงกรองหรือตะกร้าเรียบร้อยแล้ว ลงในน้ำร้อน ปิดฝา แช่ทิ้งไว้ Exactly 6 นาที น้ำจะเปลี่ยนเป็นสีอำพันเข้มพร้อมกลิ่นหอมคั่ว",
+        "en": "Place {tea} of roasted oolong tea leaves (in a filter bag or basket) into the hot water. Cover and steep for exactly 6 minutes. The water will turn deep amber with a roasted aroma."
+      },
+      "descVariables": {
+        "tea": {
+          "amount": 150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/roasted_oolong_milk_tea/man_2.jpg",
+      "tips": {
+        "th": "💡 เวลา 6 นาทีคือจุดที่สมบูรณ์แบบที่สุดในการดึงรสชาติและกลิ่นคั่วของชาอู่หลงออกมา โดยไม่ดึงรสขมจากแทนนินออกมาเกินความจำเป็น",
+        "en": "💡 6 minutes is the perfect sweet spot to extract the roasted flavor and aroma of oolong tea without pulling out excessive bitterness from tannins."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ยกตะกร้าออกและเติมน้ำตาลนม",
+        "en": "Remove basket and add sugar-milk"
+      },
+      "desc": {
+        "th": "ครบ 6 นาที ให้ยกตะกร้าชาออกทันที แล้วเติมน้ำตาล {sugar} และนมข้นหวาน {condensed_milk} ลงไป คนอย่างต่อเนื่องด้วยทัพพีด้ามยาวจนละลายหมด",
+        "en": "After 6 minutes, remove the tea basket immediately. Then add {sugar} of sugar and {condensed_milk} of condensed milk. Stir continuously with a long-handled ladle until completely dissolved."
+      },
+      "descVariables": {
+        "sugar": {
+          "amount": 300,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "condensed_milk": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/roasted_oolong_milk_tea/man_3.jpg",
+      "tips": {
+        "th": "💡 การยกออกทันทีเมื่อครบเวลาช่วยป้องกันความขม นมข้นหวานช่วยให้ชานมมีรสชาตินุ่มลึกและเนื้อสัมผัสที่เนียนนุ่มแบบต้นตำรับ",
+        "en": "💡 Removing the basket immediately prevents bitterness. Condensed milk gives the authentic smooth, deep flavor and creamy texture of milk tea."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": true,
+      "title": {
+        "th": "เติมนมสดและคนให้เข้ากัน",
+        "en": "Add fresh milk and mix"
+      },
+      "desc": {
+        "th": "เติมนมสด {fresh_milk} ลงไป คนให้เข้ากันจนได้ชานมที่มีสีอ่อนลงและเนื้อครีมมี่",
+        "en": "Add {fresh_milk} of fresh milk. Stir well until the tea lightens in color and becomes creamy."
+      },
+      "descVariables": {
+        "fresh_milk": {
+          "amount": 2,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "image": "images/tea/roasted_oolong_milk_tea/man_4.jpg",
+      "tips": {
+        "th": "💡 นมสดช่วยปรับความเข้มข้นและเพิ่มรสสัมผัสที่ละมุน หากชอบแบบเข้มข้นเป็นพิเศษ (Rich & Creamy) สามารถใช้นมระเหย (Evaporated milk) แทนนมสดได้",
+        "en": "💡 Fresh milk adjusts the intensity and adds a smooth mouthfeel. For a richer taste, you can substitute fresh milk with evaporated milk."
+      }
+    },
+    {
+      "step": 5,
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นและเสิร์ฟ",
+        "en": "Chill and serve"
+      },
+      "desc": {
+        "th": "เทใส่แก้วที่มีน้ำแข็งเต็มแก้ว เสิร์ฟเย็นๆ คลายร้อน สามารถตกแต่งด้วยใบชาอู่หลงแห้งเล็กน้อยด้านบนเพื่อเพิ่มเสน่ห์",
+        "en": "Pour into a glass filled with ice. Serve cold and refreshing. Garnish with a few dried oolong tea leaves on top for extra charm."
+      },
+      "descVariables": {},
+      "image": "images/tea/roasted_oolong_milk_tea/man_5.jpg",
+      "tips": {
+        "th": "💡 ชานมอู่หลงคั่วสามารถเก็บในตู้เย็นได้นาน 2-3 วัน เขย่าก่อนดื่มทุกครั้ง หากต้องการรสชาติเข้มข้นขึ้น สามารถเพิ่มใบชาได้อีก 10-20%",
+        "en": "💡 Roasted oolong milk tea can be stored in the fridge for 2-3 days. Shake well before drinking. For a stronger flavor, you can increase tea leaves by 10-20%."
+      }
+    }
+  ]
+}
