@@ -253,5 +253,175 @@
       "th": ["มะม่วงสุกหอม", "ซ่าสดชื่น", "ยอดนิยม"],
       "en": ["Ripe Mango Aroma", "Refreshing Fizz", "Crowd Favorite"]
     }
+  },
+  {
+    "id": "watermelon_splash_10L",
+    "name": {
+      "th": "ไซรัปแตงโมซ่า 10 ลิตร",
+      "en": "10L Watermelon Splash Fizz Syrup"
+    },
+    "image": "images/mocktail/watermelon_splash/main_1.jpg",
+    "prepTime": {
+      "th": "20 นาที (ทำเอง)",
+      "en": "20 mins (Manual)"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["แตงโมแท้", "หวานสดชื่น", "สีชมพูสวย"],
+      "en": ["Real Watermelon", "Sweet & Refreshing", "Pretty Pink"]
+    }
+  },
+  {
+    "id": "lychee_rose_fizz_10L",
+    "name": {
+      "th": "ไซรัปลิ้นจี่กุหลาบซ่า 10 ลิตร",
+      "en": "10L Lychee Rose Fizz Syrup"
+    },
+    "image": "images/mocktail/lychee_rose_fizz/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที (ทำเอง)",
+      "en": "25 mins (Manual)"
+    },
+    "rating": "4.9",
+    "badges": {
+      "th": ["หอมกลิ่นกุหลาบ", "พรีเมียม", "หวานละมุน"],
+      "en": ["Rose Aroma", "Premium", "Smooth Sweetness"]
+    }
+  },
+  {
+    "id": "peach_ginger_ale_10L",
+    "name": {
+      "th": "ไซรัปพีชขิงซ่า 10 ลิตร",
+      "en": "10L Peach Ginger Ale Syrup"
+    },
+    "image": "images/mocktail/peach_ginger_ale/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที (ทำเอง)",
+      "en": "25 mins (Manual)"
+    },
+    "rating": "4.7",
+    "badges": {
+      "th": ["หอมพีช", "ขิงอ่อนๆ", "ช่วยย่อย"],
+      "en": ["Peach Aroma", "Mild Ginger", "Digestive Aid"]
+    }
+  },
+  {
+    "id": "cranberry_lime_spritz_10L",
+    "name": {
+      "th": "ไซรัปแครนเบอร์รี่มะนาวซ่า 10 ลิตร",
+      "en": "10L Cranberry Lime Spritz Syrup"
+    },
+    "image": "images/mocktail/cranberry_lime_spritz/main_1.jpg",
+    "prepTime": {
+      "th": "20 นาที (ทำเอง)",
+      "en": "20 mins (Manual)"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["เปรี้ยวหวานลงตัว", "สีแดงสวย", "วิตามินซีสูง"],
+      "en": ["Perfect Sweet & Sour", "Beautiful Red", "High Vitamin C"]
+    }
+  },
+  {
+    "id": "coconut_pineapple_fizz_10L",
+    "name": {
+      "th": "ไซรัปมะพร้าวสับปะรดซ่า 10 ลิตร",
+      "en": "10L Coconut Pineapple Fizz Syrup"
+    },
+    "image": "images/mocktail/coconut_pineapple_fizz/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที (ทำเอง)",
+      "en": "25 mins (Manual)"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["สไตล์ Piña Colada", "หอมเขตร้อน", "ไร้แอลกอฮอล์"],
+      "en": ["Piña Colada Style", "Tropical Aroma", "Non-Alcoholic"]
+    }
+  },
+  {
+    "id": "hibiscus_lemonade_fizz_10L",
+    "name": {
+      "th": "ไซรัปกระเจี๊ยบเลมอนเนดซ่า 10 ลิตร",
+      "en": "10L Hibiscus Lemonade Fizz Syrup"
+    },
+    "image": "images/mocktail/hibiscus_lemonade_fizz/main_1.jpg",
+    "prepTime": {
+      "th": "30 นาที (ทำเอง)",
+      "en": "30 mins (Manual)"
+    },
+    "rating": "4.9",
+    "badges": {
+      "th": ["สมุนไพรไทย", "เปลี่ยนสีได้", "ต้านอนุมูลอิสระ"],
+      "en": ["Thai Herbal", "Color-Changing", "Antioxidant"]
+    }
+  },
+  {
+    "id": "cucumber_mint_fizz_10L",
+    "name": {
+      "th": "ไซรัปแตงกวามินต์ซ่า 10 ลิตร",
+      "en": "10L Cucumber Mint Fizz Syrup"
+    },
+    "image": "images/mocktail/cucumber_mint_fizz/main_1.jpg",
+    "prepTime": {
+      "th": "20 นาที (ทำเอง)",
+      "en": "20 mins (Manual)"
+    },
+    "rating": "4.7",
+    "badges": {
+      "th": ["เย็นสดชื่น", "แคลอรี่ต่ำ", "หอมมินต์"],
+      "en": ["Cool & Refreshing", "Low Calorie", "Minty Aroma"]
+    }
+  },
+  {
+    "id": "blackberry_sage_soda_10L",
+    "name": {
+      "th": "ไซรัปแบล็กเบอร์รี่เซจซ่า 10 ลิตร",
+      "en": "10L Blackberry Sage Soda Syrup"
+    },
+    "image": "images/mocktail/blackberry_sage_soda/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที (ทำเอง)",
+      "en": "25 mins (Manual)"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["หอมสมุนไพร", "สีม่วงเข้ม", "รสชาติซับซ้อน"],
+      "en": ["Herbal Aroma", "Deep Purple", "Complex Taste"]
+    }
+  },
+  {
+    "id": "yuzu_honey_soda_10L",
+    "name": {
+      "th": "ไซรัปยูซุน้ำผึ้งซ่า 10 ลิตร",
+      "en": "10L Yuzu Honey Soda Syrup"
+    },
+    "image": "images/mocktail/yuzu_honey_soda/main_1.jpg",
+    "prepTime": {
+      "th": "20 นาที (ทำเอง)",
+      "en": "20 mins (Manual)"
+    },
+    "rating": "4.9",
+    "badges": {
+      "th": ["หอมส้มยูซุ", "หวานธรรมชาติ", "สดชื่นสุดๆ"],
+      "en": ["Yuzu Aroma", "Natural Sweetness", "Ultra Refreshing"]
+    }
+  },
+  {
+    "id": "tropical_punch_fizz_10L",
+    "name": {
+      "th": "ไซรัปรวมมิตรผลไม้เมืองร้อนซ่า 10 ลิตร",
+      "en": "10L Tropical Punch Fizz Syrup"
+    },
+    "image": "images/mocktail/tropical_punch_fizz/main_1.jpg",
+    "prepTime": {
+      "th": "25 นาที (ทำเอง)",
+      "en": "25 mins (Manual)"
+    },
+    "rating": "4.8",
+    "badges": {
+      "th": ["ผลไม้รวม", "สีสันสดใส", "ถูกใจทุกวัย"],
+      "en": ["Mixed Fruits", "Vibrant Color", "Crowd Pleaser"]
+    }
   }
 ]
