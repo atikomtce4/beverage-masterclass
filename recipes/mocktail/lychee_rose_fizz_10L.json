@@ -1,0 +1,419 @@
+{
+  "id": "lychee_rose_fizz_10L",
+  "icon": "🌹",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "เนื้อลิ้นจี่ 1kg + ไซรัปกุหลาบ 100g + มะนาว สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 45,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_lychee_rose_fizz_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปลิ้นจี่กุหลาบซ่า 10 ลิตร",
+    "en": "10L Lychee Rose Fizz Syrup"
+  },
+  "images": [
+    "images/mocktail/lychee_rose_fizz/main_1.jpg",
+    "images/mocktail/lychee_rose_fizz/main_2.jpg",
+    "images/mocktail/lychee_rose_fizz/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_lychee_rose_fizz",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 30 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 30 mins (machine)"
+  },
+  "cookTime": {
+    "th": "45 นาที (รวมเตรียมและเครื่อง)",
+    "en": "45 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "ไซรัปลิ้นจี่กุหลาบซ่าสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสมเนื้อลิ้นจี่ปั่นละเอียด ไซรัปกุหลาบ และน้ำมะนาว เพื่อรักษากลิ่นหอมละมุนของดอกไม้และความสดชื่นของผลไม้ไม่ให้ระเหยหายไปกับความร้อน ได้รสชาติหวานหอมหรูหรา พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Lychee Rose Fizz Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding finely blended lychee pulp, rose syrup, and lemon juice. This preserves the delicate floral aroma and fruit freshness from heat evaporation, delivering a luxurious sweet and fragrant flavor, ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "ลิ้นจี่อุดมไปด้วยวิตามินซีและโพลีฟีนอลช่วยต้านอนุมูลอิสระและบำรุงผิวพรรณ กลิ่นกุหลาบมีสรรพคุณทางอโรมาเธอราพีช่วยผ่อนคลายความเครียดและปรับอารมณ์ให้สดชื่น",
+    "en": "Lychee is rich in Vitamin C and polyphenols, helping to fight free radicals and nourish the skin. Rose aroma has aromatherapy properties that help relieve stress and refresh the mood."
+  },
+  "warnings": {
+    "th": "⚠️ ไซรัปกุหลาบมีความเข้มข้นสูง หากใช้เกินปริมาณที่กำหนดอาจให้รสชาติคล้ายน้ำหอมได้ ผู้ที่แพ้อาหารหรือเกสรดอกไม้ควรตรวจสอบส่วนประกอบ",
+    "en": "⚠️ Rose syrup is highly concentrated; exceeding the recommended amount may result in a perfumy taste. Those with food or pollen allergies should check the ingredients."
+  },
+  "nutrition": {
+    "calories": "38 kcal",
+    "carbs": "9.5 g",
+    "sugar": "9 g",
+    "protein": "0.2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เนื้อลิ้นจี่ปั่นละเอียด (กรองกากหยาบออก)",
+        "en": "Finely blended lychee pulp (coarse fibers strained)"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "White sugar"
+      },
+      "amount": 600,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหอม)",
+        "en": "Salt (a pinch to enhance aroma and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "ไซรัปกุหลาบอาหาร (Rose Syrup)",
+        "en": "Food-grade Rose Syrup"
+      },
+      "amount": 100,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (ช่วยรักษาสีและเพิ่มความสดชื่น)",
+        "en": "Fresh lemon juice (preserves color and adds brightness)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 602,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 602,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมลิ้นจี่และกุหลาบ)",
+        "en": "Chill to 15°C (Prepare for lychee and rose)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมลิ้นจี่และกุหลาบที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมละมุนของดอกไม้ไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing lychee and rose at lower temperatures best preserves the delicate floral aroma)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1150,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมเนื้อลิ้นจี่ ไซรัปกุหลาบ และน้ำมะนาว",
+        "en": "Add lychee pulp, rose syrup, and lemon juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมเนื้อลิ้นจี่ ไซรัปกุหลาบ และน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of lychee pulp, rose syrup, and lemon juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1150,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้และกลิ่นดอกไม้",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruit and floral aroma."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปลิ้นจี่กุหลาบซ่าพร้อมใช้งาน",
+        "en": "Lychee Rose Fizz Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมเนื้อลิ้นจี่",
+        "en": "Prepare lychee pulp"
+      },
+      "desc": {
+        "th": "ปอกเปลือกและเอาเมล็ดลิ้นจี่ออก (ใช้ลิ้นจี่สดหรือลิ้นจี่ในน้ำเชื่อมก็ได้) ปั่นให้ละเอียด แล้วกรองผ่านกระชอนตาถี่เพื่อเอาเส้นใยหยาบออก ให้ได้น้ำลิ้นจี่ที่เนียนลื่น",
+        "en": "Peel and seed the lychees (fresh or canned in syrup work well), blend until smooth, and strain through a fine mesh sieve to remove coarse fibers for a silky juice."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/lychee_rose_fizz/man_1.jpg",
+      "tips": {
+        "th": "💡 การกรองกากออกสำคัญมากสำหรับม็อกเทลชนิดซ่า เพื่อให้ได้เนื้อสัมผัสที่ลื่นคอ ไม่ติดคอเมื่อผสมกับฟองก๊าซจากโซดา",
+        "en": "💡 Straining the pulp is crucial for fizzy mocktails to ensure a silky mouthfeel that doesn't catch in the throat when mixed with soda carbonation."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 600,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/lychee_rose_fizz/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเลี่ยนของไซรัปกุหลาบ และดึงกลิ่นหอมของลิ้นจี่ให้ฟุ้งขึ้นอย่างเห็นได้ชัด",
+        "en": "💡 A pinch of salt is the secret trick that cuts the cloying sweetness of rose syrup and remarkably enhances the aromatic fragrance of the lychee."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมลิ้นจี่ กุหลาบ และมะนาวสด",
+        "en": "Mix lychee, rose, and fresh lemon juice"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมเนื้อลิ้นจี่ ไซรัปกุหลาบ และน้ำมะนาว {lemon} ลงไป (ตาม Machine Step 6) การใส่ส่วนผสมนี้ตอนเย็นจะช่วยล็อกกลิ่นหอมของกุหลาบไว้ได้สมบูรณ์",
+        "en": "When the machine chills the mixture to 15°C, add lychee pulp, rose syrup, and {lemon} of lemon juice (per Machine Step 6). Adding these ingredients when cool perfectly locks in the rose aroma."
+      },
+      "descVariables": {
+        "lemon": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/lychee_rose_fizz/man_3.jpg",
+      "tips": {
+        "th": "💡 ห้ามผสมไซรัปกุหลาบขณะน้ำร้อนเด็ดขาด! ความร้อนจะทำให้กลิ่นกุหลาบระเหยหายไปและอาจให้รสชาติขมคล้ายน้ำหอมได้",
+        "en": "💡 Never add rose syrup to hot water! Heat will cause the rose aroma to evaporate and may result in a bitter, perfumy taste."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปลิ้นจี่กุหลาบประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยกลีบกุหลาบกินได้หรือเนื้อลิ้นจี่สด พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of lychee rose syrup (per glass), then top up with cold soda water. Stir gently, garnish with edible rose petals or fresh lychee. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/lychee_rose_fizz/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย และควรใช้ภาชนะทึบแสงเพื่อรักษาสีและกลิ่นหอมของกุหลาบ",
+        "en": "💡 This syrup can be stored in the fridge for 5-7 days. Shake gently before use if slight separation occurs, and use opaque containers to preserve the color and rose aroma."
+      }
+    }
+  ]
+}

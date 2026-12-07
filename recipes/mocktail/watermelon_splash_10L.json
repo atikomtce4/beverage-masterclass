@@ -1,0 +1,410 @@
+{
+  "id": "watermelon_splash_10L",
+  "icon": "🍉",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "เนื้อแตงโมสุก 1.5kg + น้ำตาล 500g + มะนาว สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 40,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_watermelon_splash_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปแตงโมซ่า 10 ลิตร",
+    "en": "10L Watermelon Splash Fizz Syrup"
+  },
+  "images": [
+    "images/mocktail/watermelon_splash/main_1.jpg",
+    "images/mocktail/watermelon_splash/main_2.jpg",
+    "images/mocktail/watermelon_splash/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_watermelon_splash",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 25 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "ไซรัปแตงโมซ่าสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสมเนื้อแตงโมปั่นละเอียดและน้ำมะนาว เพื่อรักษากลิ่นหอมสดชื่น (Fresh Aroma) และสีชมพูธรรมชาติไม่ให้ถูกทำลายจากความร้อน ได้รสชาติหวานฉ่ำลงตัว พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Watermelon Splash Fizz Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding finely blended watermelon pulp and lime juice. This preserves the fresh aroma and natural pink color from heat damage, delivering a perfectly balanced sweet and juicy flavor, ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "แตงโมอุดมไปด้วยไลโคปีน (Lycopene) วิตามินเอ วิตามินซี และซิทรูลีน (Citrulline) ช่วยบำรุงหัวใจ คลายร้อน ขับปัสสาวะ และให้ความสดชื่นได้อย่างยอดเยี่ยม",
+    "en": "Watermelon is rich in Lycopene, Vitamin A, Vitamin C, and Citrulline, helping to support heart health, relieve heat, act as a diuretic, and provide excellent refreshment."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดจากมะนาวอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง ผู้ที่เป็นโรคกระเพาะควรระวัง และควรบริโภคในปริมาณที่เหมาะสมเนื่องจากมีน้ำตาล",
+    "en": "⚠️ The acidity from lime may irritate the stomach if consumed on an empty stomach. Those with gastric issues should be cautious, and consume in moderation due to sugar content."
+  },
+  "nutrition": {
+    "calories": "35 kcal",
+    "carbs": "9 g",
+    "sugar": "8 g",
+    "protein": "0.3 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เนื้อแตงโมสุกปั่นละเอียด (กรองเมล็ดและกากหยาบออก)",
+        "en": "Finely blended ripe watermelon pulp (seeds and coarse fibers strained)"
+      },
+      "amount": 1500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับความหวานได้ แตงโมมีความหวานธรรมชาติอยู่แล้ว)",
+        "en": "White sugar (adjustable, watermelon is naturally sweet)"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหอม)",
+        "en": "Salt (a pinch to enhance aroma and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (ช่วยรักษาสีชมพูและเพิ่มความสดชื่น)",
+        "en": "Fresh lime juice (preserves pink color and adds brightness)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 502,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 502,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมแตงโม)",
+        "en": "Chill to 15°C (Prepare for watermelon pulp)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมแตงโมสดที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมสดชื่นและสีชมพูธรรมชาติไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing fresh watermelon at lower temperatures best preserves its fresh aroma and natural pink color)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1550,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมเนื้อแตงโมและน้ำมะนาว",
+        "en": "Add watermelon pulp and lime juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมเนื้อแตงโมและน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of watermelon pulp and lime juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1550,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruit."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปแตงโมที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing watermelon syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปแตงโมซ่าพร้อมใช้งาน",
+        "en": "Watermelon Splash Fizz Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมเนื้อแตงโม",
+        "en": "Prepare watermelon pulp"
+      },
+      "desc": {
+        "th": "ปอกเปลือกแตงโมสุกจัด (แนะนำแตงโมจินตหราหรือกินรี) หั่นเป็นชิ้นและปั่นให้ละเอียด กรองผ่านกระชอนตาถี่เพื่อเอาเมล็ดและเส้นใยหยาบออก ให้ได้น้ำแตงโมที่เนียนลื่น",
+        "en": "Peel fully ripe watermelon (Jintara or Kinree recommended), chop, and blend until smooth. Strain through a fine mesh sieve to remove seeds and coarse fibers for a silky juice."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/watermelon_splash/man_1.jpg",
+      "tips": {
+        "th": "💡 แตงโมที่สุกจัดและมีสีแดงเข้มจะให้รสชาติและสีสันที่สวยที่สุดโดยธรรมชาติ ไม่ต้องพึ่งสีผสมอาหาร",
+        "en": "💡 Fully ripe, deep red watermelons yield the best natural flavor and vibrant color, eliminating the need for artificial food coloring."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/watermelon_splash/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเลี่ยนและดึงกลิ่นหอมของแตงโมให้ฟุ้งขึ้นอย่างเห็นได้ชัด",
+        "en": "💡 A pinch of salt is the secret trick that cuts cloying sweetness and remarkably enhances the aromatic fragrance of the watermelon."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมแตงโมและมะนาวสด",
+        "en": "Mix watermelon and fresh lime juice"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมเนื้อแตงโมและน้ำมะนาว {lime} ลงไป (ตาม Machine Step 6) การใส่มะนาวตอนเย็นจะช่วยล็อกสีชมพูให้สดใสและไม่คล้ำ",
+        "en": "When the machine chills the mixture to 15°C, add watermelon pulp and {lime} of lime juice (per Machine Step 6). Adding lime when cool locks in the vibrant pink color and prevents darkening."
+      },
+      "descVariables": {
+        "lime": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/watermelon_splash/man_3.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวมีความเป็นกรด (pH ต่ำ) ซึ่งช่วยปรับสมดุลรสชาติให้มีความสดชื่น (Brightness) และช่วยถนอมสีของแตงโมไม่ให้เปลี่ยนเป็นสีน้ำตาลเมื่อเก็บในตู้เย็น",
+        "en": "💡 Lime juice is acidic (low pH), which adds brightness to the flavor profile and helps preserve the watermelon's color from turning brown when refrigerated."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปแตงโมประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยชิ้นแตงโมสดหรือใบมินต์ พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of watermelon syrup (per glass), then top up with cold soda water. Stir gently, garnish with fresh watermelon chunks or a mint sprig. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/watermelon_splash/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 3-5 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย (เป็นธรรมชาติของน้ำผลไม้) และควรใช้ภาชนะทึบแสงเพื่อรักษาสี",
+        "en": "💡 This syrup can be stored in the fridge for 3-5 days. Shake gently before use if slight separation occurs (natural for fruit juice), and use opaque containers to preserve the color."
+      }
+    }
+  ]
+}
