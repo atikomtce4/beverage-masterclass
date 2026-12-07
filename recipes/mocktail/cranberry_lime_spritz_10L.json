@@ -1,0 +1,410 @@
+{
+  "id": "cranberry_lime_spritz_10L",
+  "icon": "🍒",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "น้ำแครนเบอร์รี่ 1L + มะนาว 100g + น้ำตาล 600g สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 40,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_cranberry_lime_spritz_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปแครนเบอร์รี่มะนาวซ่า 10 ลิตร",
+    "en": "10L Cranberry Lime Spritz Syrup"
+  },
+  "images": [
+    "images/mocktail/cranberry_lime_spritz/main_1.jpg",
+    "images/mocktail/cranberry_lime_spritz/main_2.jpg",
+    "images/mocktail/cranberry_lime_spritz/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_cranberry_lime",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 25 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "ไซรัปแครนเบอร์รี่มะนาวซ่าสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสมน้ำแครนเบอร์รี่เข้มข้นและน้ำมะนาวสด เพื่อรักษากลิ่นหอมสดชื่น สีแดงสดใส และวิตามินซีไม่ให้ถูกทำลายจากความร้อน ได้รสชาติเปรี้ยวหวานลงตัว พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Cranberry Lime Spritz Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding concentrated cranberry juice and fresh lime juice. This preserves the fresh aroma, vibrant red color, and Vitamin C from heat damage, delivering a perfectly balanced sweet and sour flavor, ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "แครนเบอร์รี่อุดมไปด้วยสารต้านอนุมูลอิสระ (Proanthocyanidins) ที่ช่วยบำรุงระบบทางเดินปัสสาวะและหัวใจ มะนาวมีวิตามินซีสูงช่วยเสริมภูมิคุ้มกันและเพิ่มความสดชื่น",
+    "en": "Cranberry is rich in antioxidants (Proanthocyanidins) that support urinary tract and heart health. Lime is high in Vitamin C, boosting immunity and adding refreshing brightness."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดสูงจากแครนเบอร์รี่และมะนาวอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง ผู้ที่เป็นโรคกระเพาะควรระวัง และควรบริโภคในปริมาณที่เหมาะสมเนื่องจากมีน้ำตาล",
+    "en": "⚠️ High acidity from cranberry and lime may irritate the stomach if consumed on an empty stomach. Those with gastric issues should be cautious, and consume in moderation due to sugar content."
+  },
+  "nutrition": {
+    "calories": "38 kcal",
+    "carbs": "9.5 g",
+    "sugar": "9 g",
+    "protein": "0.2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำแครนเบอร์รี่เข้มข้นหรือแครนเบอร์รี่ปั่นกรองกาก",
+        "en": "Concentrated cranberry juice or strained cranberry puree"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (แครนเบอร์รี่มีความเปรี้ยวสูง จึงต้องใช้น้ำตาลปรับสมดุล)",
+        "en": "White sugar (cranberry is highly tart, requiring sugar for balance)"
+      },
+      "amount": 600,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหอม)",
+        "en": "Salt (a pinch to enhance aroma and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (ช่วยรักษาสีแดงสดใสและเพิ่มความสดชื่น)",
+        "en": "Fresh lime juice (preserves vibrant red color and adds brightness)"
+      },
+      "amount": 100,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 602,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 602,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมแครนเบอร์รี่)",
+        "en": "Chill to 15°C (Prepare for cranberry)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมแครนเบอร์รี่และมะนาวที่อุณหภูมิต่ำจะช่วยรักษาสีแดงสดใสและกลิ่นหอมสดชื่นไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing cranberry and lime at lower temperatures best preserves the vibrant red color and fresh aroma)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1100,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมแครนเบอร์รี่และน้ำมะนาว",
+        "en": "Add cranberry and lime juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมน้ำแครนเบอร์รี่และน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of cranberry juice and lime juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1100,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruit."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปแครนเบอร์รี่มะนาวซ่าพร้อมใช้งาน",
+        "en": "Cranberry Lime Spritz Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมแครนเบอร์รี่",
+        "en": "Prepare cranberry"
+      },
+      "desc": {
+        "th": "หากใช้แครนเบอร์รี่สด: ล้างให้สะอาด ปั่นให้ละเอียด แล้วกรองผ่านกระชอนตาถี่เพื่อเอาเมล็ดและเปลือกออก ให้ได้น้ำแครนเบอร์รี่ที่เนียนลื่น (หรือใช้น้ำแครนเบอร์รี่เข้มข้น 100% แทนได้)",
+        "en": "If using fresh cranberries: wash thoroughly, blend until smooth, and strain through a fine mesh sieve to remove seeds and skins for a silky juice (or use 100% concentrated cranberry juice)."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/cranberry_lime_spritz/man_1.jpg",
+      "tips": {
+        "th": "💡 การกรองกากออกสำคัญมากสำหรับม็อกเทลชนิดซ่า เพื่อให้ได้เนื้อสัมผัสที่ลื่นคอ ไม่ติดคอเมื่อผสมกับฟองก๊าซจากโซดา",
+        "en": "💡 Straining the pulp is crucial for fizzy mocktails to ensure a silky mouthfeel that doesn't catch in the throat when mixed with soda carbonation."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 600,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/cranberry_lime_spritz/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเลี่ยนของน้ำตาล และทำให้รสเปรี้ยวของแครนเบอร์รี่สมดุลกันอย่างสมบูรณ์แบบ",
+        "en": "💡 A pinch of salt is the secret trick that cuts cloying sweetness and perfectly balances the tartness of the cranberry."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมแครนเบอร์รี่และมะนาวสด",
+        "en": "Mix cranberry and fresh lime juice"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมน้ำแครนเบอร์รี่และน้ำมะนาว {lime} ลงไป (ตาม Machine Step 6) การใส่มะนาวตอนเย็นจะช่วยล็อกสีแดงสดใสของแครนเบอร์รี่ไม่ให้คล้ำลง",
+        "en": "When the machine chills the mixture to 15°C, add cranberry juice and {lime} of lime juice (per Machine Step 6). Adding lime when cool locks in the vibrant red color of the cranberry and prevents darkening."
+      },
+      "descVariables": {
+        "lime": {
+          "amount": 100,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/cranberry_lime_spritz/man_3.jpg",
+      "tips": {
+        "th": "💡 น้ำมะนาวมีความเป็นกรด (pH ต่ำ) ซึ่งนอกจากจะเพิ่มรสสดชื่นแล้ว ยังช่วยถนอมสีของแครนเบอร์รี่ไม่ให้เปลี่ยนเป็นสีน้ำตาลเมื่อเก็บในตู้เย็น",
+        "en": "💡 Lime juice is acidic (low pH), which not only adds brightness to the flavor but also helps preserve the cranberry's color from turning brown when refrigerated."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปแครนเบอร์รี่มะนาวประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยมะนาวฝานบางๆ หรือใบโรสแมรี่ พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of cranberry lime syrup (per glass), then top up with cold soda water. Stir gently, garnish with thin lime slices or a rosemary sprig. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/cranberry_lime_spritz/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย และควรใช้ภาชนะทึบแสงเพื่อรักษาสีแดงสดใส",
+        "en": "💡 This syrup can be stored in the fridge for 5-7 days. Shake gently before use if slight separation occurs, and use opaque containers to preserve the vibrant red color."
+      }
+    }
+  ]
+}
