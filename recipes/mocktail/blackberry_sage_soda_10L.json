@@ -1,0 +1,419 @@
+{
+  "id": "blackberry_sage_soda_10L",
+  "icon": "🫐",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "แบล็กเบอร์รี่ 1kg + เซจสด 50g + มะนาว สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 40,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_blackberry_sage_soda_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปแบล็กเบอร์รี่เซจซ่า 10 ลิตร",
+    "en": "10L Blackberry Sage Soda Syrup"
+  },
+  "images": [
+    "images/mocktail/blackberry_sage_soda/main_1.jpg",
+    "images/mocktail/blackberry_sage_soda/main_2.jpg",
+    "images/mocktail/blackberry_sage_soda/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_blackberry_sage",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 25 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.8",
+  "intro": {
+    "th": "ไซรัปแบล็กเบอร์รี่เซจซ่าสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสม пюреแบล็กเบอร์รี่ น้ำสกัดเซจสด และน้ำมะนาว เพื่อรักษาสีม่วงเข้มสวยงาม กลิ่นหอมสมุนไพรที่ซับซ้อน และวิตามินไม่ให้ถูกทำลายจากความร้อน ได้รสชาติเปรี้ยวหวานล้ำลึก พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Blackberry Sage Soda Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding blackberry puree, fresh sage extract, and lime juice. This preserves the deep purple color, complex herbal aroma, and vitamins from heat damage, delivering a sophisticated sweet and tart flavor, ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "แบล็กเบอร์รี่อุดมไปด้วยแอนโทไซยานินและวิตามินซีสูง ช่วยต้านอนุมูลอิสระและบำรุงสายตา เซจมีสรรพคุณช่วยต้านการอักเสบ บำรุงระบบย่อยอาหาร และให้กลิ่นหอมสมุนไพรที่ช่วยผ่อนคลาย",
+    "en": "Blackberries are rich in anthocyanins and Vitamin C, helping to fight free radicals and nourish the eyes. Sage has anti-inflammatory properties, supports digestion, and provides a relaxing herbal aroma."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดจากแบล็กเบอร์รี่และมะนาวอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง สตรีมีครรภ์ควรหลีกเลี่ยงการบริโภคเซจในปริมาณมาก",
+    "en": "⚠️ The acidity from blackberry and lime may irritate the stomach if consumed on an empty stomach. Pregnant women should avoid consuming large amounts of sage."
+  },
+  "nutrition": {
+    "calories": "35 kcal",
+    "carbs": "9 g",
+    "sugar": "8 g",
+    "protein": "0.2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": " пюреแบล็กเบอร์รี่ปั่นละเอียด (กรองเมล็ดและกากออก)",
+        "en": "Finely blended blackberry puree (seeds and fibers strained)"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำสกัดเซจสด (ใบเซจสดปั่นกับน้ำเล็กน้อยแล้วกรอง)",
+        "en": "Fresh sage extract (fresh sage leaves blended with a little water and strained)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "White sugar"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหอม)",
+        "en": "Salt (a pinch to enhance aroma and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (ช่วยรักษาสีม่วงสดใสและเพิ่มความสดชื่น)",
+        "en": "Fresh lime juice (preserves vibrant purple color and adds brightness)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 502,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 502,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมแบล็กเบอร์รี่และเซจ)",
+        "en": "Chill to 15°C (Prepare for blackberry and sage)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมแบล็กเบอร์รี่และเซจที่อุณหภูมิต่ำจะช่วยรักษาสีม่วงเข้มและกลิ่นหอมสมุนไพรไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing blackberry and sage at lower temperatures best preserves the deep purple color and herbal aroma)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1100,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมแบล็กเบอร์รี่ เซจ และน้ำมะนาว",
+        "en": "Add blackberry, sage, and lime juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติม пюреแบล็กเบอร์รี่ น้ำสกัดเซจ และน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of blackberry puree, sage extract, and lime juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1100,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้และกลิ่นสมุนไพร",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruit and herbal aroma."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปแบล็กเบอร์รี่เซจซ่าพร้อมใช้งาน",
+        "en": "Blackberry Sage Soda Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมแบล็กเบอร์รี่และเซจ",
+        "en": "Prepare blackberry and sage"
+      },
+      "desc": {
+        "th": "สำหรับแบล็กเบอร์รี่: ปั่นให้ละเอียดแล้วกรองผ่านกระชอนตาถี่เพื่อเอาเมล็ดและเปลือกออก สำหรับเซจ: ปั่นใบเซจสดกับน้ำสะอาดเล็กน้อยแล้วกรองเอาแต่น้ำสกัดสีเขียว",
+        "en": "For blackberry: blend until smooth and strain through a fine mesh sieve to remove seeds and skins. For sage: blend fresh sage leaves with a little clean water and strain to extract the green juice."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/blackberry_sage_soda/man_1.jpg",
+      "tips": {
+        "th": "💡 การกรองเมล็ดแบล็กเบอร์รี่ออกสำคัญมาก เพื่อให้ได้ไซรัปที่เนียนลื่นคอ ไม่ติดคอเมื่อผสมกับฟองก๊าซจากโซดา",
+        "en": "💡 Straining blackberry seeds is crucial to ensure a silky mouthfeel that doesn't catch in the throat when mixed with soda carbonation."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/blackberry_sage_soda/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเลี่ยน และทำให้รสเปรี้ยวของแบล็กเบอร์รี่กับกลิ่นหอมของเซจสมดุลกันอย่างสมบูรณ์แบบ",
+        "en": "💡 A pinch of salt is the secret trick that cuts cloying sweetness and perfectly balances the tartness of blackberry with the aromatic sage."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมแบล็กเบอร์รี่ เซจ และมะนาวสด",
+        "en": "Mix blackberry, sage, and fresh lime juice"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติม пюреแบล็กเบอร์รี่ น้ำสกัดเซจ และน้ำมะนาว {lime} ลงไป (ตาม Machine Step 6) การใส่ส่วนผสมนี้ตอนเย็นจะช่วยล็อกสีม่วงเข้มและกลิ่นหอมไว้ได้สมบูรณ์",
+        "en": "When the machine chills the mixture to 15°C, add blackberry puree, sage extract, and {lime} of lime juice (per Machine Step 6). Adding these ingredients when cool perfectly locks in the deep purple color and aroma."
+      },
+      "descVariables": {
+        "lime": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/blackberry_sage_soda/man_3.jpg",
+      "tips": {
+        "th": "💡 ห้ามผสมน้ำเซจและแบล็กเบอร์รี่ขณะน้ำร้อนเด็ดขาด! ความร้อนจะทำให้เซจเปลี่ยนเป็นสีน้ำตาลขุ่นและมีรสขม รวมถึงทำให้สีของแบล็กเบอร์รี่ซีดจาง",
+        "en": "💡 Never add sage extract and blackberry to hot water! Heat will turn the sage murky brown and bitter, and cause the blackberry color to fade."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปแบล็กเบอร์รี่เซจประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยแบล็กเบอร์รี่สดและใบเซจ พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of blackberry sage syrup (per glass), then top up with cold soda water. Stir gently, garnish with fresh blackberries and a sage leaf. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/blackberry_sage_soda/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย และควรใช้ภาชนะทึบแสงเพื่อรักษาสีม่วงเข้มไม่ให้ถูกแสงทำลาย",
+        "en": "💡 This syrup can be stored in the fridge for 5-7 days. Shake gently before use if slight separation occurs, and use opaque containers to protect the deep purple color from light degradation."
+      }
+    }
+  ]
+}
