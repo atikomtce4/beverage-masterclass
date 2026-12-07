@@ -19,11 +19,11 @@
     "en": "Carrot Orange Juice 10L"
   },
   "images": [
-    "images/juice/carrot_orange/main_1.jpg",
-    "images/juice/carrot_orange/main_2.jpg",
-    "images/juice/carrot_orange/main_3.jpg"
+    "images/juice/carrot_orange_juice/main_1.jpg",
+    "images/juice/carrot_orange_juice/main_2.jpg",
+    "images/juice/carrot_orange_juice/main_3.jpg"
   ],
-  "videoUrl": "https://www.youtube.com/embed/placeholder_carrot_orange",
+  "videoUrl": "https://www.youtube.com/embed/placeholder_carrot_orange_juice",
   "prepTime": {
     "th": "20 นาที (เตรียม/คั้น) + 15 นาที (เครื่อง)",
     "en": "20 mins (prep/juicing) + 15 mins (machine)"
@@ -344,7 +344,7 @@
           "scalable": true
         }
       },
-      "image": "images/juice/carrot_orange/man_1.jpg",
+      "image": "images/juice/carrot_orange_juice/man_1.jpg",
       "tips": {
         "th": "💡 การกรองน้ำแครอทและน้ำส้มให้ใสจะช่วยให้เครื่องดื่มมีเนื้อสัมผัสที่ลื่นคอ ไม่สากลิ้น และดูน่าดื่มมากขึ้น",
         "en": "💡 Fully straining carrot and orange juice ensures a smooth, non-gritty texture and a more appealing appearance."
@@ -378,7 +378,7 @@
           "scalable": true
         }
       },
-      "image": "images/juice/carrot_orange/man_2.jpg",
+      "image": "images/juice/carrot_orange_juice/man_2.jpg",
       "tips": {
         "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเฝื่อนของแครอทและดึงรสหวานของส้มให้กลมกล่อมขึ้นอย่างเห็นได้ชัด",
         "en": "💡 A pinch of salt is the secret trick that cuts the earthiness of carrots and enhances the natural sweetness of oranges remarkably."
@@ -402,7 +402,7 @@
           "scalable": true
         }
       },
-      "image": "images/juice/carrot_orange/man_3.jpg",
+      "image": "images/juice/carrot_orange_juice/man_3.jpg",
       "tips": {
         "th": "💡 น้ำมะนาวมีความเป็นกรด (pH ต่ำ) ซึ่งช่วยปรับสมดุลรสชาติให้มีความสดชื่น (Brightness) และช่วยถนอมสีส้มให้สดใสตามธรรมชาติ",
         "en": "💡 Lemon juice is acidic (low pH), which adds brightness to the flavor profile and helps preserve the vibrant natural orange color."
@@ -420,7 +420,7 @@
         "en": "The machine will chill the mixture to 10°C, ready to serve. When serving: fill a glass with ice, pour the carrot orange juice over, and garnish with small carrot sticks or a thin orange slice. Ready to serve!"
       },
       "descVariables": {},
-      "image": "images/juice/carrot_orange/man_4.jpg",
+      "image": "images/juice/carrot_orange_juice/man_4.jpg",
       "tips": {
         "th": "💡 น้ำแครอทผสมส้มที่ผสมแล้วควรดื่มให้หมดภายใน 24-48 ชั่วโมงเพื่อรักษาคุณค่าทางวิตามินสูงสุด เขย่าเบาๆ ก่อนเสิร์ฟหากมีการแยกชั้นเล็กน้อย",
         "en": "💡 Mixed carrot orange juice should be consumed within 24-48 hours to preserve maximum vitamin value. Shake gently before serving if slight separation occurs."
