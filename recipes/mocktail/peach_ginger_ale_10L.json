@@ -1,0 +1,419 @@
+{
+  "id": "peach_ginger_ale_10L",
+  "icon": "🍑",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "เนื้อพีช 1kg + น้ำขิงสด 200g + มะนาว สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 40,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_peach_ginger_ale_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปพีชขิงซ่า 10 ลิตร",
+    "en": "10L Peach Ginger Ale Syrup"
+  },
+  "images": [
+    "images/mocktail/peach_ginger_ale/main_1.jpg",
+    "images/mocktail/peach_ginger_ale/main_2.jpg",
+    "images/mocktail/peach_ginger_ale/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_peach_ginger_ale",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 25 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.7",
+  "intro": {
+    "th": "ไซรัปพีชขิงซ่าสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสมเนื้อพีชปั่นละเอียด น้ำขิงสด และน้ำมะนาว เพื่อรักษากลิ่นหอมของพีชและความซ่าเผ็ดร้อนของขิงไม่ให้ระเหยหายไปกับความร้อน ได้รสชาติหวานหอมตัดกับความเผ็ดร้อนกำลังดี พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Peach Ginger Ale Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding finely blended peach pulp, fresh ginger juice, and lemon juice. This preserves the peach aroma and ginger's spicy kick from heat evaporation, delivering a perfectly balanced sweet and zesty flavor, ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "พีชอุดมไปด้วยวิตามินเอ วิตามินซี และไฟเบอร์ ช่วยบำรุงผิวพรรณและระบบย่อยอาหาร ขิงมีสารจินเจอรอล (Gingerol) ที่ช่วยขับลม ลดอาการคลื่นไส้ และกระตุ้นการไหลเวียนโลหิต",
+    "en": "Peach is rich in Vitamin A, Vitamin C, and fiber, supporting skin health and digestion. Ginger contains Gingerol, which helps relieve bloating, reduce nausea, and stimulate blood circulation."
+  },
+  "warnings": {
+    "th": "⚠️ ขิงมีความเผ็ดร้อนและความเป็นกรดจากมะนาว ผู้ที่มีแผลในกระเพาะอาหารหรือกรดไหลย้อนควรดื่มในปริมาณที่เหมาะสมและหลังอาหาร",
+    "en": "⚠️ Ginger has a spicy heat and lemon adds acidity. Those with stomach ulcers or acid reflux should consume in moderation and after meals."
+  },
+  "nutrition": {
+    "calories": "40 kcal",
+    "carbs": "10 g",
+    "sugar": "9 g",
+    "protein": "0.2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เนื้อพีชปั่นละเอียด (กรองกากหยาบออก)",
+        "en": "Finely blended peach pulp (coarse fibers strained)"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำขิงสดคั้นหรือปั่นละเอียดกรองกาก",
+        "en": "Fresh ginger juice or finely blended and strained"
+      },
+      "amount": 200,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย",
+        "en": "White sugar"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหอม)",
+        "en": "Salt (a pinch to enhance aroma and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (ช่วยรักษาสีและเพิ่มความสดชื่น)",
+        "en": "Fresh lemon juice (preserves color and adds brightness)"
+      },
+      "amount": 50,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 502,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 502,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมพีชและขิง)",
+        "en": "Chill to 15°C (Prepare for peach and ginger)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมพีชและขิงที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมและน้ำมันหอมระเหยของขิงไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing peach and ginger at lower temperatures best preserves the aroma and volatile oils of ginger)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1250,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมเนื้อพีช น้ำขิง และน้ำมะนาว",
+        "en": "Add peach pulp, ginger juice, and lemon juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมเนื้อพีช น้ำขิง และน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of peach pulp, ginger juice, and lemon juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1250,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้และกลิ่นขิง",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruit and ginger aroma."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปพีชขิงซ่าพร้อมใช้งาน",
+        "en": "Peach Ginger Ale Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมเนื้อพีชและน้ำขิง",
+        "en": "Prepare peach pulp and ginger juice"
+      },
+      "desc": {
+        "th": "ปอกเปลือกพีชสุก หั่นชิ้นและปั่นให้ละเอียด กรองผ่านกระชอนตาถี่เพื่อเอาเส้นใยออก สำหรับขิง: ล้างให้สะอาด ปั่นกับน้ำเล็กน้อยแล้วกรองเอาแต่น้ำขิงเข้มข้น",
+        "en": "Peel ripe peaches, chop, and blend until smooth. Strain through a fine mesh sieve to remove fibers. For ginger: wash thoroughly, blend with a little water, and strain to extract concentrated ginger juice."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/peach_ginger_ale/man_1.jpg",
+      "tips": {
+        "th": "💡 การใช้น้ำขิงสดคั้นเองจะให้รสชาติที่ 'ซ่า' และหอมฉุนกว่าการใช้ขิงผงหรือไซรัปขิงสำเร็จรูปอย่างมาก",
+        "en": "💡 Using freshly squeezed ginger juice provides a much more 'zingy' and aromatic kick compared to ginger powder or commercial ginger syrup."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 500,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/peach_ginger_ale/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเลี่ยนของน้ำตาล และทำให้รสเผ็ดของขิงกับรสหวานของพีชสมดุลกันอย่างสมบูรณ์แบบ",
+        "en": "💡 A pinch of salt is the secret trick that cuts cloying sweetness and perfectly balances the spicy kick of ginger with the sweetness of peach."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมพีช ขิง และมะนาวสด",
+        "en": "Mix peach, ginger, and fresh lemon juice"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมเนื้อพีช น้ำขิง และน้ำมะนาว {lemon} ลงไป (ตาม Machine Step 6) การใส่ส่วนผสมนี้ตอนเย็นจะช่วยล็อกกลิ่นหอมและน้ำมันหอมระเหยของขิงไว้ได้สมบูรณ์",
+        "en": "When the machine chills the mixture to 15°C, add peach pulp, ginger juice, and {lemon} of lemon juice (per Machine Step 6). Adding these ingredients when cool perfectly locks in the aroma and volatile oils of ginger."
+      },
+      "descVariables": {
+        "lemon": {
+          "amount": 50,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/peach_ginger_ale/man_3.jpg",
+      "tips": {
+        "th": "💡 ห้ามผสมน้ำขิงสดขณะน้ำร้อนเด็ดขาด! ความร้อนจะทำให้น้ำมันหอมระเหยในขิงระเหยหายไป และทำให้รสขิงเปลี่ยนจาก 'ซ่าสดชื่น' เป็น 'ขมเฝื่อน'",
+        "en": "💡 Never add fresh ginger juice to hot water! Heat will cause the volatile oils in ginger to evaporate, changing the flavor from 'zesty and refreshing' to 'bitter and earthy'."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปพีชขิงประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยชิ้นพีชสดหรือแผ่นขิงบางๆ พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of peach ginger syrup (per glass), then top up with cold soda water. Stir gently, garnish with fresh peach chunks or thin ginger slices. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/peach_ginger_ale/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย และควรใช้ภาชนะทึบแสงเพื่อรักษาสีและกลิ่นหอม",
+        "en": "💡 This syrup can be stored in the fridge for 5-7 days. Shake gently before use if slight separation occurs, and use opaque containers to preserve the color and aroma."
+      }
+    }
+  ]
+}
