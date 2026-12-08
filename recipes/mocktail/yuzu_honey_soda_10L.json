@@ -1,0 +1,419 @@
+{
+  "id": "yuzu_honey_soda_10L",
+  "icon": "🍊",
+  "category": "mocktail",
+  "machineCompatible": true,
+  "description": "น้ำยูซุแท้ 1L + น้ำผึ้ง 500g + มะนาว สกัดฐาน 85°C ผสมเย็น 15°C",
+  "total_time": 40,
+  "target_temp": 10,
+  "baseVolume": 10,
+  "minVolume": 1,
+  "maxVolume": 20,
+  "machineFile": "FML_yuzu_honey_soda_10L.json",
+  "volumeUnit": {
+    "th": "ลิตร",
+    "en": "Liter"
+  },
+  "name": {
+    "th": "ไซรัปยูซุน้ำผึ้งซ่า 10 ลิตร",
+    "en": "10L Yuzu Honey Soda Syrup"
+  },
+  "images": [
+    "images/mocktail/yuzu_honey_soda/main_1.jpg",
+    "images/mocktail/yuzu_honey_soda/main_2.jpg",
+    "images/mocktail/yuzu_honey_soda/main_3.jpg"
+  ],
+  "videoUrl": "https://www.youtube.com/embed/placeholder_yuzu_honey",
+  "prepTime": {
+    "th": "15 นาที (เตรียม) + 25 นาที (เครื่อง)",
+    "en": "15 mins (prep) + 25 mins (machine)"
+  },
+  "cookTime": {
+    "th": "40 นาที (รวมเตรียมและเครื่อง)",
+    "en": "40 mins (total)"
+  },
+  "servings": {
+    "th": "10 ลิตร",
+    "en": "10 Liters"
+  },
+  "rating": "4.9",
+  "intro": {
+    "th": "ไซรัปยูซุน้ำผึ้งซ่าสูตรพรีเมียม ทำง่ายด้วยเครื่อง AllDrinks System: เครื่องจะเตรียมน้ำและละลายน้ำตาลที่อุณหภูมิ 85°C เพื่อสร้างฐานไซรัปที่ใสสะอาด จากนั้นลดอุณหภูมิลงเหลือ 15°C (อุณหภูมิทองคำ) ก่อนผสมน้ำยูซุแท้และน้ำผึ้งธรรมชาติ เพื่อรักษากลิ่นหอมสดชื่นที่เป็นเอกลักษณ์ของยูซุ และรักษาคุณค่าทางโภชนาการของน้ำผึ้งไว้ได้อย่างสมบูรณ์ ได้รสชาติเปรี้ยวหวานกลมกล่อม พร้อมผสมโซดาเสิร์ฟทันที",
+    "en": "Premium Yuzu Honey Soda Syrup made easy with AllDrinks System: Machine prepares water and dissolves sugar at 85°C to create a clear syrup base, then chills to 15°C (the golden temperature) before adding pure yuzu juice and natural honey. This preserves the unique fresh aroma of yuzu and the nutritional value of honey, delivering a perfectly balanced sweet and tangy flavor, ready to be mixed with soda."
+  },
+  "benefits": {
+    "th": "ยูซุอุดมไปด้วยวิตามินซีและสารต้านอนุมูลอิสระสูง ช่วยเสริมภูมิคุ้มกันและบำรุงผิวพรรณ น้ำผึ้งมีสรรพคุณช่วยบรรเทาอาการไอและให้พลังงานธรรมชาติที่ร่างกายดูดซึมได้ง่าย",
+    "en": "Yuzu is rich in Vitamin C and antioxidants, helping to boost immunity and nourish the skin. Honey helps soothe coughs and provides easily absorbable natural energy."
+  },
+  "warnings": {
+    "th": "⚠️ ความเป็นกรดจากยูซุอาจระคายเคืองกระเพาะอาหารหากดื่มขณะท้องว่าง ผู้ที่เป็นโรคกระเพาะควรระวัง และไม่ควรให้น้ำผึ้งแก่เด็กอายุต่ำกว่า 1 ปี",
+    "en": "⚠️ The acidity from yuzu may irritate the stomach if consumed on an empty stomach. Those with gastric issues should be cautious, and honey should not be given to children under 1 year old."
+  },
+  "nutrition": {
+    "calories": "38 kcal",
+    "carbs": "9.5 g",
+    "sugar": "9 g",
+    "protein": "0.2 g"
+  },
+  "ingredients": [
+    {
+      "name": {
+        "th": "น้ำสะอาด",
+        "en": "Clean water"
+      },
+      "amount": 8,
+      "unit": "Liter",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำยูซุแท้ 100% (หรือยูซุคั้นสดกรองกาก)",
+        "en": "100% Pure Yuzu Juice (or freshly squeezed and strained)"
+      },
+      "amount": 1000,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำผึ้งแท้",
+        "en": "Pure Honey"
+      },
+      "amount": 500,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำตาลทราย (ปรับความหวานได้ ตามความเปรี้ยวของยูซุ)",
+        "en": "White sugar (adjustable based on yuzu tartness)"
+      },
+      "amount": 400,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "เกลือป่น (เล็กน้อยเพื่อตัดรสและดึงความหอม)",
+        "en": "Salt (a pinch to enhance aroma and balance)"
+      },
+      "amount": 2,
+      "unit": "Gram",
+      "scalable": true
+    },
+    {
+      "name": {
+        "th": "น้ำมะนาวสด (เพิ่มมิติความสดชื่น)",
+        "en": "Fresh lime juice (adds brightness dimension)"
+      },
+      "amount": 30,
+      "unit": "Gram",
+      "scalable": true
+    }
+  ],
+  "machineSteps": [
+    {
+      "step": 1,
+      "function": "Fill Water",
+      "target_value": 8,
+      "unit": "Liter",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เตรียมน้ำบริสุทธิ์",
+        "en": "Prepare Pure Water"
+      },
+      "desc": {
+        "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว",
+        "en": "Start by adding {water} of clean water into the sterilized tank."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Valve_IN"
+    },
+    {
+      "step": 2,
+      "function": "Heat Water",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "อุ่นน้ำที่ 85°C (สำหรับละลายน้ำตาล)",
+        "en": "Warm water to 85°C (for dissolving sugar)"
+      },
+      "desc": {
+        "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่ปลอดภัยและเหมาะสมที่สุดในการละลายน้ำตาลและพาสเจอร์ไรส์ฐานไซรัปอย่างอ่อน",
+        "en": "The machine warms water to 85°C, the safest and optimal temperature for dissolving sugar and mildly pasteurizing the syrup base."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater,Valve_CIRC,Pump"
+    },
+    {
+      "step": 3,
+      "function": "Add Ingredient",
+      "target_value": 402,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมน้ำตาลและเกลือ",
+        "en": "Add sugar and salt"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+        "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 402,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 4,
+      "function": "Hold Temp",
+      "target_value": 85,
+      "unit": "°C",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คงอุณหภูมิเพื่อละลาย",
+        "en": "Maintain Temp for Dissolution"
+      },
+      "desc": {
+        "th": "เครื่องจะรักษาอุณหภูมิไว้ที่ 85°C ต่อเนื่องเป็นเวลา 3 นาที",
+        "en": "The machine will maintain 85°C for 3 minutes to ensure complete dissolution."
+      },
+      "descVariables": {},
+      "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 5,
+      "function": "Chill",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ลดอุณหภูมิเหลือ 15°C (เตรียมผสมยูซุและน้ำผึ้ง)",
+        "en": "Chill to 15°C (Prepare for yuzu and honey)"
+      },
+      "desc": {
+        "th": "เปิดระบบทำความเย็นเพื่อลดอุณหภูมิลงเหลือ 15°C (การผสมยูซุและน้ำผึ้งที่อุณหภูมิต่ำจะช่วยรักษากลิ่นหอมและคุณค่าทางโภชนาการไว้ได้ดีที่สุด)",
+        "en": "Activate cooling system to chill the mixture to 15°C (mixing yuzu and honey at lower temperatures best preserves the aroma and nutritional value)."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump"
+    },
+    {
+      "step": 6,
+      "function": "Add Ingredient",
+      "target_value": 1530,
+      "unit": "Gram",
+      "duration": 3,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": true,
+      "title": {
+        "th": "เติมยูซุ น้ำผึ้ง และน้ำมะนาว",
+        "en": "Add yuzu, honey, and lime juice"
+      },
+      "desc": {
+        "th": "ระบบจะแจ้งเตือนให้เติมน้ำยูซุ น้ำผึ้ง และน้ำมะนาวรวม {ingredient} ลงไป พร้อมเปิดระบบกวนเบาๆ",
+        "en": "System alerts to add {ingredient} of yuzu juice, honey, and lime juice, with gentle stirring."
+      },
+      "descVariables": {
+        "ingredient": {
+          "amount": 1530,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "outputs_csv": "Pump,Valve_CIRC,Stir,Buzzer"
+    },
+    {
+      "step": 7,
+      "function": "Hold Temp",
+      "target_value": 15,
+      "unit": "°C",
+      "duration": 2,
+      "duration_unit": "minute",
+      "timeout": 5,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "คนผสมให้เข้ากัน (2 นาที)",
+        "en": "Mix gently (2 mins)"
+      },
+      "desc": {
+        "th": "เครื่องจะคงอุณหภูมิที่ 15°C และกวนผสมเบาๆ 2 นาที เพื่อให้รสชาติกลมกล่อมโดยไม่ทำลายความสดของผลไม้",
+        "en": "Machine maintains 15°C and stirs gently for 2 mins to blend flavors smoothly without compromising the freshness of the fruit."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller (Hold),Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 8,
+      "function": "Chill",
+      "target_value": 10,
+      "unit": "°C",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+        "en": "Chill to 10°C for Ready-to-Use"
+      },
+      "desc": {
+        "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ไซรัปที่เย็นสดชื่นที่สุด",
+        "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the most refreshing syrup ready for use."
+      },
+      "descVariables": {},
+      "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+    },
+    {
+      "step": 9,
+      "function": "Transfer",
+      "target_value": 0,
+      "unit": "-",
+      "duration": 0,
+      "duration_unit": "minute",
+      "timeout": 0,
+      "timeout_unit": "minute",
+      "scalable": false,
+      "title": {
+        "th": "ไซรัปยูซุน้ำผึ้งซ่าพร้อมใช้งาน",
+        "en": "Yuzu Honey Soda Syrup ready for use"
+      },
+      "desc": {
+        "th": "ระบบกำลังโอนถ่ายไซรัปออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+        "en": "System is transferring the syrup out of the tank. Please prepare a container."
+      },
+      "descVariables": {},
+      "outputs_csv": "Transfer_Pump,Valve_OUT"
+    }
+  ],
+  "manualSteps": [
+    {
+      "step": 1,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมยูซุ",
+        "en": "Prepare yuzu"
+      },
+      "desc": {
+        "th": "หากใช้ผลยูซุสด: ล้างให้สะอาด หั่นครึ่ง คั้นเอาแต่น้ำ แล้วกรองผ่านกระชอนตาถี่เพื่อเอาเมล็ดและเปลือกออก ให้ได้น้ำยูซุที่ใสสะอาด (หรือใช้น้ำยูซุแท้ 100% แบบขวดแทนได้)",
+        "en": "If using fresh yuzu fruit: wash thoroughly, cut in half, squeeze the juice, and strain through a fine mesh sieve to remove seeds and pulp for clear juice (or use 100% bottled yuzu juice)."
+      },
+      "descVariables": {},
+      "image": "images/mocktail/yuzu_honey_soda/man_1.jpg",
+      "tips": {
+        "th": "💡 การกรองเมล็ดออกสำคัญมาก เพราะเมล็ดยูซุมีความขมสูง หากปนลงไปจะทำให้ไซรัปมีรสขมติดคอเมื่อผสมโซดา",
+        "en": "💡 Straining the seeds is crucial as yuzu seeds are highly bitter; if mixed in, they will cause a bitter aftertaste when combined with soda."
+      }
+    },
+    {
+      "step": 2,
+      "scalable": true,
+      "title": {
+        "th": "เตรียมฐานไซรัปด้วยเครื่อง",
+        "en": "Prepare syrup base with machine"
+      },
+      "desc": {
+        "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-5 เพื่อละลายน้ำตาล {sugar} และเกลือ {salt} ในน้ำ {water} ที่ 85°C แล้วลดอุณหภูมิเหลือ 15°C",
+        "en": "Use the AllDrinks System following Machine Steps 1-5 to dissolve {sugar} of sugar and {salt} of salt in {water} of water at 85°C, then chill to 15°C."
+      },
+      "descVariables": {
+        "water": {
+          "amount": 8,
+          "unit": "Liter",
+          "scalable": true
+        },
+        "sugar": {
+          "amount": 400,
+          "unit": "Gram",
+          "scalable": true
+        },
+        "salt": {
+          "amount": 2,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/yuzu_honey_soda/man_2.jpg",
+      "tips": {
+        "th": "💡 เกลือเล็กน้อยคือเคล็ดลับที่ช่วยตัดรสเลี่ยน และทำให้รสเปรี้ยวของยูซุกับความหวานของน้ำผึ้งสมดุลกันอย่างสมบูรณ์แบบ",
+        "en": "💡 A pinch of salt is the secret trick that cuts cloying sweetness and perfectly balances the tartness of yuzu with the sweetness of honey."
+      }
+    },
+    {
+      "step": 3,
+      "scalable": true,
+      "title": {
+        "th": "ผสมยูซุ น้ำผึ้ง และมะนาวสด",
+        "en": "Mix yuzu, honey, and fresh lime juice"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องลดอุณหภูมิเหลือ 15°C แล้ว ให้เติมน้ำยูซุ น้ำผึ้ง และน้ำมะนาว {lime} ลงไป (ตาม Machine Step 6) การใส่ส่วนผสมนี้ตอนเย็นจะช่วยรักษากลิ่นหอมและเอนไซม์ในน้ำผึ้งไว้ได้สมบูรณ์",
+        "en": "When the machine chills the mixture to 15°C, add yuzu juice, honey, and {lime} of lime juice (per Machine Step 6). Adding these ingredients when cool perfectly preserves the aroma and enzymes in honey."
+      },
+      "descVariables": {
+        "lime": {
+          "amount": 30,
+          "unit": "Gram",
+          "scalable": true
+        }
+      },
+      "image": "images/mocktail/yuzu_honey_soda/man_3.jpg",
+      "tips": {
+        "th": "💡 ห้ามผสมน้ำผึ้งขณะน้ำร้อนเด็ดขาด! ความร้อนเกิน 60°C จะทำลายเอนไซม์และสารต้านอนุมูลอิสระในน้ำผึ้ง ทำให้เสียคุณค่าทางโภชนาการ",
+        "en": "💡 Never add honey to hot water! Heat above 60°C destroys enzymes and antioxidants in honey, causing it to lose its nutritional value."
+      }
+    },
+    {
+      "step": 4,
+      "scalable": false,
+      "title": {
+        "th": "การเสิร์ฟ (ผสมโซดา)",
+        "en": "Serving (Mix with Soda)"
+      },
+      "desc": {
+        "th": "เมื่อเครื่องทำไซรัปเสร็จและเย็นที่ 10°C แล้ว วิธีเสิร์ฟ: เติมน้ำแข็งเต็มแก้ว เทไซรัปยูซุน้ำผึ้งประมาณ 150-200 มล. (ต่อแก้ว) แล้วเติมโซดาเย็นจนเต็มแก้ว คนเบาๆ ตกแต่งด้วยแผ่นยูซุบางๆ หรือใบโรสแมรี่ พร้อมเสิร์ฟ!",
+        "en": "When the machine finishes the syrup and chills it to 10°C, serving method: Fill a glass with ice, pour about 150-200 ml of yuzu honey syrup (per glass), then top up with cold soda water. Stir gently, garnish with thin yuzu slices or a rosemary sprig. Ready to serve!"
+      },
+      "descVariables": {},
+      "image": "images/mocktail/yuzu_honey_soda/man_4.jpg",
+      "tips": {
+        "th": "💡 ไซรัปนี้สามารถเก็บในตู้เย็นได้นาน 5-7 วัน เขย่าเบาๆ ก่อนใช้งานหากมีการแยกชั้นเล็กน้อย และควรใช้ภาชนะทึบแสงเพื่อรักษาสีและกลิ่นหอม",
+        "en": "💡 This syrup can be stored in the fridge for 5-7 days. Shake gently before use if slight separation occurs, and use opaque containers to preserve the color and aroma."
+      }
+    }
+  ]
+}
