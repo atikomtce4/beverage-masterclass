@@ -316,60 +316,72 @@
    "step": 1,
    "scalable": true,
    "title": {
-    "th": "เตรียมไข่มุก (Tapioca Pearls)",
-    "en": "Prepare Tapioca Pearls"
+    "th": "ต้มไข่มุกให้สุกและเหนียวนุ่ม",
+    "en": "Boil tapioca pearls until cooked and chewy"
    },
    "desc": {
-    "th": "ต้มน้ำให้เดือด ใส่ไข่มุกลงไปต้มตามเวลาที่ระบุบนบรรจุภัณฑ์ (ปกติ 15-20 นาที) คนเป็นระยะเพื่อไม่ให้ติดก้นหม้อ เมื่อสุกแล้วกรองเอาแต่น้ำออก ล้างด้วยน้ำเย็นเพื่อหยุดความร้อน แล้วแช่ในน้ำเชื่อมบางๆ เพื่อเพิ่มความหวานและความเงางาม",
-    "en": "Boil water, add tapioca pearls and cook according to package instructions (usually 15-20 mins), stirring occasionally to prevent sticking. Once cooked, drain and rinse with cold water to stop the cooking process. Soak in light syrup to add sweetness and shine."
+    "th": "ต้มน้ำสะอาดปริมาณมากในหม้อสแตนเลสบนเตาไฟฟ้าจนเดือดจัด ใส่ไข่มุกดิบลงไปต้มประมาณ 15-20 นาที (ตามคำแนะนำบนบรรจุภัณฑ์) คนเป็นระยะเพื่อป้องกันไม่ให้ติดก้นหม้อ เมื่อสุกแล้วปิดไฟ ปิดฝาหม้อทิ้งไว้ให้อบต่ออีก 15 นาที จากนั้นกรองเอาน้ำออกและล้างไข่มุกด้วยน้ำเย็นจัดเพื่อหยุดความร้อนและเพิ่มความเด้ง",
+    "en": "Boil a large amount of clean water in a stainless steel pot on an electric stove until rolling boil. Add raw tapioca pearls and cook for 15-20 minutes (as per package instructions), stirring occasionally to prevent sticking. Once cooked, turn off heat, cover, and let sit for 15 minutes. Drain the water and rinse pearls with ice-cold water to stop cooking and enhance bounce."
    },
    "descVariables": {},
    "image": "images/bubble-tea/lychee_green_tea_pearl/man_1.jpg",
    "tips": {
-    "th": "💡 การแช่ไข่มุกในน้ำเชื่อมจะช่วยรักษาความนุ่มและป้องกันการแข็งตัว ควรใช้ภายใน 4-6 ชั่วโมงเพื่อความสดใหม่",
-    "en": "💡 Soaking pearls in syrup helps maintain softness and prevents hardening. Use within 4-6 hours for best freshness."
+    "th": "💡 การล้างด้วยน้ำเย็นจัดเป็นเคล็ดลับสำคัญที่ทำให้ไข่มุกมีความเด้งและไม่เละ",
+    "en": "💡 Rinsing with ice-cold water is the key secret to making pearls bouncy and not mushy."
    }
   },
   {
    "step": 2,
    "scalable": true,
    "title": {
-    "th": "เตรียมชาเขียวลิ้นจี่ด้วยเครื่อง",
-    "en": "Prepare lychee green tea with machine"
+    "th": "แช่ไข่มุกในน้ำเชื่อมรักษาความสด",
+    "en": "Soak pearls in syrup to maintain freshness"
    },
    "desc": {
-    "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-9 เพื่อสกัดชาเขียว {tea} ที่ 80°C เป็นเวลา 4 นาที จากนั้นเติมน้ำลิ้นจี่และน้ำตาล แล้วลดอุณหภูมิเหลือ 10°C",
-    "en": "Use the AllDrinks System following Machine Steps 1-9 to extract {tea} of green tea at 80°C for 4 mins, then add lychee juice and sugar, and chill to 10°C."
+    "th": "ผสมน้ำตาลทราย 50 กรัม กับน้ำอุ่น 100 มิลลิลิตร คนให้น้ำตาลละลายจนได้น้ำเชื่อมข้นๆ นำไข่มุกที่ล้างสะอาดแล้วมาคลุกเคล้ากับน้ำเชื่อมนี้ให้ทั่ว การทำเช่นนี้จะช่วยรักษาความนุ่มและความเงางามของไข่มุก ไม่ให้แข็งตัวเมื่อวางทิ้งไว้",
+    "en": "Mix 50g of sugar with 100ml of warm water, stirring until dissolved to create a thick syrup. Toss the cleaned pearls in this syrup until evenly coated. This helps maintain the softness and shine of the pearls, preventing them from hardening when left standing."
    },
-   "descVariables": {
-    "tea": {
-     "amount": 70,
-     "unit": "Gram",
-     "scalable": true
-    }
-   },
+   "descVariables": {},
    "image": "images/bubble-tea/lychee_green_tea_pearl/man_2.jpg",
    "tips": {
-    "th": "💡 การใช้น้ำลิ้นจี่เข้มข้นแทนไซรัปกลิ่นสังเคราะห์ จะให้รสสัมผัสที่真實กว่าและกลิ่นหอมธรรมชาติที่ดึงดูดลูกค้าได้ดีกว่า",
-    "en": "💡 Using concentrated lychee juice instead of artificial flavored syrup provides a more authentic texture and natural aroma that better attracts customers."
+    "th": "💡 ควรใช้ไข่มุกที่แช่น้ำเชื่อมแล้วภายใน 4-6 ชั่วโมง เพื่อรสชาติและเนื้อสัมผัสที่ดีที่สุด",
+    "en": "💡 Use the syrup-soaked pearls within 4-6 hours for the best taste and texture."
    }
   },
   {
    "step": 3,
-   "scalable": false,
+   "scalable": true,
    "title": {
-    "th": "การประกอบแก้วและเสิร์ฟ",
-    "en": "Cup assembly and serving"
+    "th": "สกัดชาเขียวและผสมรสชาติ (Manual Brewing)",
+    "en": "Extract green tea and mix flavors (Manual Brewing)"
    },
    "desc": {
-    "th": "ตักไข่มุกประมาณ 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาเขียวลิ้นจี่ที่เตรียมไว้ตามลงไปจนเต็มแก้ว ปิดฝาและเสิร์ฟทันที",
-    "en": "Scoop about 50-80g of tapioca pearls into the bottom of the cup. Fill the cup with ice. Pour the prepared lychee green tea over the ice until full. Seal and serve immediately."
+    "th": "ต้มน้ำสะอาด 8.2 ลิตรในหม้อขนาดใหญ่บนเตาไฟฟ้าจนอุณหภูมิประมาณ 80°C (ไม่ต้องเดือดจัด) ใส่ใบชาเขียว 70 กรัมลงในถุงกรองชาหรือตะกร้าตาถี่ แช่ทิ้งไว้ 4 นาที จากนั้นนำถุงชาออก บีบน้ำชาที่เหลือจากใบชาให้หมด เติมน้ำลิ้นจี่เข้มข้น 800 มิลลิลิตร และน้ำตาลทราย 350 กรัม ลงไป คนจนน้ำตาลละลายเข้ากันดี พักไว้ให้คลายความร้อนก่อนนำเข้าตู้เย็น",
+    "en": "Boil 8.2 liters of clean water in a large pot on an electric stove until it reaches about 80°C (do not let it boil vigorously). Place 70g of green tea leaves in a tea filter bag or fine mesh basket and steep for 4 minutes. Remove the tea bag, squeezing out any remaining liquid. Add 800ml of concentrated lychee juice and 350g of sugar, stirring until fully dissolved. Let it cool down slightly before refrigerating."
    },
    "descVariables": {},
    "image": "images/bubble-tea/lychee_green_tea_pearl/man_3.jpg",
    "tips": {
-    "th": "💡 สามารถตกแต่งหน้าแก้วด้วยชิ้นลิ้นจี่สดหรือใบมินต์เล็กน้อย เพื่อเพิ่มมูลค่าและความสวยงามให้กับเครื่องดื่ม",
-    "en": "💡 You can garnish the top with fresh lychee pieces or a mint sprig to add value and visual appeal to the drink."
+    "th": "💡 หากไม่มีเทอร์โมมิเตอร์ ให้สังเกตว่าน้ำเริ่มมีไอลอยขึ้นแต่ยังไม่เดือดปุดๆ คืออุณหภูมิที่เหมาะสมสำหรับการชงชาเขียว",
+    "en": "💡 If you don't have a thermometer, look for steam rising but no vigorous boiling; this is the ideal temperature for brewing green tea."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": false,
+   "title": {
+    "th": "แช่เย็นและประกอบแก้วเสิร์ฟ",
+    "en": "Chill and assemble for serving"
+   },
+   "desc": {
+    "th": "นำน้ำชาที่ผสมแล้วใส่ภาชนะปิดฝาแน่น นำเข้าตู้เย็นจนเย็นจัด (ประมาณ 10°C) เมื่อต้องการเสิร์ฟ ตักไข่มุก 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาเขียวลิ้นจี่ที่เย็นแล้วตามลงไปจนเต็ม ปิดฝาแก้วและเสิร์ฟทันที",
+    "en": "Pour the mixed tea into a sealed container and refrigerate until ice-cold (about 10°C). To serve, scoop 50-80g of pearls into the bottom of a cup, fill with ice cubes, and pour the chilled lychee green tea over it until full. Seal the cup and serve immediately."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/lychee_green_tea_pearl/man_4.jpg",
+   "tips": {
+    "th": "💡 การเขย่าแก้วเบาๆ ก่อนเสิร์ฟจะช่วยให้น้ำชาและไข่มุกกระจายตัวสวยงาม น่ารับประทานยิ่งขึ้น",
+    "en": "💡 Gently shaking the cup before serving helps distribute the tea and pearls beautifully, making it more appetizing."
    }
   }
  ]

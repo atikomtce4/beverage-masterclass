@@ -9,8 +9,8 @@ Prompt: A flat lay composition of ingredients for Lychee Green Tea: high-quality
 
 Prompt: A close-up action shot of hot water being poured over green tea leaves in a stainless steel mesh strainer, steam rising gently, vibrant green color of the tea extract, shallow depth of field focusing on the water flow, professional kitchen background, 4:3 aspect ratio, dynamic and fresh atmosphere.
 
-Prompt: A medium shot of a large stainless steel pot on a black induction cooktop, boiling water with black tapioca pearls bubbling inside, a wooden spoon stirring the pearls to prevent sticking, steam rising, modern kitchen background, 4:3 aspect ratio, clear focus on the cooking process.
+Prompt: A medium shot of a large stainless steel stockpot on a black induction cooktop, boiling water with black tapioca pearls bubbling vigorously inside, a wooden spoon stirring the pearls to prevent sticking, steam rising from the pot, modern clean kitchen background, 4:3 aspect ratio, focus on the cooking action.
 
-Prompt: A wide shot of a commercial beverage brewing machine (AllDrinks System) with a digital display showing 80°C, a stainless steel basket filled with green tea leaves being inserted into the machine, clean and high-tech industrial design, bright lighting, 4:3 aspect ratio, professional equipment focus.
+Prompt: A wide shot of a large stainless steel stockpot on a black induction cooktop, containing hot green tea liquid at 80°C, a person's hands holding a large mesh tea bag filled with green tea leaves above the pot, adding lychee juice and sugar into the pot, steam rising, professional beverage preparation setting, 4:3 aspect ratio, clear view of the manual brewing process.
 
-Prompt: A close-up hand-pouring shot of chilled lychee green tea from a pitcher into a clear plastic bubble tea cup already filled with ice cubes and black tapioca pearls at the bottom, liquid splashing slightly, vibrant light green color, clean counter background, 4:3 aspect ratio, refreshing and ready-to-serve vibe.
+Prompt: A close-up hand-pouring shot of chilled light green lychee tea from a glass pitcher into a clear bubble tea cup already filled with ice cubes and black tapioca pearls at the bottom, liquid splashing slightly, vibrant and cold appearance, clean counter background, 4:3 aspect ratio, ready-to-serve and refreshing vibe.
