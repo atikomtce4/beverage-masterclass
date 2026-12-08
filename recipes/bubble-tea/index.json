@@ -1,257 +1,427 @@
 [
-  {
-    "id": "classic_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมไข่มุกคลาสสิก 10 ลิตร",
-      "en": "10L Classic Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/classic_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["ชาดำเข้มข้น", "ไข่มุกเหนียวนุ่ม", "สูตรคลาสสิก"],
-      "en": ["Strong Black Tea", "Chewy Pearls", "Classic Recipe"]
-    }
+ {
+  "id": "classic_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมไข่มุกคลาสสิก 10 ลิตร",
+   "en": "10L Classic Milk Tea with Pearl"
   },
-  {
-    "id": "thai_tea_pearl_10L",
-    "name": {
-      "th": "ชาไทยไข่มุก 10 ลิตร",
-      "en": "10L Thai Tea with Pearl"
-    },
-    "image": "images/bubble-tea/thai_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["สีส้มเอกลักษณ์", "หอมเครื่องเทศ", "สูตรไทยแท้"],
-      "en": ["Iconic Orange", "Spiced Aroma", "Authentic Thai"]
-    }
+  "image": "images/bubble-tea/classic_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
   },
-  {
-    "id": "matcha_latte_pearl_10L",
-    "name": {
-      "th": "มัทฉะลาเต้ไข่มุก 10 ลิตร",
-      "en": "10L Matcha Latte with Pearl"
-    },
-    "image": "images/bubble-tea/matcha_latte_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 30 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 30 mins (machine)"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["มัทฉะพรีเมียม", "สีเขียวธรรมชาติ", "รสละมุน"],
-      "en": ["Premium Matcha", "Natural Green", "Smooth Taste"]
-    }
-  },
-  {
-    "id": "brown_sugar_milk_10L",
-    "name": {
-      "th": "นมสดน้ำตาลทรายแดงไข่มุก (Tiger Style) 10 ลิตร",
-      "en": "10L Brown Sugar Fresh Milk with Pearl (Tiger Style)"
-    },
-    "image": "images/bubble-tea/brown_sugar_milk/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที (เตรียมไข่มุก+คาราเมล) + 20 นาที (เครื่อง)",
-      "en": "30 mins (prep pearls+caramel) + 20 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["ลายเสือสวย", "คาราเมลหอม", "หวานละมุน"],
-      "en": ["Tiger Stripes", "Caramel Aroma", "Smooth Sweet"]
-    }
-  },
-  {
-    "id": "coconut_jelly_milk_tea_10L",
-    "name": {
-      "th": "ชานมวุ้นมะพร้าว 10 ลิตร",
-      "en": "10L Milk Tea with Coconut Jelly"
-    },
-    "image": "images/bubble-tea/coconut_jelly_milk_tea/main_1.jpg",
-    "prepTime": {
-      "th": "15 นาที (เตรียมน้ำเชื่อม) + 40 นาที (เครื่อง)",
-      "en": "15 mins (prep syrup) + 40 mins (machine)"
-    },
-    "rating": "4.7",
-    "badges": {
-      "th": ["วุ้นมะพร้าวกรอบ", "หอมมะพร้าว", "สดชื่น"],
-      "en": ["Crunchy Coconut Jelly", "Coconut Aroma", "Refreshing"]
-    }
-  },
-  {
-    "id": "taro_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมเผือกไข่มุก 10 ลิตร",
-      "en": "10L Taro Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/taro_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["สีม่วงสวย", "หอมมันเผือก", "สูตรยอดนิยม"],
-      "en": ["Beautiful Purple", "Creamy Taro", "Best Seller"]
-    }
-  },
-  {
-    "id": "thai_green_tea_pearl_10L",
-    "name": {
-      "th": "ชาเขียวไทยไข่มุก 10 ลิตร",
-      "en": "10L Thai Green Tea with Pearl"
-    },
-    "image": "images/bubble-tea/thai_green_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["สีเขียวสด", "หอมชาเขียว", "หวานมัน"],
-      "en": ["Vibrant Green", "Green Tea Aroma", "Sweet & Creamy"]
-    }
-  },
-  {
-    "id": "jasmine_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมมะลิไข่มุก 10 ลิตร",
-      "en": "10L Jasmine Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/jasmine_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["หอมมะลิ", "สดชื่น", "รสละมุน"],
-      "en": ["Jasmine Aroma", "Refreshing", "Smooth Taste"]
-    }
-  },
-  {
-    "id": "hokkaido_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมฮอกไกโดไข่มุก 10 ลิตร",
-      "en": "10L Hokkaido Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/hokkaido_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 45 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 45 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["คาราเมลหอม", "นมเข้มข้น", "รสพรีเมียม"],
-      "en": ["Caramel Aroma", "Rich Milk", "Premium Taste"]
-    }
-  },
-  {
-    "id": "chocolate_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมช็อกโกแลตไข่มุก 10 ลิตร",
-      "en": "10L Chocolate Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/chocolate_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["ช็อกโกแลตเข้มข้น", "หวานมัน", "เด็กๆ ชอบ"],
-      "en": ["Rich Chocolate", "Sweet & Creamy", "Kids Favorite"]
-    }
-  },
-  {
-    "id": "wintermelon_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมเมล่อนไข่มุก 10 ลิตร",
-      "en": "10L Wintermelon Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/wintermelon_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["หอมเมล่อน", "รสละมุน", "สูตรคลาสสิก"],
-      "en": ["Wintermelon Aroma", "Smooth Taste", "Classic Recipe"]
-    }
-  },
-  {
-    "id": "oolong_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมอู่หลงไข่มุก 10 ลิตร",
-      "en": "10L Oolong Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/oolong_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["หอมอู่หลง", "รสชาติกลมกล่อม", "ยอดนิยม"],
-      "en": ["Oolong Aroma", "Balanced Taste", "Best Seller"]
-    }
-  },
-  {
-    "id": "strawberry_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมสตรอว์เบอร์รี่ไข่มุก 10 ลิตร",
-      "en": "10L Strawberry Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/strawberry_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["หอมสตรอว์เบอร์รี่", "สีชมพูสวย", "เด็กๆ ชอบ"],
-      "en": ["Strawberry Aroma", "Beautiful Pink", "Kids Favorite"]
-    }
-  },
-  {
-    "id": "earl_grey_milk_tea_pearl_10L",
-    "name": {
-      "th": "ชานมเอิร์ลเกรย์ไข่มุก 10 ลิตร",
-      "en": "10L Earl Grey Milk Tea with Pearl"
-    },
-    "image": "images/bubble-tea/earl_grey_milk_tea_pearl/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep pearls) + 40 mins (machine)"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["หอมเบอร์กาม็อต", "รสพรีเมียม", "สไตล์อังกฤษ"],
-      "en": ["Bergamot Aroma", "Premium Taste", "British Style"]
-    }
-  },
-  {
-    "id": "peach_oolong_jelly_10L",
-    "name": {
-      "th": "ชาพีชอู่หลงคริสตัลเยลลี่ 10 ลิตร",
-      "en": "10L Peach Oolong Tea with Crystal Jelly"
-    },
-    "image": "images/bubble-tea/peach_oolong_jelly/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที (เตรียมเยลลี่) + 40 นาที (เครื่อง)",
-      "en": "20 mins (prep jelly) + 40 mins (machine)"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["หอมพีช", "สดชื่น", "เยลลี่กรุบกรอบ"],
-      "en": ["Peach Aroma", "Refreshing", "Crunchy Jelly"]
-    }
+  "rating": "4.9",
+  "badges": {
+   "th": ["ชาดำเข้มข้น", "ไข่มุกเหนียวนุ่ม", "สูตรคลาสสิก"],
+   "en": ["Strong Black Tea", "Chewy Pearls", "Classic Recipe"]
   }
+ },
+ {
+  "id": "thai_tea_pearl_10L",
+  "name": {
+   "th": "ชาไทยไข่มุก 10 ลิตร",
+   "en": "10L Thai Tea with Pearl"
+  },
+  "image": "images/bubble-tea/thai_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["สีส้มเอกลักษณ์", "หอมเครื่องเทศ", "สูตรไทยแท้"],
+   "en": ["Iconic Orange", "Spiced Aroma", "Authentic Thai"]
+  }
+ },
+ {
+  "id": "matcha_latte_pearl_10L",
+  "name": {
+   "th": "มัทฉะลาเต้ไข่มุก 10 ลิตร",
+   "en": "10L Matcha Latte with Pearl"
+  },
+  "image": "images/bubble-tea/matcha_latte_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 30 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 30 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["มัทฉะพรีเมียม", "สีเขียวธรรมชาติ", "รสละมุน"],
+   "en": ["Premium Matcha", "Natural Green", "Smooth Taste"]
+  }
+ },
+ {
+  "id": "brown_sugar_milk_10L",
+  "name": {
+   "th": "นมสดน้ำตาลทรายแดงไข่มุก (Tiger Style) 10 ลิตร",
+   "en": "10L Brown Sugar Fresh Milk with Pearl (Tiger Style)"
+  },
+  "image": "images/bubble-tea/brown_sugar_milk/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เตรียมไข่มุก+คาราเมล) + 20 นาที (เครื่อง)",
+   "en": "30 mins (prep pearls+caramel) + 20 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["ลายเสือสวย", "คาราเมลหอม", "หวานละมุน"],
+   "en": ["Tiger Stripes", "Caramel Aroma", "Smooth Sweet"]
+  }
+ },
+ {
+  "id": "coconut_jelly_milk_tea_10L",
+  "name": {
+   "th": "ชานมวุ้นมะพร้าว 10 ลิตร",
+   "en": "10L Milk Tea with Coconut Jelly"
+  },
+  "image": "images/bubble-tea/coconut_jelly_milk_tea/main_1.jpg",
+  "prepTime": {
+   "th": "15 นาที (เตรียมน้ำเชื่อม) + 40 นาที (เครื่อง)",
+   "en": "15 mins (prep syrup) + 40 mins (machine)"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["วุ้นมะพร้าวกรอบ", "หอมมะพร้าว", "สดชื่น"],
+   "en": ["Crunchy Coconut Jelly", "Coconut Aroma", "Refreshing"]
+  }
+ },
+ {
+  "id": "taro_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมเผือกไข่มุก 10 ลิตร",
+   "en": "10L Taro Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/taro_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["สีม่วงสวย", "หอมมันเผือก", "สูตรยอดนิยม"],
+   "en": ["Beautiful Purple", "Creamy Taro", "Best Seller"]
+  }
+ },
+ {
+  "id": "thai_green_tea_pearl_10L",
+  "name": {
+   "th": "ชาเขียวไทยไข่มุก 10 ลิตร",
+   "en": "10L Thai Green Tea with Pearl"
+  },
+  "image": "images/bubble-tea/thai_green_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["สีเขียวสด", "หอมชาเขียว", "หวานมัน"],
+   "en": ["Vibrant Green", "Green Tea Aroma", "Sweet & Creamy"]
+  }
+ },
+ {
+  "id": "jasmine_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมมะลิไข่มุก 10 ลิตร",
+   "en": "10L Jasmine Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/jasmine_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["หอมมะลิ", "สดชื่น", "รสละมุน"],
+   "en": ["Jasmine Aroma", "Refreshing", "Smooth Taste"]
+  }
+ },
+ {
+  "id": "hokkaido_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมฮอกไกโดไข่มุก 10 ลิตร",
+   "en": "10L Hokkaido Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/hokkaido_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 45 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 45 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["คาราเมลหอม", "นมเข้มข้น", "รสพรีเมียม"],
+   "en": ["Caramel Aroma", "Rich Milk", "Premium Taste"]
+  }
+ },
+ {
+  "id": "chocolate_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมช็อกโกแลตไข่มุก 10 ลิตร",
+   "en": "10L Chocolate Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/chocolate_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["ช็อกโกแลตเข้มข้น", "หวานมัน", "เด็กๆ ชอบ"],
+   "en": ["Rich Chocolate", "Sweet & Creamy", "Kids Favorite"]
+  }
+ },
+ {
+  "id": "wintermelon_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมเมล่อนไข่มุก 10 ลิตร",
+   "en": "10L Wintermelon Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/wintermelon_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมเมล่อน", "รสละมุน", "สูตรคลาสสิก"],
+   "en": ["Wintermelon Aroma", "Smooth Taste", "Classic Recipe"]
+  }
+ },
+ {
+  "id": "oolong_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมอู่หลงไข่มุก 10 ลิตร",
+   "en": "10L Oolong Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/oolong_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["หอมอู่หลง", "รสชาติกลมกล่อม", "ยอดนิยม"],
+   "en": ["Oolong Aroma", "Balanced Taste", "Best Seller"]
+  }
+ },
+ {
+  "id": "strawberry_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมสตรอว์เบอร์รี่ไข่มุก 10 ลิตร",
+   "en": "10L Strawberry Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/strawberry_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมสตรอว์เบอร์รี่", "สีชมพูสวย", "เด็กๆ ชอบ"],
+   "en": ["Strawberry Aroma", "Beautiful Pink", "Kids Favorite"]
+  }
+ },
+ {
+  "id": "earl_grey_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมเอิร์ลเกรย์ไข่มุก 10 ลิตร",
+   "en": "10L Earl Grey Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/earl_grey_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["หอมเบอร์กาม็อต", "รสพรีเมียม", "สไตล์อังกฤษ"],
+   "en": ["Bergamot Aroma", "Premium Taste", "British Style"]
+  }
+ },
+ {
+  "id": "peach_oolong_jelly_10L",
+  "name": {
+   "th": "ชาพีชอู่หลงคริสตัลเยลลี่ 10 ลิตร",
+   "en": "10L Peach Oolong Tea with Crystal Jelly"
+  },
+  "image": "images/bubble-tea/peach_oolong_jelly/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมเยลลี่) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep jelly) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมพีช", "สดชื่น", "เยลลี่กรุบกรอบ"],
+   "en": ["Peach Aroma", "Refreshing", "Crunchy Jelly"]
+  }
+ },
+ {
+  "id": "lychee_green_tea_pearl_10L",
+  "name": {
+   "th": "ชาเขียวลิ้นจี่ไข่มุก 10 ลิตร",
+   "en": "10L Lychee Green Tea with Pearl"
+  },
+  "image": "images/bubble-tea/lychee_green_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมลิ้นจี่", "สดชื่น", "รสละมุน"],
+   "en": ["Lychee Aroma", "Refreshing", "Smooth Taste"]
+  }
+ },
+ {
+  "id": "mango_black_tea_pearl_10L",
+  "name": {
+   "th": "ชาดำมะม่วงไข่มุก 10 ลิตร",
+   "en": "10L Mango Black Tea with Pearl"
+  },
+  "image": "images/bubble-tea/mango_black_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["หอมมะม่วง", "สีเหลืองสวย", "หวานธรรมชาติ"],
+   "en": ["Mango Aroma", "Beautiful Yellow", "Natural Sweet"]
+  }
+ },
+ {
+  "id": "passion_fruit_green_tea_jelly_10L",
+  "name": {
+   "th": "ชาเขียวเสาวรสคริสตัลเยลลี่ 10 ลิตร",
+   "en": "10L Passion Fruit Green Tea with Crystal Jelly"
+  },
+  "image": "images/bubble-tea/passion_fruit_green_tea_jelly/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมเยลลี่) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep jelly) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["เปรี้ยวหวาน", "สดชื่น", "วิตามินซีสูง"],
+   "en": ["Sweet & Sour", "Refreshing", "High Vitamin C"]
+  }
+ },
+ {
+  "id": "red_velvet_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมเรดเวลเวทไข่มุก 10 ลิตร",
+   "en": "10L Red Velvet Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/red_velvet_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 45 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 45 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["สีแดงสวย", "หอมวานิลลา", "รสพรีเมียม"],
+   "en": ["Beautiful Red", "Vanilla Aroma", "Premium Taste"]
+  }
+ },
+ {
+  "id": "coconut_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมกะทิไข่มุก 10 ลิตร",
+   "en": "10L Coconut Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/coconut_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมกะทิ", "ครีมมี่", "สไตล์ไทย"],
+   "en": ["Coconut Aroma", "Creamy", "Thai Style"]
+  }
+ },
+ {
+  "id": "blue_butterfly_pea_tea_pearl_10L",
+  "name": {
+   "th": "ชาอัญชันไข่มุก 10 ลิตร",
+   "en": "10L Butterfly Pea Tea with Pearl"
+  },
+  "image": "images/bubble-tea/blue_butterfly_pea_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 35 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 35 mins (machine)"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["สีฟ้าธรรมชาติ", "ต้านอนุมูลอิสระ", "สวยงาม"],
+   "en": ["Natural Blue", "Antioxidant", "Beautiful"]
+  }
+ },
+ {
+  "id": "honey_lemon_tea_crystal_jelly_10L",
+  "name": {
+   "th": "ชาน้ำผึ้งมะนาวคริสตัลเยลลี่ 10 ลิตร",
+   "en": "10L Honey Lemon Tea with Crystal Jelly"
+  },
+  "image": "images/bubble-tea/honey_lemon_tea_crystal_jelly/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมเยลลี่) + 35 นาที (เครื่อง)",
+   "en": "20 mins (prep jelly) + 35 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมมะนาว", "วิตามินซี", "สดชื่น"],
+   "en": ["Lemon Aroma", "Vitamin C", "Refreshing"]
+  }
+ },
+ {
+  "id": "pandan_coconut_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมใบเตยกะทิไข่มุก 10 ลิตร",
+   "en": "10L Pandan Coconut Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/pandan_coconut_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["หอมใบเตย", "กะทิเข้มข้น", "เอกลักษณ์ไทย"],
+   "en": ["Pandan Aroma", "Rich Coconut", "Thai Identity"]
+  }
+ },
+ {
+  "id": "rose_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมกุหลาบไข่มุก 10 ลิตร",
+   "en": "10L Rose Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/rose_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["หอมกุหลาบ", "สีชมพูสวย", "โรแมนติก"],
+   "en": ["Rose Aroma", "Beautiful Pink", "Romantic"]
+  }
+ },
+ {
+  "id": "sesame_milk_tea_pearl_10L",
+  "name": {
+   "th": "ชานมงาดำไข่มุก 10 ลิตร",
+   "en": "10L Black Sesame Milk Tea with Pearl"
+  },
+  "image": "images/bubble-tea/sesame_milk_tea_pearl/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+   "en": "20 mins (prep pearls) + 40 mins (machine)"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["งาดำเข้มข้น", "บำรุงสุขภาพ", "รสกลมกล่อม"],
+   "en": ["Rich Black Sesame", "Healthy", "Balanced Taste"]
+  }
+ }
 ]
