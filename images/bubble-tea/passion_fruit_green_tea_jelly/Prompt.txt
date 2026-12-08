@@ -1,0 +1,15 @@
+ต่อไปสูตร banana_peanut_10L .json รูปแบบ JSON ผมส่งไฟล์ JSON อ้างอิงมาให้เทียบด้วย
+
+ขอ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3 ใน Step อย่าลืมตรวจสอบเรื่องของขั้นตอนให้ถูกต้องด้วย เช่น ขั้นตอนนี้ ต้องตั้งเตา ก็ต้องมี หม้อ  และมี เตาไฟฟ้า ที่เหมาะกับการทำเครื่องดื่มชนิดนี้ด้วยและกำหนดให้เป็น หม้อและเตาชนิดเดียวกัน ทุก prompt 
+
+ขอ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3 ใน Step อย่าลืมตรวจสอบเรื่องของขั้นตอนให้ถูกต้องด้วย เช่น ขั้นตอนนี้ ต้องตั้งเตา ก็ต้องมี หม้อ  และมี เตาไฟฟ้า ที่เหมาะกับการทำเครื่องดื่มชนิดนี้ด้วยและกำหนดให้เป็น หม้อและเตาชนิดเดียวกัน ทุก prompt 
+
+Prompt: A flat lay composition of premium ingredients for Passion Fruit Green Tea: a wooden bowl of dried green tea leaves, a glass bowl of fresh passion fruit halves showing seeds, a small dish of white sugar, and a bowl of translucent crystal konjac jelly cubes, arranged neatly on a clean white marble surface, soft overhead lighting, 4:3 aspect ratio, minimalist and clean aesthetic.
+
+Prompt: A close-up artistic shot of hot water being poured over green tea leaves in a stainless steel mesh strainer, steam rising gently, capturing the light green color of the tea extract, shallow depth of field, professional kitchen background, 4:3 aspect ratio, dynamic and fresh mood.
+
+Prompt: A close-up shot of translucent crystal konjac jelly cubes being rinsed in a stainless steel colander under running water, water droplets splashing, clear and crunchy texture of the jelly, bright kitchen lighting, clean white countertop background, 4:3 aspect ratio, hygienic and fresh look.
+
+Prompt: A wide shot of a large stainless steel stockpot on a black induction cooktop, containing hot light green tea liquid at 80°C, a person's hands holding a large mesh tea bag filled with green tea leaves above the pot, adding bright yellow passion fruit juice and sugar into the pot, steam rising, professional beverage preparation setting, 4:3 aspect ratio, clear view of the manual brewing process.
+
+Prompt: A close-up hand-pouring shot of chilled light green passion fruit tea from a glass pitcher into a clear bubble tea cup already filled with ice cubes and transparent crystal konjac jelly cubes at the bottom, liquid splashing slightly, vibrant and cold appearance, clean counter background, 4:3 aspect ratio, ready-to-serve and refreshing vibe.

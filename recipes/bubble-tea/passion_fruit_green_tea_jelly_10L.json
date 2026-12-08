@@ -1,0 +1,370 @@
+{
+ "id": "passion_fruit_green_tea_jelly_10L",
+ "icon": "🥝",
+ "category": "bubble-tea",
+ "machineCompatible": true,
+ "description": "ใบชาเขียว 70g + น้ำเสาวรสเข้มข้น 900ml + น้ำตาล 350g สกัดชา 80°C 4 นาที",
+ "total_time": 60,
+ "target_temp": 10,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_passion_fruit_green_tea_jelly_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "ชาเขียวเสาวรสคริสตัลเยลลี่ 10 ลิตร",
+  "en": "10L Passion Fruit Green Tea with Crystal Jelly"
+ },
+ "images": [
+  "images/bubble-tea/passion_fruit_green_tea_jelly/main_1.jpg",
+  "images/bubble-tea/passion_fruit_green_tea_jelly/main_2.jpg",
+  "images/bubble-tea/passion_fruit_green_tea_jelly/main_3.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_passion_fruit_green_tea_jelly",
+ "prepTime": {
+  "th": "20 นาที (เตรียมเยลลี่) + 40 นาที (เครื่อง)",
+  "en": "20 mins (prep jelly) + 40 mins (machine)"
+ },
+ "cookTime": {
+  "th": "60 นาที (รวมเตรียมและเครื่อง)",
+  "en": "60 mins (total)"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.8",
+ "intro": {
+  "th": "สัมผัสความเปรี้ยวหวานสดชื่นของ ชาเขียวเสาวรสคริสตัลเยลลี่สูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ใบชาเขียวคุณภาพสูง 70 กรัม สกัดที่ 80°C เป็นเวลา 4 นาที เพื่อความหอมละมุน ไม่ขม ผสมกับน้ำเสาวรสเข้มข้น 900 มิลลิลิตร และน้ำตาล 350 กรัม ที่อุณหภูมิ 75°C ให้รสชาติกลมกล่อม ตัดกับความกรุบกรอบของคริสตัลเยลลี่ (Konjac Jelly) แคลอรี่ต่ำ ดื่มแล้วคล่องคอ สดชื่นทันที",
+  "en": "Experience the refreshing sweet and sour taste of our Premium Passion Fruit Green Tea with Crystal Jelly in a 10-liter batch. This recipe uses 70g of high-quality green tea leaves, extracted at 80°C for 4 mins for a smooth, non-bitter aroma. Blended with 900ml of concentrated passion fruit juice and 350g of sugar at 75°C for a balanced flavor, cut by the crunchiness of low-calorie Konjac Crystal Jelly. A throat-soothing, instantly refreshing beverage."
+ },
+ "benefits": {
+  "th": "ชาเขียวมีสารต้านอนุมูลอิสระ เสาวรสอุดมไปด้วยวิตามินซีสูงมาก ช่วยเสริมภูมิคุ้มกัน คริสตัลเยลลี่ให้ไฟเบอร์สูงแต่แคลอรี่ต่ำ ช่วยระบบขับถ่าย ดื่มแล้วสดชื่น ไม่หนักท้อง",
+  "en": "Green tea is rich in antioxidants. Passion fruit is extremely high in Vitamin C, boosting immunity. Crystal jelly is high in fiber but low in calories, aiding digestion. A refreshing, light beverage."
+ },
+ "warnings": {
+  "th": "⚠️ มีปริมาณน้ำตาล ผู้ที่เป็นโรคกระเพาะควรระวังความเปรี้ยวของเสาวรส คริสตัลเยลลี่มีความลื่น ควรเคี้ยวให้ละเอียดก่อนกลืน โดยเฉพาะในเด็กเล็ก",
+  "en": "⚠️ Contains sugar. Those with stomach issues should be cautious of the acidity of passion fruit. Crystal jelly is slippery; chew thoroughly before swallowing, especially for young children."
+ },
+ "nutrition": {
+  "calories": "48 kcal",
+  "carbs": "12 g",
+  "sugar": "10 g",
+  "protein": "0 g"
+ },
+ "ingredients": [
+  {
+   "name": {
+    "th": "น้ำสะอาด",
+    "en": "Clean water"
+   },
+   "amount": 8.2,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ใบชาเขียวคุณภาพดี (เช่น เซนฉะ หรือ มัทฉะเกรดต่ำ)",
+    "en": "High-quality green tea leaves (e.g., Sencha or lower-grade Matcha)"
+   },
+   "amount": 70,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำเสาวรสเข้มข้น (หรือ เนื้อเสาวรสปั่นกรองเอาเมล็ดออก)",
+    "en": "Concentrated passion fruit juice (or blended strained pulp)"
+   },
+   "amount": 900,
+   "unit": "Milliliter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+    "en": "Sugar (adjustable to taste)"
+   },
+   "amount": 350,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "คริสตัลเยลลี่ (Konjac Jelly) สำหรับใส่ท็อปปิ้ง",
+    "en": "Crystal Konjac Jelly (for topping)"
+   },
+   "amount": 1000,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 8.2,
+   "unit": "Liter",
+   "duration": 10,
+   "duration_unit": "minute",
+   "timeout": 15,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เตรียมน้ำบริสุทธิ์",
+    "en": "Prepare Pure Water"
+   },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+    "en": "Start by adding {water} of clean water into the tank automatically."
+   },
+   "descVariables": {
+    "water": {
+     "amount": 8.2,
+     "unit": "Liter",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 80,
+   "unit": "°C",
+   "duration": 25,
+   "duration_unit": "minute",
+   "timeout": 50,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "อุ่นน้ำที่ 80°C (สำหรับสกัดชาเขียว)",
+    "en": "Warm water to 80°C (for green tea extraction)"
+   },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 80°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงกลิ่นหอมสดชื่นของชาเขียวโดยไม่ทำให้ขม",
+    "en": "The machine will warm water to 80°C, the optimal temperature to extract fresh green tea aroma without making it bitter."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "Add Ingredient",
+   "target_value": 70,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "ใส่ใบชาเขียวในตะกร้า",
+    "en": "Add green tea leaves in basket"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่ใบชาเขียว {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+    "en": "System alerts to add {ingredient} of green tea leaves (in a fine mesh basket) into the hot water."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 70,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 80,
+   "unit": "°C",
+   "duration": 4,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "สกัดกลิ่นและรสชาติชา (4 นาที)",
+    "en": "Extract tea aroma and flavor (4 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 80°C อย่างแม่นยำเป็นเวลา 4 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+    "en": "Machine precisely maintains 80°C for 4 mins with gentle circulation and stirring."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+  },
+  {
+   "step": 5,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ยกตะกร้าใบชาออก",
+    "en": "Remove tea basket"
+   },
+   "desc": {
+    "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบชาออกทันที แล้วกด OK (การแช่นานเกินไปจะทำให้ชาขม)",
+    "en": "Time is up. Please remove the tea basket immediately and press OK (over-steeping will make the tea bitter)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 6,
+   "function": "Add Ingredient",
+   "target_value": 1250,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เติมน้ำเสาวรสและน้ำตาล",
+    "en": "Add passion fruit juice and sugar"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่น้ำเสาวรสและน้ำตาลรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+    "en": "System alerts to add {ingredient} of passion fruit juice and sugar, while activating the stirrer."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 1250,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Hold Temp",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+    "en": "Mix until smooth (3 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 75°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้รสชาติกลมกล่อม",
+    "en": "Machine lowers temperature to 75°C and stirs continuously for 3 mins to ensure flavors blend smoothly."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 8,
+   "function": "Chill",
+   "target_value": 10,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+    "en": "Chill to 10°C for Ready-to-Use"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชาเขียวเสาวรสที่เย็นสดชื่น พร้อมผสมเยลลี่",
+    "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the passion fruit green tea is refreshingly cold and ready to be served with jelly."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 9,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ชาเขียวเสาวรสพร้อมใช้งาน",
+    "en": "Passion Fruit Green Tea ready for use"
+   },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่ายชาออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+    "en": "System is transferring the tea out of the tank. Please prepare a container."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": {
+    "th": "เตรียมคริสตัลเยลลี่ (Konjac Jelly)",
+    "en": "Prepare Crystal Konjac Jelly"
+   },
+   "desc": {
+    "th": "หากใช้เยลลี่คอนยัคแบบก้อนหรือเส้น ให้นำมาล้างน้ำสะอาด 2-3 รอบเพื่อล้างกลิ่นและเมือกออก แล้วแช่ในน้ำเชื่อมบางๆ หรือเก็บในตู้เย็นเพื่อให้เนื้อเยลลี่แน่นและกรุบกรอบ",
+    "en": "If using konjac jelly cubes or strips, rinse thoroughly 2-3 times to remove any odor and slime. Soak in a light syrup or refrigerate to make the jelly firm and crunchy."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/passion_fruit_green_tea_jelly/man_1.jpg",
+   "tips": {
+    "th": "💡 คริสตัลเยลลี่ (Konjac) ให้ความรู้สึก 'กรุบกรอบ' (Crunchy) ที่แตกต่างจากไข่มุกหรือวุ้นทั่วไป แคลอรี่ต่ำมาก และเป็นมิตรกับสายสุขภาพ",
+    "en": "💡 Crystal Konjac Jelly provides a unique 'crunchy' texture, different from pearls or regular agar. It is very low in calories and health-friendly."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": {
+    "th": "สกัดชาเขียวและผสมเสาวรส (Manual Brewing)",
+    "en": "Extract green tea and mix passion fruit (Manual Brewing)"
+   },
+   "desc": {
+    "th": "ต้มน้ำสะอาด 8.2 ลิตรในหม้อสแตนเลสบนเตาไฟฟ้าจนอุณหภูมิประมาณ 80°C (ไม่ต้องเดือดจัด) ใส่ใบชาเขียว 70 กรัมลงในถุงกรองชา แช่ทิ้งไว้ 4 นาที จากนั้นนำถุงชาออก เติมน้ำเสาวรสเข้มข้น 900 มิลลิลิตร และน้ำตาลทราย 350 กรัม ลงไป คนจนน้ำตาลละลายเข้ากันดี พักไว้ให้คลายความร้อนก่อนนำเข้าตู้เย็น",
+    "en": "Boil 8.2 liters of clean water in a stainless steel pot on an electric stove until about 80°C. Place 70g of green tea leaves in a filter bag and steep for 4 minutes. Remove the bag, add 900ml of concentrated passion fruit juice and 350g of sugar, stirring until dissolved. Let it cool down slightly before refrigerating."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/passion_fruit_green_tea_jelly/man_2.jpg",
+   "tips": {
+    "th": "💡 หากชอบรสเปรี้ยวจัดจ้าน สามารถเพิ่มน้ำเสาวรสได้อีกเล็กน้อย แต่ควรชิมรสชาติก่อนเสมอ",
+    "en": "💡 If you prefer a sharper sour taste, you can add a bit more passion fruit juice, but always taste test first."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": false,
+   "title": {
+    "th": "แช่เย็นและประกอบแก้วเสิร์ฟ",
+    "en": "Chill and assemble for serving"
+   },
+   "desc": {
+    "th": "นำน้ำชาที่ผสมแล้วใส่ภาชนะปิดฝาแน่น นำเข้าตู้เย็นจนเย็นจัด (ประมาณ 10°C) เมื่อต้องการเสิร์ฟ ตักคริสตัลเยลลี่ประมาณ 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาเขียวเสาวรสที่เย็นแล้วตามลงไปจนเต็ม ปิดฝาแก้วและเสิร์ฟทันที",
+    "en": "Pour the mixed tea into a sealed container and refrigerate until ice-cold (about 10°C). To serve, scoop about 50-80g of crystal jelly into the bottom of the cup, fill with ice cubes, and pour the chilled passion fruit green tea over it until full. Seal and serve immediately."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/passion_fruit_green_tea_jelly/man_3.jpg",
+   "tips": {
+    "th": "💡 สีเหลืองทองของเสาวรสตัดกับสีเขียวอ่อนของชาดูสวยงามมาก สามารถตกแต่งด้วยใบมินต์เพื่อเพิ่มมูลค่า",
+    "en": "💡 The golden yellow of passion fruit contrasts beautifully with the light green tea. You can garnish with mint leaves to add value."
+   }
+  }
+ ]
+}

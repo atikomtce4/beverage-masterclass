@@ -1,0 +1,388 @@
+{
+ "id": "mango_black_tea_pearl_10L",
+ "icon": "🥭",
+ "category": "bubble-tea",
+ "machineCompatible": true,
+ "description": "ใบชาดำ 80g + เนื้อมะม่วงสุกปั่น 1.2kg + น้ำตาล 400g สกัดชา 95°C 5 นาที",
+ "total_time": 65,
+ "target_temp": 10,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_mango_black_tea_pearl_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "ชาดำมะม่วงไข่มุก 10 ลิตร",
+  "en": "10L Mango Black Tea with Pearl"
+ },
+ "images": [
+  "images/bubble-tea/mango_black_tea_pearl/main_1.jpg",
+  "images/bubble-tea/mango_black_tea_pearl/main_2.jpg",
+  "images/bubble-tea/mango_black_tea_pearl/main_3.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_mango_black_tea_pearl",
+ "prepTime": {
+  "th": "20 นาที (เตรียมไข่มุก) + 45 นาที (เครื่อง)",
+  "en": "20 mins (prep pearls) + 45 mins (machine)"
+ },
+ "cookTime": {
+  "th": "65 นาที (รวมเตรียมและเครื่อง)",
+  "en": "65 mins (total)"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.9",
+ "intro": {
+  "th": "สัมผัสความหอมหวานฉ่ำของ ชาดำมะม่วงไข่มุกสูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ใบชาดำคุณภาพสูง 80 กรัม สกัดที่ 95°C เป็นเวลา 5 นาที เพื่อความเข้มข้นและสีเหลืองทองสวยงาม ผสมกับเนื้อมะม่วงสุกปั่นละเอียด 1.2 กิโลกรัม และน้ำตาล 400 กรัม ที่อุณหภูมิ 80°C ให้รสชาติกลมกล่อม หอมมันมะม่วง ตัดกับความฝาดเล็กน้อยของชาดำ เข้ากันได้อย่างลงตัวกับไข่มุกเหนียวนุ่ม",
+  "en": "Experience the sweet and juicy aroma of our Premium Mango Black Tea with Pearl in a 10-liter batch. This recipe uses 80g of high-quality black tea leaves, extracted at 95°C for 5 mins for richness and beautiful golden color. Blended with 1.2kg of fine ripe mango puree and 400g of sugar at 80°C for a balanced flavor, where the creamy mango cuts through the slight astringency of black tea, paired perfectly with chewy tapioca pearls."
+ },
+ "benefits": {
+  "th": "ชาดำมีคาเฟอีนช่วย提神และเร่งการเผาผลาญ มะม่วงอุดมไปด้วยวิตามินเอและซี ช่วยบำรุงสายตาและผิวพรรณ ดื่มแล้วสดชื่น ได้พลังงานจากธรรมชาติ",
+  "en": "Black tea contains caffeine to boost energy and metabolism. Mangoes are rich in Vitamin A and C, promoting eye health and skin radiance. A refreshing beverage with natural energy."
+ },
+ "warnings": {
+  "th": "⚠️ มีปริมาณน้ำตาลและผู้ที่มีอาการแพ้ผลไม้ตระกูลมะม่วงควรหลีกเลี่ยง ไข่มุกมีความเหนียว ควรเคี้ยวให้ละเอียดก่อนกลืน โดยเฉพาะในเด็กเล็กและผู้สูงอายุ",
+  "en": "⚠️ Contains sugar. Those allergic to mangoes should avoid this drink. Tapioca pearls are chewy; chew thoroughly before swallowing, especially for young children and the elderly."
+ },
+ "nutrition": {
+  "calories": "58 kcal",
+  "carbs": "14 g",
+  "sugar": "12 g",
+  "protein": "0 g"
+ },
+ "ingredients": [
+  {
+   "name": {
+    "th": "น้ำสะอาด",
+    "en": "Clean water"
+   },
+   "amount": 8.0,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ใบชาดำคุณภาพดี (เช่น ซีลอน หรือ อัสสัม)",
+    "en": "High-quality black tea leaves (e.g., Ceylon or Assam)"
+   },
+   "amount": 80,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "เนื้อมะม่วงสุกปั่นละเอียด (หรือ มะม่วงกระป๋อง)",
+    "en": "Blended ripe mango flesh (or canned mango)"
+   },
+   "amount": 1200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+    "en": "Sugar (adjustable to taste)"
+   },
+   "amount": 400,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ไข่มุก (Tapioca Pearls) สำหรับใส่ท็อปปิ้ง",
+    "en": "Tapioca Pearls (for topping)"
+   },
+   "amount": 1200,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 8.0,
+   "unit": "Liter",
+   "duration": 10,
+   "duration_unit": "minute",
+   "timeout": 15,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เตรียมน้ำบริสุทธิ์",
+    "en": "Prepare Pure Water"
+   },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+    "en": "Start by adding {water} of clean water into the tank automatically."
+   },
+   "descVariables": {
+    "water": {
+     "amount": 8.0,
+     "unit": "Liter",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 95,
+   "unit": "°C",
+   "duration": 30,
+   "duration_unit": "minute",
+   "timeout": 60,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "อุ่นน้ำที่ 95°C (สำหรับสกัดชาดำ)",
+    "en": "Warm water to 95°C (for black tea extraction)"
+   },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 95°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงความเข้มข้นและสีสวยของชาดำ",
+    "en": "The machine will warm water to 95°C, the optimal temperature to extract the richness and beautiful color of black tea."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "Add Ingredient",
+   "target_value": 80,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "ใส่ใบชาดำในตะกร้า",
+    "en": "Add black tea leaves in basket"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่ใบชาดำ {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+    "en": "System alerts to add {ingredient} of black tea leaves (in a fine mesh basket) into the hot water."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 80,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 95,
+   "unit": "°C",
+   "duration": 5,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "สกัดกลิ่นและรสชาติชา (5 นาที)",
+    "en": "Extract tea aroma and flavor (5 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 95°C อย่างแม่นยำเป็นเวลา 5 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+    "en": "Machine precisely maintains 95°C for 5 mins with gentle circulation and stirring."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+  },
+  {
+   "step": 5,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ยกตะกร้าใบชาออก",
+    "en": "Remove tea basket"
+   },
+   "desc": {
+    "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบชาออกทันที แล้วกด OK",
+    "en": "Time is up. Please remove the tea basket immediately and press OK."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 6,
+   "function": "Add Ingredient",
+   "target_value": 1600,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เติมเนื้อมะม่วงและน้ำตาล",
+    "en": "Add mango puree and sugar"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่เนื้อมะม่วงและน้ำตาลรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+    "en": "System alerts to add {ingredient} of mango puree and sugar, while activating the stirrer."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 1600,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Hold Temp",
+   "target_value": 80,
+   "unit": "°C",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+    "en": "Mix until smooth (3 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 80°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้เนื้อมะม่วงละลายเข้ากันดี",
+    "en": "Machine lowers temperature to 80°C and stirs continuously for 3 mins to ensure mango puree blends smoothly."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 8,
+   "function": "Chill",
+   "target_value": 10,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+    "en": "Chill to 10°C for Ready-to-Use"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชาดำมะม่วงที่เย็นสดชื่น",
+    "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the mango black tea is refreshingly cold."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 9,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ชาดำมะม่วงพร้อมใช้งาน",
+    "en": "Mango Black Tea ready for use"
+   },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่ายชาออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+    "en": "System is transferring the tea out of the tank. Please prepare a container."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": {
+    "th": "ต้มไข่มุกให้สุกและเหนียวนุ่ม",
+    "en": "Boil tapioca pearls until cooked and chewy"
+   },
+   "desc": {
+    "th": "ต้มน้ำสะอาดปริมาณมากในหม้อสแตนเลสบนเตาไฟฟ้าจนเดือดจัด ใส่ไข่มุกดิบลงไปต้มประมาณ 15-20 นาที คนเป็นระยะ เมื่อสุกแล้วปิดไฟ ปิดฝาหม้อทิ้งไว้ให้อบต่ออีก 15 นาที จากนั้นกรองเอาน้ำออกและล้างไข่มุกด้วยน้ำเย็นจัด",
+    "en": "Boil a large amount of clean water in a stainless steel pot on an electric stove. Add raw tapioca pearls and cook for 15-20 minutes, stirring occasionally. Once cooked, turn off heat, cover, and let sit for 15 minutes. Drain and rinse with ice-cold water."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/mango_black_tea_pearl/man_1.jpg",
+   "tips": {
+    "th": "💡 การล้างด้วยน้ำเย็นจัดช่วยให้ไข่มุกเด้งและไม่เละ",
+    "en": "💡 Rinsing with ice-cold water helps keep pearls bouncy and not mushy."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": {
+    "th": "แช่ไข่มุกในน้ำเชื่อมรักษาความสด",
+    "en": "Soak pearls in syrup to maintain freshness"
+   },
+   "desc": {
+    "th": "ผสมน้ำตาลทราย 50 กรัม กับน้ำอุ่น 100 มิลลิลิตร คนให้น้ำตาลละลาย นำไข่มุกที่ล้างสะอาดแล้วมาคลุกเคล้ากับน้ำเชื่อมนี้ให้ทั่ว เพื่อรักษาความนุ่มและความเงางาม",
+    "en": "Mix 50g of sugar with 100ml of warm water until dissolved. Toss the cleaned pearls in this syrup to maintain softness and shine."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/mango_black_tea_pearl/man_2.jpg",
+   "tips": {
+    "th": "💡 ควรใช้ไข่มุกภายใน 4-6 ชั่วโมงเพื่อความสดใหม่",
+    "en": "💡 Use pearls within 4-6 hours for best freshness."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": true,
+   "title": {
+    "th": "สกัดชาดำและผสมเนื้อมะม่วง (Manual Brewing)",
+    "en": "Extract black tea and mix mango puree (Manual Brewing)"
+   },
+   "desc": {
+    "th": "ต้มน้ำสะอาด 8.0 ลิตรในหม้อขนาดใหญ่บนเตาไฟฟ้าจนอุณหภูมิประมาณ 95°C (น้ำเกือบเดือด) ใส่ใบชาดำ 80 กรัมลงในถุงกรองชา แช่ทิ้งไว้ 5 นาที จากนั้นนำถุงชาออก เติมเนื้อมะม่วงปั่น 1.2 กิโลกรัม และน้ำตาลทราย 400 กรัม ลงไป คนจนน้ำตาลละลายเข้ากันดี พักไว้ให้คลายความร้อน",
+    "en": "Boil 8.0 liters of clean water in a large pot on an electric stove until about 95°C. Place 80g of black tea leaves in a filter bag and steep for 5 minutes. Remove the bag, add 1.2kg of blended mango puree and 400g of sugar, stirring until dissolved. Let it cool down slightly."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/mango_black_tea_pearl/man_3.jpg",
+   "tips": {
+    "th": "💡 การใช้เนื้อมะม่วงสุกปั่นเองจะให้สีเหลืองทองธรรมชาติและกลิ่นหอมที่แท้จริงกว่าไซรัป",
+    "en": "💡 Using self-blended ripe mango gives a natural golden color and authentic aroma compared to syrup."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": false,
+   "title": {
+    "th": "แช่เย็นและประกอบแก้วเสิร์ฟ",
+    "en": "Chill and assemble for serving"
+   },
+   "desc": {
+    "th": "นำน้ำชาที่ผสมแล้วใส่ภาชนะปิดฝาแน่น นำเข้าตู้เย็นจนเย็นจัด (ประมาณ 10°C) เมื่อต้องการเสิร์ฟ ตักไข่มุก 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาดำมะม่วงที่เย็นแล้วตามลงไปจนเต็ม ปิดฝาแก้วและเสิร์ฟทันที",
+    "en": "Pour the mixed tea into a sealed container and refrigerate until ice-cold (about 10°C). To serve, scoop 50-80g of pearls into the bottom of a cup, fill with ice cubes, and pour the chilled mango black tea over it. Seal and serve immediately."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/mango_black_tea_pearl/man_4.jpg",
+   "tips": {
+    "th": "💡 สามารถตกแต่งหน้าแก้วด้วยชิ้นมะม่วงสดเพื่อเพิ่มความสวยงาม",
+    "en": "💡 You can garnish the top with fresh mango slices for visual appeal."
+   }
+  }
+ ]
+}
