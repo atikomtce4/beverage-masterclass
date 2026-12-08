@@ -1,0 +1,376 @@
+{
+ "id": "lychee_green_tea_pearl_10L",
+ "icon": "🍵",
+ "category": "bubble-tea",
+ "machineCompatible": true,
+ "description": "ใบชาเขียว 70g + น้ำลิ้นจี่เข้มข้น 800ml + น้ำตาล 350g สกัดชา 80°C 4 นาที",
+ "total_time": 60,
+ "target_temp": 10,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_lychee_green_tea_pearl_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "ชาเขียวลิ้นจี่ไข่มุก 10 ลิตร",
+  "en": "10L Lychee Green Tea with Pearl"
+ },
+ "images": [
+  "images/bubble-tea/lychee_green_tea_pearl/main_1.jpg",
+  "images/bubble-tea/lychee_green_tea_pearl/main_2.jpg",
+  "images/bubble-tea/lychee_green_tea_pearl/main_3.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_lychee_green_tea_pearl",
+ "prepTime": {
+  "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+  "en": "20 mins (prep pearls) + 40 mins (machine)"
+ },
+ "cookTime": {
+  "th": "60 นาที (รวมเตรียมและเครื่อง)",
+  "en": "60 mins (total)"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.8",
+ "intro": {
+  "th": "สัมผัสความหอมละมุนของ ชาเขียวลิ้นจี่ไข่มุกสูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ใบชาเขียวคุณภาพสูง 70 กรัม สกัดที่ 80°C เป็นเวลา 4 นาที เพื่อดึงกลิ่นหอมสดชื่นโดยไม่ขม จากนั้นผสมกับน้ำลิ้นจี่เข้มข้น 800 มิลลิลิตร และน้ำตาล 350 กรัม ที่อุณหภูมิ 75°C เพื่อให้รสชาติกลมกล่อม เข้ากันได้อย่างลงตัวกับไข่มุกเหนียวนุ่ม เคี้ยวเพลิน",
+  "en": "Experience the smooth, aromatic taste of our Premium Lychee Green Tea with Pearl in a 10-liter batch. This recipe uses 70g of high-quality green tea leaves, extracted at 80°C for 4 mins to bring out the fresh aroma without bitterness. It is then blended with 800ml of concentrated lychee juice and 350g of sugar at 75°C for a perfectly balanced flavor, paired beautifully with chewy, delightful tapioca pearls."
+ },
+ "benefits": {
+  "th": "ชาเขียวมีสารต้านอนุมูลอิสระสูง ช่วยเร่งการเผาผลาญ ลิ้นจี่อุดมไปด้วยวิตามินซีและโพแทสเซียม ช่วยบำรุงผิวพรรณ ดื่มแล้วสดชื่น กระปรี้กระเปร่า",
+  "en": "Green tea is rich in antioxidants and helps boost metabolism. Lychee is packed with Vitamin C and potassium, promoting healthy skin. A refreshing and energizing beverage."
+ },
+ "warnings": {
+  "th": "⚠️ มีปริมาณน้ำตาล ผู้ที่ควบคุมน้ำหนักหรือเป็นโรคเบาหวานควรปรับลดปริมาณน้ำตาลลง ไข่มุกมีความเหนียว ควรเคี้ยวให้ละเอียดก่อนกลืน โดยเฉพาะในเด็กเล็กและผู้สูงอายุ",
+  "en": "⚠️ Contains sugar. Those managing weight or with diabetes should reduce sugar. Tapioca pearls are chewy; chew thoroughly before swallowing, especially for young children and the elderly."
+ },
+ "nutrition": {
+  "calories": "52 kcal",
+  "carbs": "13 g",
+  "sugar": "10 g",
+  "protein": "0 g"
+ },
+ "ingredients": [
+  {
+   "name": {
+    "th": "น้ำสะอาด",
+    "en": "Clean water"
+   },
+   "amount": 8.2,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ใบชาเขียวคุณภาพดี (เช่น เซนฉะ หรือ มัทฉะเกรดต่ำ)",
+    "en": "High-quality green tea leaves (e.g., Sencha or lower-grade Matcha)"
+   },
+   "amount": 70,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำลิ้นจี่เข้มข้น หรือ ไซรัปลิ้นจี่",
+    "en": "Concentrated lychee juice or lychee syrup"
+   },
+   "amount": 800,
+   "unit": "Milliliter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+    "en": "Sugar (adjustable to taste)"
+   },
+   "amount": 350,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ไข่มุก (Tapioca Pearls) สำหรับใส่ท็อปปิ้ง",
+    "en": "Tapioca Pearls (for topping)"
+   },
+   "amount": 1200,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 8.2,
+   "unit": "Liter",
+   "duration": 10,
+   "duration_unit": "minute",
+   "timeout": 15,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เตรียมน้ำบริสุทธิ์",
+    "en": "Prepare Pure Water"
+   },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+    "en": "Start by adding {water} of clean water into the tank automatically."
+   },
+   "descVariables": {
+    "water": {
+     "amount": 8.2,
+     "unit": "Liter",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 80,
+   "unit": "°C",
+   "duration": 25,
+   "duration_unit": "minute",
+   "timeout": 50,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "อุ่นน้ำที่ 80°C (สำหรับสกัดชาเขียว)",
+    "en": "Warm water to 80°C (for green tea extraction)"
+   },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 80°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงกลิ่นหอมสดชื่นของชาเขียวโดยไม่ทำให้ขม",
+    "en": "The machine will warm water to 80°C, the optimal temperature to extract fresh green tea aroma without making it bitter."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "Add Ingredient",
+   "target_value": 70,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "ใส่ใบชาเขียวในตะกร้า",
+    "en": "Add green tea leaves in basket"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่ใบชาเขียว {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+    "en": "System alerts to add {ingredient} of green tea leaves (in a fine mesh basket) into the hot water."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 70,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 80,
+   "unit": "°C",
+   "duration": 4,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "สกัดกลิ่นและรสชาติชา (4 นาที)",
+    "en": "Extract tea aroma and flavor (4 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 80°C อย่างแม่นยำเป็นเวลา 4 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+    "en": "Machine precisely maintains 80°C for 4 mins with gentle circulation and stirring."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+  },
+  {
+   "step": 5,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ยกตะกร้าใบชาออก",
+    "en": "Remove tea basket"
+   },
+   "desc": {
+    "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบชาออกทันที แล้วกด OK (การแช่นานเกินไปจะทำให้ชาขม)",
+    "en": "Time is up. Please remove the tea basket immediately and press OK (over-steeping will make the tea bitter)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 6,
+   "function": "Add Ingredient",
+   "target_value": 1150,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เติมน้ำลิ้นจี่และน้ำตาล",
+    "en": "Add lychee juice and sugar"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่น้ำลิ้นจี่และน้ำตาลรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+    "en": "System alerts to add {ingredient} of lychee juice and sugar, while activating the stirrer."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 1150,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Hold Temp",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+    "en": "Mix until smooth (3 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 75°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้รสชาติกลมกล่อม",
+    "en": "Machine lowers temperature to 75°C and stirs continuously for 3 mins to ensure flavors blend smoothly."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 8,
+   "function": "Chill",
+   "target_value": 10,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+    "en": "Chill to 10°C for Ready-to-Use"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชาเขียวลิ้นจี่ที่เย็นสดชื่น พร้อมผสมไข่มุก",
+    "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the lychee green tea is refreshingly cold and ready to be served with pearls."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 9,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ชาเขียวลิ้นจี่พร้อมใช้งาน",
+    "en": "Lychee Green Tea ready for use"
+   },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่ายชาออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+    "en": "System is transferring the tea out of the tank. Please prepare a container."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": {
+    "th": "เตรียมไข่มุก (Tapioca Pearls)",
+    "en": "Prepare Tapioca Pearls"
+   },
+   "desc": {
+    "th": "ต้มน้ำให้เดือด ใส่ไข่มุกลงไปต้มตามเวลาที่ระบุบนบรรจุภัณฑ์ (ปกติ 15-20 นาที) คนเป็นระยะเพื่อไม่ให้ติดก้นหม้อ เมื่อสุกแล้วกรองเอาแต่น้ำออก ล้างด้วยน้ำเย็นเพื่อหยุดความร้อน แล้วแช่ในน้ำเชื่อมบางๆ เพื่อเพิ่มความหวานและความเงางาม",
+    "en": "Boil water, add tapioca pearls and cook according to package instructions (usually 15-20 mins), stirring occasionally to prevent sticking. Once cooked, drain and rinse with cold water to stop the cooking process. Soak in light syrup to add sweetness and shine."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/lychee_green_tea_pearl/man_1.jpg",
+   "tips": {
+    "th": "💡 การแช่ไข่มุกในน้ำเชื่อมจะช่วยรักษาความนุ่มและป้องกันการแข็งตัว ควรใช้ภายใน 4-6 ชั่วโมงเพื่อความสดใหม่",
+    "en": "💡 Soaking pearls in syrup helps maintain softness and prevents hardening. Use within 4-6 hours for best freshness."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": {
+    "th": "เตรียมชาเขียวลิ้นจี่ด้วยเครื่อง",
+    "en": "Prepare lychee green tea with machine"
+   },
+   "desc": {
+    "th": "ใช้เครื่อง AllDrinks System ตามขั้นตอน Machine Steps 1-9 เพื่อสกัดชาเขียว {tea} ที่ 80°C เป็นเวลา 4 นาที จากนั้นเติมน้ำลิ้นจี่และน้ำตาล แล้วลดอุณหภูมิเหลือ 10°C",
+    "en": "Use the AllDrinks System following Machine Steps 1-9 to extract {tea} of green tea at 80°C for 4 mins, then add lychee juice and sugar, and chill to 10°C."
+   },
+   "descVariables": {
+    "tea": {
+     "amount": 70,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "image": "images/bubble-tea/lychee_green_tea_pearl/man_2.jpg",
+   "tips": {
+    "th": "💡 การใช้น้ำลิ้นจี่เข้มข้นแทนไซรัปกลิ่นสังเคราะห์ จะให้รสสัมผัสที่真實กว่าและกลิ่นหอมธรรมชาติที่ดึงดูดลูกค้าได้ดีกว่า",
+    "en": "💡 Using concentrated lychee juice instead of artificial flavored syrup provides a more authentic texture and natural aroma that better attracts customers."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": false,
+   "title": {
+    "th": "การประกอบแก้วและเสิร์ฟ",
+    "en": "Cup assembly and serving"
+   },
+   "desc": {
+    "th": "ตักไข่มุกประมาณ 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาเขียวลิ้นจี่ที่เตรียมไว้ตามลงไปจนเต็มแก้ว ปิดฝาและเสิร์ฟทันที",
+    "en": "Scoop about 50-80g of tapioca pearls into the bottom of the cup. Fill the cup with ice. Pour the prepared lychee green tea over the ice until full. Seal and serve immediately."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/lychee_green_tea_pearl/man_3.jpg",
+   "tips": {
+    "th": "💡 สามารถตกแต่งหน้าแก้วด้วยชิ้นลิ้นจี่สดหรือใบมินต์เล็กน้อย เพื่อเพิ่มมูลค่าและความสวยงามให้กับเครื่องดื่ม",
+    "en": "💡 You can garnish the top with fresh lychee pieces or a mint sprig to add value and visual appeal to the drink."
+   }
+  }
+ ]
+}
