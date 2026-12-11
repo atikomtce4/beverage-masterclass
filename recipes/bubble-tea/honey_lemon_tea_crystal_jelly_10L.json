@@ -1,0 +1,406 @@
+{
+ "id": "honey_lemon_tea_crystal_jelly_10L",
+ "icon": "🍋",
+ "category": "fruit-tea",
+ "machineCompatible": true,
+ "description": "ใบชาดำ/ชาเขียว 50g + น้ำผึ้งแท้ 400g + น้ำมะนาว 300ml + น้ำตาล 200g สกัดชา 85°C 4 นาที",
+ "total_time": 60,
+ "target_temp": 10,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_honey_lemon_tea_crystal_jelly_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "ชาน้ำผึ้งมะนาวคริสตัลเยลลี่ 10 ลิตร",
+  "en": "10L Honey Lemon Tea with Crystal Jelly"
+ },
+ "images": [
+  "images/bubble-tea/honey_lemon_tea_crystal_jelly/main_1.jpg",
+  "images/bubble-tea/honey_lemon_tea_crystal_jelly/main_2.jpg",
+  "images/bubble-tea/honey_lemon_tea_crystal_jelly/main_3.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_honey_lemon_tea_crystal_jelly",
+ "prepTime": {
+  "th": "20 นาที (เตรียมเยลลี่) + 40 นาที (เครื่อง)",
+  "en": "20 mins (prep jelly) + 40 mins (machine)"
+ },
+ "cookTime": {
+  "th": "60 นาที (รวมเตรียมและเครื่อง)",
+  "en": "60 mins (total)"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.8",
+ "intro": {
+  "th": "สัมผัสความสดชื่นหอมหวานละมุนของ ชาน้ำผึ้งมะนาวคริสตัลเยลลี่สูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ใบชาคุณภาพสูง 50 กรัม สกัดที่ 85°C เป็นเวลา 4 นาที จากนั้นลดอุณหภูมิลงก่อนผสมน้ำผึ้งแท้ 400 กรัม น้ำมะนาวสด 300 มิลลิลิตร และน้ำตาล 200 กรัม ที่อุณหภูมิ 60°C เพื่อรักษาคุณค่าทางอาหารและกลิ่นหอมธรรมชาติ เข้ากันได้อย่างลงตัวกับคริสตัลเยลลี่ (Konjac Jelly) ที่ให้เนื้อสัมผัสกรุบกรอบ ดื่มแล้วคล่องคอ สดชื่นทันที",
+  "en": "Experience the refreshing, sweet, and smooth taste of our Premium Honey Lemon Tea with Crystal Jelly in a 10-liter batch. This recipe uses 50g of high-quality tea leaves, extracted at 85°C for 4 mins. The temperature is then lowered before blending with 400g of pure honey, 300ml of fresh lemon juice, and 200g of sugar at 60°C to preserve nutrients and natural aroma. Paired beautifully with crunchy, refreshing Konjac Crystal Jelly for a throat-soothing, instantly refreshing beverage."
+ },
+ "benefits": {
+  "th": "มะนาวอุดมไปด้วยวิตามินซีสูงช่วยเสริมภูมิคุ้มกัน น้ำผึ้งมีคุณสมบัติต้านการอักเสบและช่วยบรรเทาอาการเจ็บคอ คริสตัลเยลลี่ให้ไฟเบอร์สูงแต่แคลอรี่ต่ำ ช่วยระบบขับถ่าย ดื่มแล้วสดชื่น ไม่หนักท้อง",
+  "en": "Lemons are rich in Vitamin C, boosting immunity. Honey has anti-inflammatory properties and helps soothe sore throats. Crystal jelly is high in fiber but low in calories, aiding digestion. A refreshing, light beverage."
+ },
+ "warnings": {
+  "th": "⚠️ มีปริมาณน้ำตาลและกรดจากมะนาว ผู้ที่เป็นโรคกระเพาะควรระวัง คริสตัลเยลลี่มีความลื่น ควรเคี้ยวให้ละเอียดก่อนกลืน โดยเฉพาะในเด็กเล็ก",
+  "en": "⚠️ Contains sugar and citric acid from lemon. Those with stomach issues should be cautious. Crystal jelly is slippery; chew thoroughly before swallowing, especially for young children."
+ },
+ "nutrition": {
+  "calories": "42 kcal",
+  "carbs": "11 g",
+  "sugar": "9 g",
+  "protein": "0 g"
+ },
+ "ingredients": [
+  {
+   "name": {
+    "th": "น้ำสะอาด",
+    "en": "Clean water"
+   },
+   "amount": 8.5,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ใบชาดำหรือชาเขียวคุณภาพดี",
+    "en": "High-quality black or green tea leaves"
+   },
+   "amount": 50,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำผึ้งแท้",
+    "en": "Pure honey"
+   },
+   "amount": 400,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำมะนาวสดหรือเข้มข้น",
+    "en": "Fresh or concentrated lemon juice"
+   },
+   "amount": 300,
+   "unit": "Milliliter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+    "en": "Sugar (adjustable to taste)"
+   },
+   "amount": 200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "คริสตัลเยลลี่ (Konjac Jelly) สำหรับใส่ท็อปปิ้ง",
+    "en": "Crystal Konjac Jelly (for topping)"
+   },
+   "amount": 1000,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 8.5,
+   "unit": "Liter",
+   "duration": 10,
+   "duration_unit": "minute",
+   "timeout": 15,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เตรียมน้ำบริสุทธิ์",
+    "en": "Prepare Pure Water"
+   },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+    "en": "Start by adding {water} of clean water into the tank automatically."
+   },
+   "descVariables": {
+    "water": {
+     "amount": 8.5,
+     "unit": "Liter",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 85,
+   "unit": "°C",
+   "duration": 30,
+   "duration_unit": "minute",
+   "timeout": 60,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "อุ่นน้ำที่ 85°C (สำหรับสกัดชา)",
+    "en": "Warm water to 85°C (for tea extraction)"
+   },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 85°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงกลิ่นหอมของชาโดยไม่ทำให้ขม",
+    "en": "The machine will warm water to 85°C, the optimal temperature to extract tea aroma without making it bitter."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "Add Ingredient",
+   "target_value": 50,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "ใส่ใบชาในตะกร้า",
+    "en": "Add tea leaves in basket"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่ใบชา {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+    "en": "System alerts to add {ingredient} of tea leaves (in a fine mesh basket) into the hot water."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 50,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 85,
+   "unit": "°C",
+   "duration": 4,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "สกัดกลิ่นและรสชาติชา (4 นาที)",
+    "en": "Extract tea aroma and flavor (4 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 85°C อย่างแม่นยำเป็นเวลา 4 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+    "en": "Machine precisely maintains 85°C for 4 mins with gentle circulation and stirring."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+  },
+  {
+   "step": 5,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ยกตะกร้าใบชาออก",
+    "en": "Remove tea basket"
+   },
+   "desc": {
+    "th": "ครบเวลาแล้ว กรุณายกตะกร้าใบชาออกทันที แล้วกด OK",
+    "en": "Time is up. Please remove the tea basket immediately and press OK."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 6,
+   "function": "Cool Down",
+   "target_value": 60,
+   "unit": "°C",
+   "duration": 10,
+   "duration_unit": "minute",
+   "timeout": 20,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ลดอุณหภูมิเหลือ 60°C",
+    "en": "Cool down to 60°C"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 60°C เพื่อเตรียมผสมน้ำผึ้งและมะนาว โดยไม่ทำลายคุณค่าทางอาหาร",
+    "en": "Machine cools the mixture down to 60°C to prepare for adding honey and lemon without destroying their nutrients."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 7,
+   "function": "Add Ingredient",
+   "target_value": 900,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เติมน้ำผึ้ง น้ำมะนาว และน้ำตาล",
+    "en": "Add honey, lemon juice, and sugar"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่น้ำผึ้ง น้ำมะนาว และน้ำตาล รวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+    "en": "System alerts to add {ingredient} of honey, lemon juice, and sugar, while activating the stirrer."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 900,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 8,
+   "function": "Hold Temp",
+   "target_value": 60,
+   "unit": "°C",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+    "en": "Mix until smooth (3 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 60°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้ส่วนผสมละลายเข้ากันดีโดยไม่เสียคุณค่าจากน้ำผึ้ง",
+    "en": "Machine maintains 60°C and stirs continuously for 3 mins to ensure ingredients blend smoothly without losing honey's benefits."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 9,
+   "function": "Chill",
+   "target_value": 10,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+    "en": "Chill to 10°C for Ready-to-Use"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชาน้ำผึ้งมะนาวที่เย็นสดชื่น",
+    "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the honey lemon tea is refreshingly cold."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 10,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ชาน้ำผึ้งมะนาวพร้อมใช้งาน",
+    "en": "Honey Lemon Tea ready for use"
+   },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่ายชาออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+    "en": "System is transferring the tea out of the tank. Please prepare a container."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": {
+    "th": "เตรียมคริสตัลเยลลี่ (Konjac Jelly)",
+    "en": "Prepare Crystal Konjac Jelly"
+   },
+   "desc": {
+    "th": "หากใช้เยลลี่คอนยัคแบบก้อนหรือเส้น ให้นำมาล้างน้ำสะอาด 2-3 รอบเพื่อล้างกลิ่นและเมือกออก แล้วแช่ในน้ำเชื่อมบางๆ หรือเก็บในตู้เย็นเพื่อให้เนื้อเยลลี่แน่นและกรุบกรอบ",
+    "en": "If using konjac jelly cubes or strips, rinse thoroughly 2-3 times to remove any odor and slime. Soak in a light syrup or refrigerate to make the jelly firm and crunchy."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/honey_lemon_tea_crystal_jelly/man_1.jpg",
+   "tips": {
+    "th": "💡 คริสตัลเยลลี่ (Konjac) ให้ความรู้สึก 'กรุบกรอบ' (Crunchy) ที่แตกต่างจากไข่มุกหรือวุ้นทั่วไป แคลอรี่ต่ำมาก และเป็นมิตรกับสายสุขภาพ",
+    "en": "💡 Crystal Konjac Jelly provides a unique 'crunchy' texture, different from pearls or regular agar. It is very low in calories and health-friendly."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": {
+    "th": "สกัดชาและผสมรสชาติ (Manual Brewing)",
+    "en": "Extract tea and mix flavors (Manual Brewing)"
+   },
+   "desc": {
+    "th": "ต้มน้ำสะอาด 8.5 ลิตรในหม้อสแตนเลสบนเตาไฟฟ้าจนอุณหภูมิประมาณ 85°C ใส่ใบชา 50 กรัมลงในถุงกรองชา แช่ทิ้งไว้ 4 นาที จากนั้นนำถุงชาออก **สำคัญ: รอให้น้ำชาเย็นลงเหลือประมาณ 60°C** ก่อนเติมน้ำผึ้ง 400 กรัม น้ำมะนาว 300 มิลลิลิตร และน้ำตาล 200 กรัม คนจนละลายเข้ากันดี (การใช้น้ำร้อนจัดจะทำลายเอนไซม์และกลิ่นหอมของน้ำผึ้ง)",
+    "en": "Boil 8.5 liters of clean water in a stainless steel pot on an electric stove until about 85°C. Place 50g of tea leaves in a filter bag and steep for 4 minutes. Remove the bag. **Important: Wait for the tea to cool down to about 60°C** before adding 400g of honey, 300ml of lemon juice, and 200g of sugar. Stir until fully dissolved (using boiling water will destroy the enzymes and aroma of honey)."
+   },
+   "descVariables": {
+    "tea": {
+     "amount": 50,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "image": "images/bubble-tea/honey_lemon_tea_crystal_jelly/man_2.jpg",
+   "tips": {
+    "th": "💡 การใช้น้ำมะนาวสดคั้นเองจะให้กลิ่นหอมและรสเปรี้ยวที่สดใสกว่าน้ำมะนาวขวด และควรคนให้น้ำผึ้งละลายในน้ำที่อุ่นพอดี ไม่ร้อนจัด",
+    "en": "💡 Using freshly squeezed lemon juice provides a brighter aroma and tanginess than bottled lemon juice. Always stir honey into warm, not boiling, water."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": false,
+   "title": {
+    "th": "แช่เย็นและประกอบแก้วเสิร์ฟ",
+    "en": "Chill and assemble for serving"
+   },
+   "desc": {
+    "th": "นำน้ำชาที่ผสมแล้วใส่ภาชนะปิดฝาแน่น นำเข้าตู้เย็นจนเย็นจัด (ประมาณ 10°C) เมื่อต้องการเสิร์ฟ ตักคริสตัลเยลลี่ประมาณ 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาน้ำผึ้งมะนาวที่เย็นแล้วตามลงไปจนเต็ม ปิดฝาแก้วและเสิร์ฟทันที",
+    "en": "Pour the mixed tea into a sealed container and refrigerate until ice-cold (about 10°C). To serve, scoop about 50-80g of crystal jelly into the bottom of the cup, fill with ice cubes, and pour the chilled honey lemon tea over it until full. Seal and serve immediately."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/honey_lemon_tea_crystal_jelly/man_3.jpg",
+   "tips": {
+    "th": "💡 สามารถตกแต่งหน้าแก้วด้วยแว่นมะนาวสดหรือใบมินต์เล็กน้อย เพื่อเพิ่มมูลค่าและความสวยงามให้กับเครื่องดื่ม",
+    "en": "💡 You can garnish the top with fresh lemon slices or a mint sprig to add value and visual appeal to the drink."
+   }
+  }
+ ]
+}

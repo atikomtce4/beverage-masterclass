@@ -1,0 +1,388 @@
+{
+ "id": "blue_butterfly_pea_tea_pearl_10L",
+ "icon": "🦋",
+ "category": "bubble-tea",
+ "machineCompatible": true,
+ "description": "ดอกอัญชันแห้ง 60g + น้ำตาล 500g + เกลือ 5g สกัดชา 90°C 5 นาที",
+ "total_time": 60,
+ "target_temp": 10,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_blue_butterfly_pea_tea_pearl_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "ชาอัญชันไข่มุก 10 ลิตร",
+  "en": "10L Butterfly Pea Tea with Pearl"
+ },
+ "images": [
+  "images/bubble-tea/blue_butterfly_pea_tea_pearl/main_1.jpg",
+  "images/bubble-tea/blue_butterfly_pea_tea_pearl/main_2.jpg",
+  "images/bubble-tea/blue_butterfly_pea_tea_pearl/main_3.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_blue_butterfly_pea_tea_pearl",
+ "prepTime": {
+  "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
+  "en": "20 mins (prep pearls) + 40 mins (machine)"
+ },
+ "cookTime": {
+  "th": "60 นาที (รวมเตรียมและเครื่อง)",
+  "en": "60 mins (total)"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.7",
+ "intro": {
+  "th": "สัมผัสความสวยงามและสดชื่นของ ชาอัญชันไข่มุกสูตรพรีเมียม ปริมาณ 10 ลิตร สูตรนี้ใช้ดอกอัญชันแห้งคุณภาพสูง 60 กรัม สกัดที่ 90°C เป็นเวลา 5 นาที เพื่อให้ได้สีฟ้าครามสวยธรรมชาติและกลิ่นหอมอ่อนๆ ผสมกับน้ำตาล 500 กรัม และเกลือเล็กน้อย 5 กรัม (เพื่อช่วยคงสี) ที่อุณหภูมิ 75°C ให้รสชาติกลมกล่อม หวานละมุน เข้ากันได้อย่างลงตัวกับไข่มุกเหนียวนุ่ม",
+  "en": "Experience the beautiful and refreshing taste of our Premium Butterfly Pea Tea with Pearl in a 10-liter batch. This recipe uses 60g of high-quality dried butterfly pea flowers, extracted at 90°C for 5 mins to achieve a beautiful natural blue color and subtle aroma. Blended with 500g of sugar and a pinch of salt (5g) at 75°C for a perfectly balanced, smooth sweetness, paired beautifully with chewy tapioca pearls."
+ },
+ "benefits": {
+  "th": "ดอกอัญชันมีสารแอนโทไซยานินสูง ช่วยบำรุงสายตาและรากผม ชาอัญชันไม่มีคาเฟอีน ดื่มแล้วผ่อนคลาย ไม่รบกวนการนอนหลับ ไข่มุกให้พลังงานทดแทน",
+  "en": "Butterfly pea flowers are rich in anthocyanins, helping to nourish eyes and hair roots. Butterfly pea tea is caffeine-free, promoting relaxation without disturbing sleep. Pearls provide a good energy boost."
+ },
+ "warnings": {
+  "th": "⚠️ มีปริมาณน้ำตาล ผู้ที่ควบคุมน้ำหนักหรือเป็นโรคเบาหวานควรปรับลดปริมาณน้ำตาลลง ไข่มุกมีความเหนียว ควรเคี้ยวให้ละเอียดก่อนกลืน โดยเฉพาะในเด็กเล็กและผู้สูงอายุ",
+  "en": "⚠️ Contains sugar. Those managing weight or with diabetes should reduce sugar. Tapioca pearls are chewy; chew thoroughly before swallowing, especially for young children and the elderly."
+ },
+ "nutrition": {
+  "calories": "40 kcal",
+  "carbs": "10 g",
+  "sugar": "9 g",
+  "protein": "0 g"
+ },
+ "ingredients": [
+  {
+   "name": {
+    "th": "น้ำสะอาด",
+    "en": "Clean water"
+   },
+   "amount": 8.5,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ดอกอัญชันแห้งคุณภาพดี",
+    "en": "High-quality dried butterfly pea flowers"
+   },
+   "amount": 60,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "น้ำตาลทราย (ปรับความหวานได้ตามชอบ)",
+    "en": "Sugar (adjustable to taste)"
+   },
+   "amount": 500,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "เกลือป่น (เล็กน้อย เพื่อช่วยคงสีฟ้า)",
+    "en": "Salt (a pinch, to help maintain the blue color)"
+   },
+   "amount": 5,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": {
+    "th": "ไข่มุก (Tapioca Pearls) สำหรับใส่ท็อปปิ้ง",
+    "en": "Tapioca Pearls (for topping)"
+   },
+   "amount": 1200,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 8.5,
+   "unit": "Liter",
+   "duration": 10,
+   "duration_unit": "minute",
+   "timeout": 15,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เตรียมน้ำบริสุทธิ์",
+    "en": "Prepare Pure Water"
+   },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถัง ระบบจะทำการจ่ายน้ำอัตโนมัติ",
+    "en": "Start by adding {water} of clean water into the tank automatically."
+   },
+   "descVariables": {
+    "water": {
+     "amount": 8.5,
+     "unit": "Liter",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 90,
+   "unit": "°C",
+   "duration": 30,
+   "duration_unit": "minute",
+   "timeout": 60,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "อุ่นน้ำที่ 90°C (สำหรับสกัดดอกอัญชัน)",
+    "en": "Warm water to 90°C (for butterfly pea extraction)"
+   },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 90°C ซึ่งเป็นอุณหภูมิที่เหมาะสมที่สุดในการดึงสีฟ้าธรรมชาติและกลิ่นหอมของดอกอัญชัน",
+    "en": "The machine will warm water to 90°C, the optimal temperature to extract the natural blue color and aroma of butterfly pea flowers."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Stir,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "Add Ingredient",
+   "target_value": 60,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "ใส่ดอกอัญชันในตะกร้า",
+    "en": "Add butterfly pea flowers in basket"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่ดอกอัญชันแห้ง {ingredient} (ในตะกร้าตาถี่) ลงไปแช่ในน้ำร้อน",
+    "en": "System alerts to add {ingredient} of dried butterfly pea flowers (in a fine mesh basket) into the hot water."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 60,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Heater (Hold),Pump,Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 90,
+   "unit": "°C",
+   "duration": 5,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "สกัดสีและกลิ่น (5 นาที)",
+    "en": "Extract color and aroma (5 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 90°C อย่างแม่นยำเป็นเวลา 5 นาที พร้อมระบบวนน้ำและกวนเบาๆ",
+    "en": "Machine precisely maintains 90°C for 5 mins with gentle circulation and stirring."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Pump,Stir,Valve_CIRC"
+  },
+  {
+   "step": 5,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ยกตะกร้าดอกอัญชันออก",
+    "en": "Remove butterfly pea basket"
+   },
+   "desc": {
+    "th": "ครบเวลาแล้ว กรุณายกตะกร้าดอกอัญชันออกทันที แล้วกด OK",
+    "en": "Time is up. Please remove the butterfly pea basket immediately and press OK."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 6,
+   "function": "Add Ingredient",
+   "target_value": 505,
+   "unit": "Gram",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 5,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": {
+    "th": "เติมน้ำตาลและเกลือ",
+    "en": "Add sugar and salt"
+   },
+   "desc": {
+    "th": "ระบบจะแจ้งเตือนให้ใส่น้ำตาลและเกลือรวม {ingredient} ลงไป พร้อมเปิดระบบกวน",
+    "en": "System alerts to add {ingredient} of sugar and salt, while activating the stirrer."
+   },
+   "descVariables": {
+    "ingredient": {
+     "amount": 505,
+     "unit": "Gram",
+     "scalable": true
+    }
+   },
+   "outputs_csv": "Pump,Heater (Hold),Valve_CIRC,Stir,Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Hold Temp",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 3,
+   "duration_unit": "minute",
+   "timeout": 10,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "คนผสมให้เนียนละเอียด (3 นาที)",
+    "en": "Mix until smooth (3 mins)"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 75°C และกวนผสมต่อเนื่อง 3 นาที เพื่อให้รสชาติกลมกล่อม",
+    "en": "Machine lowers temperature to 75°C and stirs continuously for 3 mins to ensure flavors blend smoothly."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 8,
+   "function": "Chill",
+   "target_value": 10,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ทำให้เย็นจัด 10°C พร้อมใช้งาน",
+    "en": "Chill to 10°C for Ready-to-Use"
+   },
+   "desc": {
+    "th": "เครื่องจะลดอุณหภูมิลงเหลือ 10°C อย่างรวดเร็ว พร้อมระบบกวน เพื่อให้ได้ชาอัญชันที่เย็นสดชื่น",
+    "en": "Machine rapidly chills the mixture to 10°C with stirring, ensuring the butterfly pea tea is refreshingly cold."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 9,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": {
+    "th": "ชาอัญชันพร้อมใช้งาน",
+    "en": "Butterfly Pea Tea ready for use"
+   },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่ายชาออกจากถัง กรุณาเตรียมภาชนะรองรับ",
+    "en": "System is transferring the tea out of the tank. Please prepare a container."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": {
+    "th": "ต้มไข่มุกให้สุกและเหนียวนุ่ม",
+    "en": "Boil tapioca pearls until cooked and chewy"
+   },
+   "desc": {
+    "th": "ต้มน้ำสะอาดปริมาณมากในหม้อสแตนเลสบนเตาไฟฟ้าจนเดือดจัด ใส่ไข่มุกดิบลงไปต้มประมาณ 15-20 นาที คนเป็นระยะ เมื่อสุกแล้วปิดไฟ ปิดฝาหม้อทิ้งไว้ให้อบต่ออีก 15 นาที จากนั้นกรองเอาน้ำออกและล้างไข่มุกด้วยน้ำเย็นจัด",
+    "en": "Boil a large amount of clean water in a stainless steel pot on an electric stove. Add raw tapioca pearls and cook for 15-20 minutes, stirring occasionally. Once cooked, turn off heat, cover, and let sit for 15 minutes. Drain and rinse with ice-cold water."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/blue_butterfly_pea_tea_pearl/man_1.jpg",
+   "tips": {
+    "th": "💡 การล้างด้วยน้ำเย็นจัดช่วยให้ไข่มุกเด้งและไม่เละ",
+    "en": "💡 Rinsing with ice-cold water helps keep pearls bouncy and not mushy."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": {
+    "th": "แช่ไข่มุกในน้ำเชื่อมรักษาความสด",
+    "en": "Soak pearls in syrup to maintain freshness"
+   },
+   "desc": {
+    "th": "ผสมน้ำตาลทราย 50 กรัม กับน้ำอุ่น 100 มิลลิลิตร คนให้น้ำตาลละลาย นำไข่มุกที่ล้างสะอาดแล้วมาคลุกเคล้ากับน้ำเชื่อมนี้ให้ทั่ว เพื่อรักษาความนุ่มและความเงางาม",
+    "en": "Mix 50g of sugar with 100ml of warm water until dissolved. Toss the cleaned pearls in this syrup to maintain softness and shine."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/blue_butterfly_pea_tea_pearl/man_2.jpg",
+   "tips": {
+    "th": "💡 ควรใช้ไข่มุกภายใน 4-6 ชั่วโมงเพื่อความสดใหม่",
+    "en": "💡 Use pearls within 4-6 hours for best freshness."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": true,
+   "title": {
+    "th": "ต้มดอกอัญชันและผสมรสชาติ (Manual Brewing)",
+    "en": "Brew butterfly pea flowers and mix flavors (Manual Brewing)"
+   },
+   "desc": {
+    "th": "ต้มน้ำสะอาด 8.5 ลิตรในหม้อสแตนเลสขนาดใหญ่บนเตาไฟฟ้าจนอุณหภูมิประมาณ 90°C ใส่ดอกอัญชันแห้ง 60 กรัมลงในถุงกรองชา แช่ทิ้งไว้ 5 นาที จนน้ำเปลี่ยนเป็นสีฟ้าครามสวย จากนั้นนำถุงชาออก เติมน้ำตาลทราย 500 กรัม และเกลือ 5 กรัม ลงไป ใช้ตะกร้อมือคนอย่างต่อเนื่องจนน้ำตาลและเกลือละลายหมด พักไว้ให้คลายความร้อน",
+    "en": "Boil 8.5 liters of clean water in a large stainless steel pot on an electric stove until about 90°C. Place 60g of dried butterfly pea flowers in a filter bag and steep for 5 minutes until the water turns a beautiful blue. Remove the bag, add 500g of sugar and 5g of salt. Use a whisk to stir continuously until fully dissolved. Let it cool down slightly."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/blue_butterfly_pea_tea_pearl/man_3.jpg",
+   "tips": {
+    "th": "💡 เกลือเพียงเล็กน้อยจะช่วยเสริมรสชาติหวานและช่วยคงสีฟ้าของอัญชันให้สดใส ไม่หมองคล้ำ",
+    "en": "💡 A tiny pinch of salt enhances the sweetness and helps maintain the vibrant blue color of the butterfly pea, preventing it from turning dull."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": false,
+   "title": {
+    "th": "แช่เย็นและประกอบแก้วเสิร์ฟ",
+    "en": "Chill and assemble for serving"
+   },
+   "desc": {
+    "th": "นำน้ำชาที่ผสมแล้วใส่ภาชนะปิดฝาแน่น นำเข้าตู้เย็นจนเย็นจัด (ประมาณ 10°C) เมื่อต้องการเสิร์ฟ ตักไข่มุก 50-80 กรัม ลงในก้นแก้ว เติมน้ำแข็งให้เต็มแก้ว เทชาอัญชันที่เย็นแล้วตามลงไปจนเต็ม ปิดฝาแก้วและเสิร์ฟทันที",
+    "en": "Pour the mixed tea into a sealed container and refrigerate until ice-cold (about 10°C). To serve, scoop 50-80g of pearls into the bottom of a cup, fill with ice cubes, and pour the chilled butterfly pea tea over it. Seal and serve immediately."
+   },
+   "descVariables": {},
+   "image": "images/bubble-tea/blue_butterfly_pea_tea_pearl/man_4.jpg",
+   "tips": {
+    "th": "💡 หากต้องการเปลี่ยนสีเป็นม่วงสวย สามารถบีบมะนาวสดลงไปเล็กน้อยตอนเสิร์ฟ จะเกิดปฏิกิริยาเปลี่ยนสีจากฟ้าเป็นม่วงอย่างน่าตื่นตาตื่นใจ",
+    "en": "💡 If you want to change the color to beautiful purple, squeeze a little fresh lime juice when serving. It will create a fascinating color change from blue to purple."
+   }
+  }
+ ]
+}
