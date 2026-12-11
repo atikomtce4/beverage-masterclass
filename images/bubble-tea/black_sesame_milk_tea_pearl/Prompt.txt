@@ -1,0 +1,17 @@
+ต่อไปสูตร banana_peanut_10L .json รูปแบบ JSON ผมส่งไฟล์ JSON อ้างอิงมาให้เทียบด้วย
+
+ขอ Prompt ภาพ Hero 3 ภาพ และ ภาพ Manual Step ทุก step  ทั้งคู่ขอขนาด 4:3 ใน Step อย่าลืมตรวจสอบเรื่องของขั้นตอนให้ถูกต้องด้วย เช่น ขั้นตอนนี้ ต้องตั้งเตา ก็ต้องมี หม้อ  และมี เตาไฟฟ้า ที่เหมาะกับการทำเครื่องดื่มชนิดนี้ด้วยและกำหนดให้เป็น หม้อและเตาชนิดเดียวกัน ทุก prompt 
+
+Prompt: Professional food photography of a tall clear plastic cup filled with creamy pinkish-brown Rose Milk Tea and black tapioca pearls at the bottom, condensation droplets on the cup, garnished with edible dried rose petals on top, bright natural lighting, blurred modern cafe background, 4:3 aspect ratio, high resolution, elegant and romantic color tone.
+
+Prompt: A flat lay composition of premium ingredients for Rose Milk Tea: a wooden bowl of dried black tea leaves, a small elegant glass bottle of rose water or rose syrup, a glass pitcher of white evaporated milk, a small dish of white sugar, and a bowl of cooked black tapioca pearls, arranged neatly on a clean white marble surface, soft overhead lighting, 4:3 aspect ratio, minimalist and clean aesthetic.
+
+Prompt: A close-up artistic shot of hot water being poured over black tea leaves in a stainless steel mesh strainer, steam rising gently, capturing the rich amber color of the tea extract, shallow depth of field, professional kitchen background, 4:3 aspect ratio, dynamic and warm mood.
+
+Prompt: A medium shot of a large stainless steel stockpot on a black flat-surface induction cooktop, boiling water with black tapioca pearls bubbling vigorously inside, a wooden spoon stirring the pearls to prevent sticking, steam rising from the pot, modern clean kitchen background, 4:3 aspect ratio, focus on the cooking action.
+
+Prompt: A close-up shot of cooked black tapioca pearls being tossed in a stainless steel mixing bowl with a glossy light sugar syrup, a silicone spatula mixing them gently to ensure even coating, shiny and appetizing texture of the pearls, bright kitchen lighting, clean white countertop background, 4:3 aspect ratio, clean and hygienic look.
+
+Prompt: A wide shot of a large stainless steel stockpot on a black flat-surface induction cooktop, containing hot amber-colored black tea liquid, a person's hands holding a wire whisk, actively mixing rose water and white evaporated milk into the pot, steam rising gently, professional beverage preparation setting, 4:3 aspect ratio, clear view of the manual brewing and mixing process.
+
+Prompt: A close-up hand-pouring shot of chilled creamy pinkish-brown rose milk tea from a glass pitcher into a clear bubble tea cup already filled with ice cubes and black tapioca pearls at the bottom, liquid splashing slightly, vibrant and cold appearance, clean counter background, 4:3 aspect ratio, ready-to-serve and refreshing vibe.
