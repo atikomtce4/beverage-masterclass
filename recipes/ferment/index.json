@@ -1,257 +1,512 @@
 [
-  {
-    "id": "yogurt_drink_10L",
-    "name": {
-      "th": "โยเกิร์ตพร้อมดื่ม สูตรสตรอว์เบอร์รี 10 ลิตร",
-      "en": "10L Strawberry Drinking Yogurt"
-    },
-    "image": "images/ferment/yogurt_drink/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมัก 6-8 ชม.",
-      "en": "30 mins + 6-8 hrs fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["โปรไบโอติกสูง", "เปรี้ยวหวานสดชื่น", "สูตรสตรอว์เบอร์รี"],
-      "en": ["High Probiotics", "Sweet & Tangy", "Strawberry"]
-    }
+ {
+  "id": "yogurt_drink_10L",
+  "name": {
+   "th": "โยเกิร์ตพร้อมดื่ม สูตรสตรอว์เบอร์รี 10 ลิตร",
+   "en": "10L Strawberry Drinking Yogurt"
   },
-  {
-    "id": "kombucha_10L",
-    "name": {
-      "th": "คอมบูชาสูตรดั้งเดิม 10 ลิตร",
-      "en": "10L Original Kombucha"
-    },
-    "image": "images/ferment/kombucha/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมัก 7-14 วัน",
-      "en": "30 mins + 7-14 days fermentation"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["ดีท็อกซ์", "โปรไบโอติก", "สดชื่น"],
-      "en": ["Detox", "Probiotics", "Refreshing"]
-    }
+  "image": "images/ferment/yogurt_drink/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมัก 6-8 ชม.",
+   "en": "30 mins + 6-8 hrs fermentation"
   },
-  {
-    "id": "lacto_drink_10L",
-    "name": {
-      "th": "นมเปรี้ยวแลคโตบาซิลลัส สูตรแบบยากูลท์ 10 ลิตร",
-      "en": "10L Lactobacillus Probiotic Drink (Yakult Style)"
-    },
-    "image": "images/ferment/lacto_drink/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมัก 8-12 ชม.",
-      "en": "30 mins + 8-12 hrs fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["เสริมภูมิคุ้มกัน", "ย่อยง่าย", "โปรไบโอติก L. casei"],
-      "en": ["Boosts Immunity", "Easy Digestion", "L. casei Probiotics"]
-    }
-  },
-  {
-    "id": "water_kefir_fruit_10L",
-    "name": {
-      "th": "น้ำเคฟียร์ผลไม้ สูตรโซดาโปรไบโอติก 10 ลิตร",
-      "en": "10L Fruit Water Kefir - Probiotic Soda"
-    },
-    "image": "images/ferment/water_kefir/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมัก F1 24-48 ชม. + F2 12-24 ชม.",
-      "en": "30 mins + F1 24-48 hrs + F2 12-24 hrs"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["โปรไบโอติกหลากหลาย", "ไม่มีนม (Vegan)", "โซดาธรรมชาติ"],
-      "en": ["Diverse Probiotics", "Dairy-Free (Vegan)", "Natural Soda"]
-    }
-  },
-  {
-    "id": "rice_wine_10L",
-    "name": {
-      "th": "น้ำข้าวหมากสด สูตรดั้งเดิม 10 ลิตร",
-      "en": "10L Fresh Fermented Rice Drink (Traditional)"
-    },
-    "image": "images/ferment/rice_wine/main_1.jpg",
-    "prepTime": {
-      "th": "45 นาที (เครื่อง) + หมัก 2-3 วัน",
-      "en": "45 mins (Machine) + 2-3 days fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["โปรไบโอติกไทย", "ช่วยนอนหลับ", "หวานหอมธรรมชาติ"],
-      "en": ["Thai Probiotics", "Sleep Aid", "Natural Sweetness"]
-    }
-  },
-  {
-    "id": "pineapple_wine_10L",
-    "name": {
-      "th": "ไวน์สัปปะรดโฮมเมด (หวานพอดี) 10 ลิตร",
-      "en": "10L Semi-Sweet Homemade Pineapple Wine"
-    },
-    "image": "images/ferment/pineapple_wine/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
-      "en": "30 mins (Machine) + 3-6 weeks fermentation"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["แอลกอฮอล์ ~11-12%", "หอมผลไม้", "Semi-Sweet"],
-      "en": ["~11-12% ABV", "Fruity Aroma", "Semi-Sweet"]
-    }
-  },
-  {
-    "id": "lychee_wine_10L",
-    "name": {
-      "th": "ไวน์ลิ้นจี่โฮมเมด (หวานพอดี) 10 ลิตร",
-      "en": "10L Semi-Sweet Homemade Lychee Wine"
-    },
-    "image": "images/ferment/lychee_wine/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
-      "en": "30 mins (Machine) + 3-6 weeks fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["แอลกอฮอล์ ~11-12%", "หอมลิ้นจี่", "หวานละมุน"],
-      "en": ["~11-12% ABV", "Lychee Aroma", "Smooth Sweetness"]
-    }
-  },
-  {
-    "id": "mulberry_wine_10L",
-    "name": {
-      "th": "ไวน์ลูกหม่อนโฮมเมด (หวานพอดี) 10 ลิตร",
-      "en": "10L Semi-Sweet Homemade Mulberry Wine"
-    },
-    "image": "images/ferment/mulberry_wine/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
-      "en": "30 mins (Machine) + 3-6 weeks fermentation"
-    },
-    "rating": "4.7",
-    "badges": {
-      "th": ["แอลกอฮอล์ ~11-12%", "ต้านอนุมูลอิสระ", "สีม่วงธรรมชาติ"],
-      "en": ["~11-12% ABV", "Antioxidant", "Natural Purple"]
-    }
-  },
-  {
-    "id": "tepache_10L",
-    "name": {
-      "th": "น้ำเดปาเช่ (Tepache) สูตรเม็กซิกัน 10 ลิตร",
-      "en": "Mexican Tepache (Fermented Pineapple Drink) 10L"
-    },
-    "image": "images/ferment/tepache/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมัก 2-3 วัน",
-      "en": "30 mins + 2-3 days fermentation"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["Zero Waste", "โปรไบโอติกธรรมชาติ", "โซดาผลไม้"],
-      "en": ["Zero Waste", "Natural Probiotics", "Fruit Soda"]
-    }
-  },
-  {
-    "id": "grape_wine_10L",
-    "name": {
-      "th": "ไวน์องุ่นโฮมเมด (หวานพอดี) 10 ลิตร",
-      "en": "10L Semi-Sweet Homemade Grape Wine"
-    },
-    "image": "images/ferment/grape_wine/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
-      "en": "30 mins (Machine) + 3-6 weeks fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["แอลกอฮอล์ ~11-12%", "สารต้านอนุมูลอิสระสูง", "Semi-Sweet"],
-      "en": ["~11-12% ABV", "High Antioxidants", "Semi-Sweet"]
-    }
-  },
-  {
-    "id": "apple_cider_10L",
-    "name": {
-      "th": "ฮาร์ดไซเดอร์แอปเปิ้ล (แอลกอฮอล์ ~4-5%) 10 ลิตร",
-      "en": "10L Hard Apple Cider (~4-5% ABV)"
-    },
-    "image": "images/ferment/apple_cider/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมัก 2-4 สัปดาห์",
-      "en": "30 mins + 2-4 weeks fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["ซ่าสดชื่น", "กลิ่นแอปเปิ้ล", "เครื่องดื่มยอดนิยม"],
-      "en": ["Crisp & Refreshing", "Apple Aroma", "Crowd Favorite"]
-    }
-  },
-  {
-    "id": "ginger_beer_10L",
-    "name": {
-      "th": "จินเจอร์เบียร์หมักธรรมชาติ (ขิงซ่า) 10 ลิตร",
-      "en": "10L Naturally Fermented Ginger Beer"
-    },
-    "image": "images/ferment/ginger_beer/main_1.jpg",
-    "prepTime": {
-      "th": "30 นาที + หมักบ่ม 3-7 วัน",
-      "en": "30 mins + 3-7 days fermentation"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["เผ็ดร้อนสดชื่น", "โซดาธรรมชาติ", "ขับลม"],
-      "en": ["Spicy & Refreshing", "Natural Soda", "Digestive Aid"]
-    }
-  },
-  {
-    "id": "milk_kefir_10L",
-    "name": {
-      "th": "นมเปรี้ยวคีเฟอร์ (Milk Kefir) 10 ลิตร",
-      "en": "10L Milk Kefir (Probiotic Cultured Milk)"
-    },
-    "image": "images/ferment/milk_kefir/main_1.jpg",
-    "prepTime": {
-      "th": "15 นาที + หมัก 24 ชม.",
-      "en": "15 mins + 24 hrs fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["โปรไบโอติกสูงมาก", "บำรุงลำไส้", "ครีมมี่"],
-      "en": ["Ultra-High Probiotics", "Gut Health", "Creamy"]
-    }
-  },
-  {
-    "id": "makgeolli_10L",
-    "name": {
-      "th": "มักกอลลี (สุราข้าวเกาหลี) 10 ลิตร",
-      "en": "10L Makgeolli (Korean Rice Wine)"
-    },
-    "image": "images/ferment/makgeolli/main_1.jpg",
-    "prepTime": {
-      "th": "45 นาที + หมัก 5-7 วัน",
-      "en": "45 mins + 5-7 days fermentation"
-    },
-    "rating": "4.8",
-    "badges": {
-      "th": ["แอลกอฮอล์ ~6-8%", "หอมหวานข้าว", "โปรไบโอติก"],
-      "en": ["~6-8% ABV", "Sweet Rice Aroma", "Probiotic"]
-    }
-  },
-  {
-    "id": "mead_10L",
-    "name": {
-      "th": "มีด (ไวน์น้ำผึ้ง) 10 ลิตร",
-      "en": "10L Mead (Honey Wine)"
-    },
-    "image": "images/ferment/mead/main_1.jpg",
-    "prepTime": {
-      "th": "20 นาที + หมัก 1-3 เดือน",
-      "en": "20 mins + 1-3 months fermentation"
-    },
-    "rating": "4.9",
-    "badges": {
-      "th": ["แอลกอฮอล์ ~10-14%", "น้ำผึ้งพรีเมียม", "ตำนานไวน์โบราณ"],
-      "en": ["~10-14% ABV", "Premium Honey", "Ancient Wine"]
-    }
+  "rating": "4.9",
+  "badges": {
+   "th": ["โปรไบโอติกสูง", "เปรี้ยวหวานสดชื่น", "สูตรสตรอว์เบอร์รี"],
+   "en": ["High Probiotics", "Sweet & Tangy", "Strawberry"]
   }
+ },
+ {
+  "id": "kombucha_10L",
+  "name": {
+   "th": "คอมบูชาสูตรดั้งเดิม 10 ลิตร",
+   "en": "10L Original Kombucha"
+  },
+  "image": "images/ferment/kombucha/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมัก 7-14 วัน",
+   "en": "30 mins + 7-14 days fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["ดีท็อกซ์", "โปรไบโอติก", "สดชื่น"],
+   "en": ["Detox", "Probiotics", "Refreshing"]
+  }
+ },
+ {
+  "id": "lacto_drink_10L",
+  "name": {
+   "th": "นมเปรี้ยวแลคโตบาซิลลัส สูตรแบบยากูลท์ 10 ลิตร",
+   "en": "10L Lactobacillus Probiotic Drink (Yakult Style)"
+  },
+  "image": "images/ferment/lacto_drink/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมัก 8-12 ชม.",
+   "en": "30 mins + 8-12 hrs fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["เสริมภูมิคุ้มกัน", "ย่อยง่าย", "โปรไบโอติก L. casei"],
+   "en": ["Boosts Immunity", "Easy Digestion", "L. casei Probiotics"]
+  }
+ },
+ {
+  "id": "water_kefir_fruit_10L",
+  "name": {
+   "th": "น้ำเคฟียร์ผลไม้ สูตรโซดาโปรไบโอติก 10 ลิตร",
+   "en": "10L Fruit Water Kefir - Probiotic Soda"
+  },
+  "image": "images/ferment/water_kefir/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมัก F1 24-48 ชม. + F2 12-24 ชม.",
+   "en": "30 mins + F1 24-48 hrs + F2 12-24 hrs"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["โปรไบโอติกหลากหลาย", "ไม่มีนม (Vegan)", "โซดาธรรมชาติ"],
+   "en": ["Diverse Probiotics", "Dairy-Free (Vegan)", "Natural Soda"]
+  }
+ },
+ {
+  "id": "rice_wine_10L",
+  "name": {
+   "th": "น้ำข้าวหมากสด สูตรดั้งเดิม 10 ลิตร",
+   "en": "10L Fresh Fermented Rice Drink (Traditional)"
+  },
+  "image": "images/ferment/rice_wine/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 2-3 วัน",
+   "en": "45 mins (Machine) + 2-3 days fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["โปรไบโอติกไทย", "ช่วยนอนหลับ", "หวานหอมธรรมชาติ"],
+   "en": ["Thai Probiotics", "Sleep Aid", "Natural Sweetness"]
+  }
+ },
+ {
+  "id": "pineapple_wine_10L",
+  "name": {
+   "th": "ไวน์สัปปะรดโฮมเมด (หวานพอดี) 10 ลิตร",
+   "en": "10L Semi-Sweet Homemade Pineapple Wine"
+  },
+  "image": "images/ferment/pineapple_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "หอมผลไม้", "Semi-Sweet"],
+   "en": ["~11-12% ABV", "Fruity Aroma", "Semi-Sweet"]
+  }
+ },
+ {
+  "id": "lychee_wine_10L",
+  "name": {
+   "th": "ไวน์ลิ้นจี่โฮมเมด (หวานพอดี) 10 ลิตร",
+   "en": "10L Semi-Sweet Homemade Lychee Wine"
+  },
+  "image": "images/ferment/lychee_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "หอมลิ้นจี่", "หวานละมุน"],
+   "en": ["~11-12% ABV", "Lychee Aroma", "Smooth Sweetness"]
+  }
+ },
+ {
+  "id": "mulberry_wine_10L",
+  "name": {
+   "th": "ไวน์ลูกหม่อนโฮมเมด (หวานพอดี) 10 ลิตร",
+   "en": "10L Semi-Sweet Homemade Mulberry Wine"
+  },
+  "image": "images/ferment/mulberry_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "ต้านอนุมูลอิสระ", "สีม่วงธรรมชาติ"],
+   "en": ["~11-12% ABV", "Antioxidant", "Natural Purple"]
+  }
+ },
+ {
+  "id": "tepache_10L",
+  "name": {
+   "th": "น้ำเดปาเช่ (Tepache) สูตรเม็กซิกัน 10 ลิตร",
+   "en": "Mexican Tepache (Fermented Pineapple Drink) 10L"
+  },
+  "image": "images/ferment/tepache/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมัก 2-3 วัน",
+   "en": "30 mins + 2-3 days fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["Zero Waste", "โปรไบโอติกธรรมชาติ", "โซดาผลไม้"],
+   "en": ["Zero Waste", "Natural Probiotics", "Fruit Soda"]
+  }
+ },
+ {
+  "id": "grape_wine_10L",
+  "name": {
+   "th": "ไวน์องุ่นโฮมเมด (หวานพอดี) 10 ลิตร",
+   "en": "10L Semi-Sweet Homemade Grape Wine"
+  },
+  "image": "images/ferment/grape_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "สารต้านอนุมูลอิสระสูง", "Semi-Sweet"],
+   "en": ["~11-12% ABV", "High Antioxidants", "Semi-Sweet"]
+  }
+ },
+ {
+  "id": "apple_cider_10L",
+  "name": {
+   "th": "ฮาร์ดไซเดอร์แอปเปิ้ล (แอลกอฮอล์ ~4-5%) 10 ลิตร",
+   "en": "10L Hard Apple Cider (~4-5% ABV)"
+  },
+  "image": "images/ferment/apple_cider/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมัก 2-4 สัปดาห์",
+   "en": "30 mins + 2-4 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["ซ่าสดชื่น", "กลิ่นแอปเปิ้ล", "เครื่องดื่มยอดนิยม"],
+   "en": ["Crisp & Refreshing", "Apple Aroma", "Crowd Favorite"]
+  }
+ },
+ {
+  "id": "ginger_beer_10L",
+  "name": {
+   "th": "จินเจอร์เบียร์หมักธรรมชาติ (ขิงซ่า) 10 ลิตร",
+   "en": "10L Naturally Fermented Ginger Beer"
+  },
+  "image": "images/ferment/ginger_beer/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที + หมักบ่ม 3-7 วัน",
+   "en": "30 mins + 3-7 days fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["เผ็ดร้อนสดชื่น", "โซดาธรรมชาติ", "ขับลม"],
+   "en": ["Spicy & Refreshing", "Natural Soda", "Digestive Aid"]
+  }
+ },
+ {
+  "id": "milk_kefir_10L",
+  "name": {
+   "th": "นมเปรี้ยวคีเฟอร์ (Milk Kefir) 10 ลิตร",
+   "en": "10L Milk Kefir (Probiotic Cultured Milk)"
+  },
+  "image": "images/ferment/milk_kefir/main_1.jpg",
+  "prepTime": {
+   "th": "15 นาที + หมัก 24 ชม.",
+   "en": "15 mins + 24 hrs fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["โปรไบโอติกสูงมาก", "บำรุงลำไส้", "ครีมมี่"],
+   "en": ["Ultra-High Probiotics", "Gut Health", "Creamy"]
+  }
+ },
+ {
+  "id": "makgeolli_10L",
+  "name": {
+   "th": "มักกอลลี (สุราข้าวเกาหลี) 10 ลิตร",
+   "en": "10L Makgeolli (Korean Rice Wine)"
+  },
+  "image": "images/ferment/makgeolli/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที + หมัก 5-7 วัน",
+   "en": "45 mins + 5-7 days fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~6-8%", "หอมหวานข้าว", "โปรไบโอติก"],
+   "en": ["~6-8% ABV", "Sweet Rice Aroma", "Probiotic"]
+  }
+ },
+ {
+  "id": "mead_10L",
+  "name": {
+   "th": "มีด (ไวน์น้ำผึ้ง) 10 ลิตร",
+   "en": "10L Mead (Honey Wine)"
+  },
+  "image": "images/ferment/mead/main_1.jpg",
+  "prepTime": {
+   "th": "20 นาที + หมัก 1-3 เดือน",
+   "en": "20 mins + 1-3 months fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~10-14%", "น้ำผึ้งพรีเมียม", "ตำนานไวน์โบราณ"],
+   "en": ["~10-14% ABV", "Premium Honey", "Ancient Wine"]
+  }
+ },
+ {
+  "id": "pale_ale_10L",
+  "name": {
+   "th": "เพลเอล (Pale Ale) 10 ลิตร",
+   "en": "10L Pale Ale"
+  },
+  "image": "images/ferment/pale_ale/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 2-3 สัปดาห์",
+   "en": "45 mins (Machine) + 2-3 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~5-6%", "หอมฮอปส์", "สไตล์อเมริกัน"],
+   "en": ["~5-6% ABV", "Hoppy Aroma", "American Style"]
+  }
+ },
+ {
+  "id": "ipa_10L",
+  "name": {
+   "th": "IPA (India Pale Ale) 10 ลิตร",
+   "en": "10L India Pale Ale (IPA)"
+  },
+  "image": "images/ferment/ipa/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 2-3 สัปดาห์",
+   "en": "45 mins (Machine) + 2-3 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~6-7%", "ขมเข้มข้น", "ฮอปส์จัดจ้าน"],
+   "en": ["~6-7% ABV", "Bold Bitterness", "Hop Forward"]
+  }
+ },
+ {
+  "id": "lager_10L",
+  "name": {
+   "th": "ลาเกอร์ (Lager) 10 ลิตร",
+   "en": "10L Lager Beer"
+  },
+  "image": "images/ferment/lager/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมักเย็น 4-6 สัปดาห์",
+   "en": "45 mins (Machine) + 4-6 weeks cold fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~4-5%", "สะอาดสดชื่น", "สไตล์เยอรมัน"],
+   "en": ["~4-5% ABV", "Clean & Crisp", "German Style"]
+  }
+ },
+ {
+  "id": "stout_10L",
+  "name": {
+   "th": "สเตาท์ (Stout) 10 ลิตร",
+   "en": "10L Stout Beer"
+  },
+  "image": "images/ferment/stout/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 3-4 สัปดาห์",
+   "en": "45 mins (Machine) + 3-4 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~5-6%", "สีเข้ม", "หอมมอลต์คั่ว"],
+   "en": ["~5-6% ABV", "Dark Color", "Roasted Malt Aroma"]
+  }
+ },
+ {
+  "id": "wheat_beer_10L",
+  "name": {
+   "th": "วีทเบียร์ (Hefeweizen) 10 ลิตร",
+   "en": "10L Wheat Beer (Hefeweizen)"
+  },
+  "image": "images/ferment/wheat_beer/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 2-3 สัปดาห์",
+   "en": "45 mins (Machine) + 2-3 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~5-6%", "หอมกล้วย", "สไตล์เยอรมัน"],
+   "en": ["~5-6% ABV", "Banana Aroma", "German Style"]
+  }
+ },
+ {
+  "id": "porter_10L",
+  "name": {
+   "th": "พอร์เตอร์ (Porter) 10 ลิตร",
+   "en": "10L Porter Beer"
+  },
+  "image": "images/ferment/porter/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 3-4 สัปดาห์",
+   "en": "45 mins (Machine) + 3-4 weeks fermentation"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~5-6%", "หอมช็อกโกแลต", "สไตล์อังกฤษ"],
+   "en": ["~5-6% ABV", "Chocolate Aroma", "English Style"]
+  }
+ },
+ {
+  "id": "belgian_ale_10L",
+  "name": {
+   "th": "เบลเยียมเอล (Belgian Ale) 10 ลิตร",
+   "en": "10L Belgian Ale"
+  },
+  "image": "images/ferment/belgian_ale/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 3-4 สัปดาห์",
+   "en": "45 mins (Machine) + 3-4 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~6-8%", "หอมเครื่องเทศ", "สไตล์เบลเยียม"],
+   "en": ["~6-8% ABV", "Spicy Aroma", "Belgian Style"]
+  }
+ },
+ {
+  "id": "saison_10L",
+  "name": {
+   "th": "เซซง (Saison/Farmhouse Ale) 10 ลิตร",
+   "en": "10L Saison (Farmhouse Ale)"
+  },
+  "image": "images/ferment/saison/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 3-4 สัปดาห์",
+   "en": "45 mins (Machine) + 3-4 weeks fermentation"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~5-7%", "แห้งสดชื่น", "สไตล์ฟาร์มเฮาส์"],
+   "en": ["~5-7% ABV", "Dry & Refreshing", "Farmhouse Style"]
+  }
+ },
+ {
+  "id": "brown_ale_10L",
+  "name": {
+   "th": "บราวน์เอล (Brown Ale) 10 ลิตร",
+   "en": "10L Brown Ale"
+  },
+  "image": "images/ferment/brown_ale/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 2-3 สัปดาห์",
+   "en": "45 mins (Machine) + 2-3 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~4-5%", "หอมนัทตี้", "รสกลมกล่อม"],
+   "en": ["~4-5% ABV", "Nutty Aroma", "Balanced Taste"]
+  }
+ },
+ {
+  "id": "pilsner_10L",
+  "name": {
+   "th": "พิลส์เนอร์ (Pilsner) 10 ลิตร",
+   "en": "10L Pilsner Beer"
+  },
+  "image": "images/ferment/pilsner/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมักเย็น 4-6 สัปดาห์",
+   "en": "45 mins (Machine) + 4-6 weeks cold fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~4-5%", "สีทองใส", "สไตล์เช็ก"],
+   "en": ["~4-5% ABV", "Golden Clear", "Czech Style"]
+  }
+ },
+ {
+  "id": "roselle_wine_10L",
+  "name": {
+   "th": "ไวน์กระเจี๊ยบโฮมเมด 10 ลิตร",
+   "en": "10L Homemade Roselle Wine"
+  },
+  "image": "images/ferment/roselle_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "สีแดงสวย", "เปรี้ยวหวาน"],
+   "en": ["~11-12% ABV", "Beautiful Red", "Sweet & Tart"]
+  }
+ },
+ {
+  "id": "mango_wine_10L",
+  "name": {
+   "th": "ไวน์มะม่วงโฮมเมด 10 ลิตร",
+   "en": "10L Homemade Mango Wine"
+  },
+  "image": "images/ferment/mango_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.7",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "หอมมะม่วง", "สีเหลืองทอง"],
+   "en": ["~11-12% ABV", "Mango Aroma", "Golden Yellow"]
+  }
+ },
+ {
+  "id": "passion_fruit_wine_10L",
+  "name": {
+   "th": "ไวน์เสาวรสโฮมเมด 10 ลิตร",
+   "en": "10L Homemade Passion Fruit Wine"
+  },
+  "image": "images/ferment/passion_fruit_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.8",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "หอมเสาวรส", "เปรี้ยวสดชื่น"],
+   "en": ["~11-12% ABV", "Passion Fruit Aroma", "Tangy & Refreshing"]
+  }
+ },
+ {
+  "id": "plum_wine_10L",
+  "name": {
+   "th": "ไวน์บ๊วย/พลัมโฮมเมด 10 ลิตร",
+   "en": "10L Homemade Plum Wine"
+  },
+  "image": "images/ferment/plum_wine/main_1.jpg",
+  "prepTime": {
+   "th": "30 นาที (เครื่อง) + หมัก 3-6 สัปดาห์",
+   "en": "30 mins (Machine) + 3-6 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~11-12%", "หอมบ๊วย", "รสละมุน"],
+   "en": ["~11-12% ABV", "Plum Aroma", "Smooth Taste"]
+  }
+ },
+ {
+  "id": "sake_10L",
+  "name": {
+   "th": "สาเกญี่ปุ่น 10 ลิตร",
+   "en": "10L Japanese Sake"
+  },
+  "image": "images/ferment/sake/main_1.jpg",
+  "prepTime": {
+   "th": "45 นาที (เครื่อง) + หมัก 3-4 สัปดาห์",
+   "en": "45 mins (Machine) + 3-4 weeks fermentation"
+  },
+  "rating": "4.9",
+  "badges": {
+   "th": ["แอลกอฮอล์ ~14-16%", "หอมข้าว", "สไตล์ญี่ปุ่น"],
+   "en": ["~14-16% ABV", "Rice Aroma", "Japanese Style"]
+  }
+ }
 ]
