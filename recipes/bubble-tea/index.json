@@ -408,12 +408,12 @@
   }
  },
  {
-  "id": "sesame_milk_tea_pearl_10L",
+  "id": "black_sesame_milk_tea_pearl_10L",
   "name": {
    "th": "ชานมงาดำไข่มุก 10 ลิตร",
    "en": "10L Black Sesame Milk Tea with Pearl"
   },
-  "image": "images/bubble-tea/sesame_milk_tea_pearl/main_1.jpg",
+  "image": "images/bubble-tea/black_sesame_milk_tea_pearl/main_1.jpg",
   "prepTime": {
    "th": "20 นาที (เตรียมไข่มุก) + 40 นาที (เครื่อง)",
    "en": "20 mins (prep pearls) + 40 mins (machine)"
