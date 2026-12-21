@@ -1,0 +1,552 @@
+{
+ "id": "lager_10L",
+ "icon": "🍺",
+ "category": "ferment",
+ "machineCompatible": true,
+ "description": "ลาเกอร์สไตล์เยอรมัน 10 ลิตร ใช้ Pilsner Malt 2.2kg + CaraPils 150g + ฮอปส์ Hallertau Mittelfrüh ต้ม Wort ที่ 100°C 60 นาที ลดอุณหภูมิเหลือ 10°C เติมยีสต์ Lager หมักเย็น 1-2 สัปดาห์ + Lagering 2-4 สัปดาห์ แอลกอฮอล์ ~4-5%",
+ "total_time": 40320,
+ "target_temp": 10,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_lager_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "ลาเกอร์ (Lager) สไตล์เยอรมัน 10 ลิตร",
+  "en": "German Lager Beer 10L"
+ },
+ "images": [
+  "images/ferment/lager/main_1.jpg",
+  "images/ferment/lager/main_2.jpg",
+  "images/ferment/lager/main_3.jpg",
+  "images/ferment/lager/main_4.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_lager",
+ "prepTime": {
+  "th": "90 นาที (เครื่องต้ม) + หมักเย็น 1-2 สัปดาห์ (Primary) + บ่มเย็น 2-4 สัปดาห์ (Lagering)",
+  "en": "90 mins (Machine Brew) + 1-2 weeks cold fermentation (Primary) + 2-4 weeks cold conditioning (Lagering)"
+ },
+ "cookTime": {
+  "th": "90 นาที (เครื่อง) + หมักเอง 4-6 สัปดาห์",
+  "en": "90 mins (Machine) + 4-6 weeks external fermentation"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.9",
+ "intro": {
+  "th": "เครื่อง AllDrinks System ช่วยคุณทำขั้นตอนที่สำคัญที่สุดของการทำลาเกอร์: การ Mash เมล็ดธัญพืชที่ 65°C เป็นเวลา 60 นาที, การต้ม Wort กับฮอปส์ Noble (Hallertau) ที่ 100°C เป็นเวลา 60 นาที, และที่สำคัญที่สุดคือ การลดอุณหภูมิ Wort ลงมาที่ 10°C อย่างรวดเร็ว! หลังจากเครื่องโอนถ่าย Wort ลงถังหมักให้คุณแล้ว คุณเพียงเติมยีสต์ Lager และควบคุมอุณหภูมิให้เย็น (10-12°C) เพื่อหมัก 1-2 สัปดาห์ ตามด้วยการบ่มเย็น (Lagering) ที่ 2-4°C อีก 2-4 สัปดาห์ จนได้ลาเกอร์ที่สะอาด สดชื่น และคมชัด",
+  "en": "The AllDrinks System handles the most critical parts of brewing a Lager: Mashing grains at 65°C for 60 mins, Boiling wort with Noble hops (Hallertau) at 100°C for 60 mins, and most importantly, Rapidly chilling the wort to exactly 10°C! After the machine transfers the wort to your fermentation vessel, simply add Lager yeast and maintain cold temperatures (10-12°C) for 1-2 weeks, followed by cold conditioning (Lagering) at 2-4°C for 2-4 weeks, resulting in a clean, crisp, and sharp Lager."
+ },
+ "benefits": {
+  "th": "ลาเกอร์มีกระบวนการหมักที่สะอาด (Clean fermentation) ทำให้รสชาติของมอลต์และฮอปส์โดดเด่นชัดเจน ดื่มแล้วสดชื่น คล่องคอ ไม่หนักท้อง เหมาะกับการดื่มคู่กับอาหารหลากหลายประเภท",
+  "en": "Lager undergoes a clean fermentation process, allowing the malt and hop flavors to shine clearly. It is refreshing, easy to drink, light on the stomach, and pairs well with a wide variety of foods."
+ },
+ "warnings": {
+  "th": "⚠️ ห้ามใช้ภาชนะโลหะที่ไม่ใช่ Food Grade ระหว่างหมัก ต้องรักษาความสะอาดอย่างเคร่งครัดเพื่อป้องกันการปนเปื้อน ระวังแรงดันก๊าซในขวดปิดแน่นอาจระเบิดได้ สตรีมีครรภ์และผู้ที่แพ้แอลกอฮอล์ควรหลีกเลี่ยง",
+  "en": "⚠️ Never use non-Food Grade metal containers during fermentation. Maintain strict hygiene to prevent contamination. Sealed bottles may explode from CO2 pressure. Pregnant women and those allergic to alcohol should avoid."
+ },
+ "nutrition": {
+  "calories": "45 kcal",
+  "carbs": "4 g",
+  "sugar": "0 g",
+  "protein": "1 g"
+ },
+ "ingredients": [
+  {
+   "name": { "th": "น้ำสะอาด (สำหรับ Mash + Sparge)", "en": "Clean water (for Mash + Sparge)" },
+   "amount": 15,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Pilsner Malt (เมล็ดมอลต์พื้นฐานสำหรับลาเกอร์)", "en": "Pilsner Malt (base malt for lager)" },
+   "amount": 2200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "CaraPils / Light Crystal Malt (สำหรับฟองและบอดี้)", "en": "CaraPils / Light Crystal Malt (for head retention and body)" },
+   "amount": 150,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Hallertau Mittelfrüh (สำหรับขมหลัก - 60 นาที)", "en": "Hallertau Mittelfrüh Hops (bittering - 60 mins)" },
+   "amount": 25,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Hallertau Mittelfrüh (สำหรับกลิ่นหอม - 15 นาที)", "en": "Hallertau Mittelfrüh Hops (aroma - 15 mins)" },
+   "amount": 15,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ยีสต์ Lager (เช่น Saflager W-34/70)", "en": "Lager yeast (e.g., Saflager W-34/70)" },
+   "amount": 22,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "น้ำตาลทราย (สำหรับ Carbonation ในขวด)", "en": "Priming sugar (for bottle carbonation)" },
+   "amount": 75,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 15,
+   "unit": "Liter",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": { "th": "เตรียมน้ำสำหรับ Mash", "en": "Prepare Mash Water" },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว (สำหรับ Mash)",
+    "en": "Start by adding {water} of clean water into the sterilized tank (for mashing)."
+   },
+   "descVariables": {
+    "water": { "amount": 15, "unit": "Liter", "scalable": true }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 68,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "อุ่นน้ำสำหรับ Mash (68°C)", "en": "Heat Water for Mash (68°C)" },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 68°C เพื่อเตรียมสำหรับ Mash (เมื่อใส่เมล็ดธัญพืชแล้ว อุณหภูมิจะลดลงเหลือ ~65°C)",
+    "en": "The machine heats water to 68°C to prepare for mashing (temperature will drop to ~65°C after adding grains)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ใส่เมล็ดมอลต์ในตะกร้า Mash", "en": "Add grains to Mash basket" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 68°C พร้อมแล้ว! กรุณาใส่เมล็ด Pilsner Malt {pilsner} และ CaraPils {carapils} ลงในตะกร้า Mash แล้วหย่อนลงในน้ำร้อน คนให้เข้ากันเพื่อป้องกันแป้งจับตัวเป็นก้อน เมื่อพร้อมแล้วกด OK",
+    "en": "✅ Temperature is ready at 68°C! Please add {pilsner} of Pilsner Malt and {carapils} of CaraPils into the mash basket, lower into hot water, and stir well to prevent dough balls. Press OK when ready."
+   },
+   "descVariables": {
+    "pilsner": { "amount": 2200, "unit": "Gram", "scalable": true },
+    "carapils": { "amount": 150, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 65,
+   "unit": "°C",
+   "duration": 60,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash - แปลงแป้งเป็นน้ำตาล (60 นาที)", "en": "Mash - Convert starch to sugar (60 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 65°C (±0.5°C) อย่างแม่นยำเป็นเวลา 60 นาที พร้อมระบบวนน้ำและกวนเบาๆ เพื่อให้เอนไซม์แปลงแป้งเป็นน้ำตาล",
+    "en": "Machine precisely maintains 65°C (±0.5°C) for 60 mins with gentle circulation and stirring, allowing enzymes to convert starch to sugar."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 5,
+   "function": "Heat Water",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash Out (75°C)", "en": "Mash Out (75°C)" },
+   "desc": {
+    "th": "เครื่องจะเพิ่มอุณหภูมิเป็น 75°C เพื่อหยุดการทำงานของเอนไซม์และเตรียมสำหรับ Lauter",
+    "en": "Machine raises temperature to 75°C to stop enzyme activity and prepare for lautering."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 6,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ยกตะกร้าเมล็ดออก (Lauter)", "en": "Remove grain basket (Lauter)" },
+   "desc": {
+    "th": "✅ Mash เสร็จสมบูรณ์แล้ว! กรุณายกตะกร้าเมล็ดออก (ปล่อยให้สะเด็ดน้ำ) แล้วกด OK เครื่องจะเริ่มต้ม Wort",
+    "en": "✅ Mash is complete! Please lift out the grain basket (let it drain) and press OK. The machine will start boiling the wort."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Heat Water",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้มน้ำ Wort ให้เดือด (100°C)", "en": "Boil Wort (100°C)" },
+   "desc": {
+    "th": "เครื่องจะต้มน้ำ Wort ให้เดือดที่ 100°C เพื่อเตรียมเพิ่มฮอปส์",
+    "en": "The machine boils the wort to 100°C to prepare for hop additions."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 8,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์ขม (Bittering Hops - 60 นาที)", "en": "Add Bittering Hops (60 mins)" },
+   "desc": {
+    "th": "✅ Wort เดือดแล้ว! กรุณาใส่ฮอปส์ Hallertau Mittelfrüh {bitter_hops} ลงไปเพื่อสร้างความขมพื้นฐานแบบคลาสสิก แล้วกด OK เครื่องจะเริ่มจับเวลา 60 นาที",
+    "en": "✅ Wort is boiling! Please add {bitter_hops} of Hallertau Mittelfrüh hops for classic base bitterness, then press OK. Machine will start 60-min timer."
+   },
+   "descVariables": {
+    "bitter_hops": { "amount": 25, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 9,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 45,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort (45 นาทีแรก)", "en": "Boil Wort (first 45 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 100°C (เดือดต่อเนื่อง) เป็นเวลา 45 นาที เพื่อสกัดความขมจากฮอปส์และฆ่าเชื้อ",
+    "en": "Machine maintains 100°C (rolling boil) for 45 mins to extract bitterness from hops and sterilize."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 10,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์กลิ่น (Aroma Hops - 15 นาที)", "en": "Add Aroma Hops (15 mins)" },
+   "desc": {
+    "th": "⏰ เหลือเวลาต้มอีก 15 นาที! กรุณาใส่ฮอปส์ Hallertau Mittelfrüh {aroma_hops} ลงไปเพื่อเพิ่มกลิ่นหอมดอกไม้/สมุนไพรแบบเยอรมัน แล้วกด OK",
+    "en": "⏰ 15 minutes left! Please add {aroma_hops} of Hallertau Mittelfrüh hops for German floral/herbal aroma, then press OK."
+   },
+   "descVariables": {
+    "aroma_hops": { "amount": 15, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 11,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 15,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort ต่อ (15 นาทีสุดท้าย)", "en": "Continue Boil (final 15 mins)" },
+   "desc": {
+    "th": "เครื่องจะต้มต่ออีก 15 นาทีเพื่อดึงกลิ่นหอมจากฮอปส์ Hallertau",
+    "en": "Machine continues boiling for 15 mins to extract Hallertau hop aroma."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 12,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "จบการต้ม (Flameout)", "en": "Flameout" },
+   "desc": {
+    "th": "✅ ต้มเสร็จสมบูรณ์! ปิดไฟ คนเป็นวงกลม (Whirlpool) เพื่อรวมตะกอนไว้ตรงกลาง แล้วกด OK เครื่องจะเริ่มลดอุณหภูมิ",
+    "en": "✅ Boil complete! Turn off heat, stir in circular motion (Whirlpool) to collect trub in the center, and press OK. Machine will start cooling."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 13,
+   "function": "Cool Down",
+   "target_value": 50,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ระบายความร้อน (รอเย็นถึง 50°C)", "en": "Cool Down (Wait until 50°C)" },
+   "desc": {
+    "th": "ปิดระบบทำความร้อน ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ พร้อมวนน้ำ รอจนอุณหภูมิลดลงเหลือ 50°C",
+    "en": "Turn off heater. Let the pot cool down naturally with water circulation until 50°C."
+   },
+   "descVariables": {},
+   "outputs_csv": "Valve_CIRC,Pump"
+  },
+  {
+   "step": 14,
+   "function": "Chill",
+   "target_value": 10,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ลดอุณหภูมิอย่างรวดเร็ว (เหลือ 10°C)", "en": "Rapidly Chill (to 10°C)" },
+   "desc": {
+    "th": "เปิดระบบขดท่อทองแดงและปั๊มจุ่มน้ำ เพื่อลดอุณหภูมิจาก 50°C ลงเหลือ 10°C อย่างรวดเร็ว พร้อมสำหรับเติมยีสต์ Lager (ร้อนเกิน 15°C = เสี่ยงต่อ off-flavors และยีสต์ทำงานผิดปกติ)",
+    "en": "Activate copper coil and submersible pump to rapidly cool from 50°C to 10°C, ready for Lager yeast (above 15°C = risk of off-flavors and yeast stress)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump"
+  },
+  {
+   "step": 15,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เตรียมถังหมักและยีสต์ Lager", "en": "Prepare Fermentation Vessel and Lager Yeast" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 10°C พร้อมแล้ว! กรุณาเตรียมถังหมักที่ฆ่าเชื้อแล้ว (Food Grade Plastic หรือ Glass) และยีสต์ Lager {yeast} (แนะนำให้ใช้ 2 ซองสำหรับ 10 ลิตร) เมื่อพร้อมแล้วกด OK เครื่องจะโอนถ่าย Wort ออกให้",
+    "en": "✅ Temperature is ready at 10°C! Please prepare a sterilized fermentation vessel (Food Grade Plastic or Glass) and {yeast} of Lager yeast (2 packets recommended for 10L). Press OK when ready, the machine will transfer out."
+   },
+   "descVariables": {
+    "yeast": { "amount": 22, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 16,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "โอน Wort ออกสู่ถังหมัก", "en": "Transfer Wort to Fermentation Vessel" },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่าย Wort ออกจากหม้อต้มไปยังถังหมัก กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+    "en": "System is transferring wort from the pot to the fermentation vessel. Please wait until the process is complete."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": { "th": "เตรียมหม้ออีนาเมลและเมล็ดมอลต์", "en": "Prepare enamel pot and grains" },
+   "desc": {
+    "th": "เตรียมหม้ออีนาเมลสีขาวขนาด 15-20 ลิตร วางบนเตาไฟฟ้า เติมน้ำสะอาด {water} ลงไป จุ่ม DS18B20 sensor ลงในหม้อ ชั่งเมล็ด Pilsner Malt {pilsner} และ CaraPils {carapils} ใส่ในตะกร้า Mash ไว้ข้างๆ",
+    "en": "Prepare a 15-20L white enamel pot on electric stove. Add {water} of clean water. Immerse DS18B20 sensor in pot. Weigh {pilsner} of Pilsner Malt and {carapils} of CaraPils into the mash basket nearby."
+   },
+   "descVariables": {
+    "water": { "amount": 15, "unit": "Liter", "scalable": true },
+    "pilsner": { "amount": 2200, "unit": "Gram", "scalable": true },
+    "carapils": { "amount": 150, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/lager/man_1.jpg",
+   "tips": {
+    "th": "💡 Pilsner Malt ให้รสชาติสะอาดและสว่าง ส่วน CaraPils ช่วยเพิ่มฟองและบอดี้เล็กน้อยโดยไม่เปลี่ยนสีมากนัก",
+    "en": "💡 Pilsner Malt provides a clean, bright flavor, while CaraPils helps with head retention and slight body without changing the color much."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": { "th": "Mash - แช่เมล็ดที่ 65°C เป็นเวลา 60 นาที", "en": "Mash - Steep grains at 65°C for 60 mins" },
+   "desc": {
+    "th": "เปิดเตาไฟฟ้าไฟกลาง-แรง คนน้ำให้ร้อน เมื่อ DS18B20 แสดงอุณหภูมิ 68°C หย่อนตะกร้าเมล็ดลงไป คนเบาๆ อุณหภูมิจะลดลงเหลือ ~65°C รักษาอุณหภูมิ 65°C (±1°C) ต่อเนื่อง 60 นาที คนเป็นระยะทุก 10 นาที",
+    "en": "Turn electric stove to medium-high heat. Stir water until hot. When DS18B20 shows 68°C, lower the grain basket in, stir gently. Temperature will drop to ~65°C. Maintain 65°C (±1°C) for 60 minutes, stirring every 10 minutes."
+   },
+   "descVariables": {},
+   "image": "images/ferment/lager/man_2.jpg",
+   "tips": {
+    "th": "💡 อุณหภูมิ 65°C ให้สมดุลที่ดีระหว่างน้ำตาลที่หมักได้สูง (High fermentability) ซึ่งจำเป็นสำหรับลาเกอร์ที่แห้งและสดชื่น (Dry and crisp)",
+    "en": "💡 65°C provides a good balance of highly fermentable sugars, which is essential for a dry and crisp Lager."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": true,
+   "title": { "th": "Mash Out และ Lauter - ยกตะกร้าออก", "en": "Mash Out and Lauter - Remove grain basket" },
+   "desc": {
+    "th": "เมื่อครบ 60 นาที เพิ่มอุณหภูมิเป็น 75°C (Mash Out) เพื่อหยุดการทำงานของเอนไซม์ รอ 5 นาที จากนั้นยกตะกร้าเมล็ดออก วางพักบนหม้อเพื่อให้ Wort ไหลลงมาให้หมด อย่าบีบตะกร้าแรงเกินไป",
+    "en": "After 60 minutes, raise temperature to 75°C (Mash Out) to stop enzyme activity. Wait 5 minutes, then lift out the grain basket and rest it on the pot to let wort drain completely. Don't squeeze too hard."
+   },
+   "descVariables": {},
+   "image": "images/ferment/lager/man_3.jpg",
+   "tips": {
+    "th": "💡 การไม่บีบตะกร้าแรงจะช่วยป้องกันไม่ให้เกิดความขมและรสฝาด (Astringency) จากแทนนินในเปลือกเมล็ด",
+    "en": "💡 Not squeezing the basket hard helps prevent bitterness and astringency from tannins in the grain husks."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": true,
+   "title": { "th": "Boil - ต้ม Wort กับฮอปส์ (60 นาที)", "en": "Boil - Boil wort with hops (60 mins)" },
+   "desc": {
+    "th": "ต้มน้ำ Wort ให้เดือดพล่านที่ 100°C เมื่อเดือดแล้ว: 1) ใส่ฮอปส์ Hallertau Mittelfrüh {bitter_hops} (60 นาที - ขม) 2) ต้มต่อ 45 นาที 3) ใส่ฮอปส์ Hallertau Mittelfrüh {aroma_hops} (15 นาที - กลิ่น) 4) ต้มต่อ 15 นาที 5) ปิดไฟ คนเป็นวงกลม (Whirlpool) ทิ้งไว้ 15 นาที",
+    "en": "Boil wort vigorously at 100°C. When boiling: 1) Add {bitter_hops} of Hallertau Mittelfrüh hops (60 mins - bittering) 2) Boil 45 mins 3) Add {aroma_hops} of Hallertau Mittelfrüh hops (15 mins - aroma) 4) Boil 15 mins 5) Turn off heat, stir in whirlpool, rest 15 mins."
+   },
+   "descVariables": {
+    "bitter_hops": { "amount": 25, "unit": "Gram", "scalable": true },
+    "aroma_hops": { "amount": 15, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/lager/man_4.jpg",
+   "tips": {
+    "th": "💡 Hallertau Mittelfrüh เป็นฮอปส์ Noble แบบดั้งเดิมของเยอรมัน ให้กลิ่นหอมดอกไม้ สมุนไพร และเครื่องเทศอ่อนๆ ที่สมบูรณ์แบบสำหรับลาเกอร์",
+    "en": "💡 Hallertau Mittelfrüh is a classic German Noble hop, providing perfect floral, herbal, and mild spicy aromas for a Lager."
+   }
+  },
+  {
+   "step": 5,
+   "scalable": true,
+   "title": { "th": "ลดอุณหภูมิเหลือ 10°C (สำคัญมากสำหรับ Lager!)", "en": "Cool down to 10°C (Crucial for Lager!)" },
+   "desc": {
+    "th": "ปิดเตาไฟฟ้า ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ คนเป็นระยะ ดู DS18B20 sensor อย่างต่อเนื่อง เมื่ออุณหภูมิลดเหลือ 50°C ย้ายหม้อไปวางในอ่างน้ำแข็งเพื่อเร่งการเย็นตัว เมื่อ DS18B20 แสดง 10°C พร้อมเติมยีสต์ (ร้อนเกิน 15°C = ยีสต์ Lager สร้าง off-flavors เช่น Diacetyl)",
+    "en": "Turn off electric stove. Let pot cool naturally, stirring occasionally. Watch DS18B20 sensor continuously. When temperature drops to 50°C, move pot to an ice water bath to speed cooling. When DS18B20 shows 10°C, ready for yeast (above 15°C = Lager yeast produces off-flavors like Diacetyl)."
+   },
+   "descVariables": {},
+   "image": "images/ferment/lager/man_5.jpg",
+   "tips": {
+    "th": "💡 การเย็นตัวเร็ว (Rapid Chill) เป็นหัวใจของลาเกอร์ ช่วยตกตะกอนโปรตีน (Cold Break) ได้ดี และป้องกันไม่ให้เชื้อโรคเจริญเติบโตก่อนที่ยีสต์จะเริ่มทำงาน",
+    "en": "💡 Rapid chilling is the heart of lager brewing. It promotes a good cold break (protein coagulation) and prevents bacterial growth before yeast can start working."
+   }
+  },
+  {
+   "step": 6,
+   "scalable": true,
+   "title": { "th": "เติมยีสต์และเริ่มหมักเย็น (Primary Fermentation)", "en": "Add yeast and start Cold Primary Fermentation" },
+   "desc": {
+    "th": "เมื่อ DS18B20 แสดง 10°C: 1) เท Wort ลงถังหมัก Food Grade จากที่สูงเพื่อเพิ่มออกซิเจน 2) โรยยีสต์ Lager {yeast} บนผิวหน้า 3) ปิดฝาถังด้วย Airlock 4) วางในที่ควบคุมอุณหภูมิ 10-12°C หมัก 1-2 สัปดาห์ ฟองจะเริ่มเกิดภายใน 24-48 ชั่วโมง (ช้ากว่า Ale)",
+    "en": "When DS18B20 shows 10°C: 1) Pour wort into sterilized Food Grade fermentation vessel from height to aerate 2) Sprinkle {yeast} of Lager yeast on surface 3) Seal with Airlock 4) Place in temperature-controlled environment at 10-12°C. Ferment 1-2 weeks. Bubbling will start within 24-48 hours (slower than Ale)."
+   },
+   "descVariables": {
+    "yeast": { "amount": 22, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/lager/man_6.jpg",
+   "tips": {
+    "th": "💡 ยีสต์ Lager (เช่น W-34/70) ทำงานได้ดีที่สุดที่ 10-12°C การใช้ยีสต์ปริมาณมาก (2 ซองสำหรับ 10 ลิตร) ช่วยให้เริ่มหมักได้เร็วและลดความเสี่ยงของ off-flavors",
+    "en": "💡 Lager yeast (e.g., W-34/70) performs best at 10-12°C. Using a high yeast quantity (2 packets for 10L) ensures a fast start and reduces the risk of off-flavors."
+   }
+  },
+  {
+   "step": 7,
+   "scalable": true,
+   "title": { "th": "การบ่มเย็น (Lagering) - ขั้นตอนกำหนดตัวตน", "en": "Lagering - The Defining Step" },
+   "desc": {
+    "th": "หลังจาก Primary Fermentation 1-2 สัปดาห์ (เมื่อฟองช้าลงมาก): ย้ายถังหมักไปยังที่ที่มีอุณหภูมิต่ำมาก (2-4°C) เช่น ตู้เย็นหมักเบียร์ ทิ้งไว้ 2-4 สัปดาห์ ขั้นตอนนี้เรียกว่า 'Lagering' (ภาษาเยอรมันแปลว่า 'เก็บรักษา') ซึ่งช่วยให้ยีสต์ทำความสะอาดรสชาติ (Diacetyl rest) และตะกอนตกลงก้นถัง ทำให้เบียร์ใสและรสชาตินุ่มนวล",
+    "en": "After 1-2 weeks of Primary Fermentation (when bubbling slows significantly): Move the fermentation vessel to a very cold environment (2-4°C), such as a beer fridge. Leave for 2-4 weeks. This step is called 'Lagering' (German for 'to store'), which allows yeast to clean up flavors (Diacetyl rest) and sediment to drop, making the beer clear and smooth."
+   },
+   "descVariables": {},
+   "image": "images/ferment/lager/man_7.jpg",
+   "tips": {
+    "th": "💡 ยิ่ง Lagering นาน (ภายในขอบเขต 2-8 สัปดาห์) เบียร์ยิ่งใสและรสชาติยิ่งสะอาด (Clean) นี่คือความแตกต่างหลักระหว่าง Ale และ Lager",
+    "en": "💡 The longer the Lagering (within 2-8 weeks), the clearer and cleaner the beer tastes. This is the main difference between Ale and Lager."
+   }
+  },
+  {
+   "step": 8,
+   "scalable": true,
+   "title": { "th": "บรรจุขวดและ Carbonation", "en": "Bottle and Carbonation" },
+   "desc": {
+    "th": "เมื่อเบียร์ใสและฟองหยุดสนิท: 1) ละลายน้ำตาลทราย {priming_sugar} ในน้ำร้อน 200ml ปล่อยให้เย็น 2) ใช้สายยางดูด (Racking) เบียร์ใสส่วนบนลงขวดแก้วที่ฆ่าเชื้อแล้ว (ทิ้งตะกอนยีสต์ก้นถัง) 3) แบ่งน้ำตาลที่ละลายแล้วใส่แต่ละขวด 4) ปิดฝาขวดทันที",
+    "en": "When beer is clear and bubbling has stopped: 1) Dissolve {priming_sugar} of sugar in 200ml hot water, let cool 2) Use siphon hose (Racking) to transfer clear beer from top into sterilized glass bottles (leave yeast sediment at bottom) 3) Divide dissolved sugar into each bottle 4) Cap bottles immediately."
+   },
+   "descVariables": {
+    "priming_sugar": { "amount": 75, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/lager/man_8.jpg",
+   "tips": {
+    "th": "💡 น้ำตาล 75g สำหรับเบียร์ 10 ลิตร จะให้ Carbonation ประมาณ 2.6-2.8 volumes ซึ่งสูงกว่า Ale เล็กน้อย เพื่อให้ได้ฟองที่ละเอียดและความซ่าที่สดชื่นแบบลาเกอร์",
+    "en": "💡 75g sugar for 10L beer gives about 2.6-2.8 volumes of carbonation, slightly higher than Ale, to achieve the fine foam and crisp fizz typical of a Lager."
+   }
+  },
+  {
+   "step": 9,
+   "scalable": true,
+   "title": { "th": "บ่มขวดและเสิร์ฟ (Conditioning)", "en": "Bottle Conditioning and Serving" },
+   "desc": {
+    "th": "เก็บขวดเบียร์ที่อุณหภูมิห้อง 18-20°C นาน 2-3 สัปดาห์ เพื่อให้ยีสต์ที่เหลือสร้าง CO2 (Carbonation) จากนั้นย้ายไปแช่ตู้เย็น 4-7°C นานอย่างน้อย 1 สัปดาห์เพื่อให้เบียร์ใสและรสชาติกลมกล่อม ลาเกอร์ของคุณพร้อมเสิร์ฟแล้ว! เสิร์ฟที่ 4-7°C ในแก้ว Pilsner หรือ Mug จะได้รับประสบการณ์ที่ดีที่สุด",
+    "en": "Store bottled beer at room temperature 18-20°C for 2-3 weeks to let remaining yeast create CO2 (Carbonation). Then move to fridge at 4-7°C for at least 1 week to clarify and smooth flavors. Your Lager is ready to serve! Serve at 4-7°C in a Pilsner glass or Mug for the best experience."
+   },
+   "descVariables": {},
+   "image": "images/ferment/lager/man_9.jpg",
+   "tips": {
+    "th": "💡 ลาเกอร์โฮมเมดวิธีนี้จะมีแอลกอฮอล์ประมาณ 4-5% ABV, IBU ~20-25 (ขมน้อยถึงปานกลาง) และรสชาติสะอาด สดชื่น ควรดื่มภายใน 3-6 เดือนเพื่อให้ได้ความสดใหม่สูงสุด",
+    "en": "💡 This homemade Lager will have ~4-5% ABV, IBU ~20-25 (low to medium bitterness), and a clean, crisp flavor. Best consumed within 3-6 months for maximum freshness."
+   }
+  }
+ ]
+}
