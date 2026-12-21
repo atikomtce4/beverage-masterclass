@@ -1,0 +1,561 @@
+{
+ "id": "ipa_10L",
+ "icon": "🍺",
+ "category": "ferment",
+ "machineCompatible": true,
+ "description": "India Pale Ale (IPA) สไตล์อเมริกัน 10 ลิตร ใช้ Pale Malt 2.5kg + Crystal Malt 200g + ฮอปส์ Magnum (ขม), Mosaic & Citra (หอม) ต้ม Wort ที่ 100°C 60 นาที ลดอุณหภูมิเหลือ 20°C เติมยีสต์ Ale หมัก 7-14 วัน แอลกอฮอล์ ~6-7% IBU ~50-65",
+ "total_time": 20160,
+ "target_temp": 20,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_ipa_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "อินเดียเพลเอล (IPA) สไตล์อเมริกัน 10 ลิตร",
+  "en": "American India Pale Ale (IPA) 10L"
+ },
+ "images": [
+  "images/ferment/ipa/main_1.jpg",
+  "images/ferment/ipa/main_2.jpg",
+  "images/ferment/ipa/main_3.jpg",
+  "images/ferment/ipa/main_4.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_ipa",
+ "prepTime": {
+  "th": "90 นาที (เครื่องต้ม+หมัก) + หมัก 7-14 วัน (Primary) + 2 สัปดาห์ (Carbonation)",
+  "en": "90 mins (Machine Brew) + 7-14 days (Primary) + 2 weeks (Carbonation)"
+ },
+ "cookTime": {
+  "th": "90 นาที (เครื่อง) + หมักเอง 3-4 สัปดาห์",
+  "en": "90 mins (Machine) + 3-4 weeks external fermentation"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.9",
+ "intro": {
+  "th": "เครื่อง AllDrinks System ช่วยคุณทำขั้นตอนที่สำคัญที่สุดของการทำ IPA: การ Mash เมล็ดธัญพืชที่ 65°C เป็นเวลา 60 นาที, การต้ม Wort กับฮอปส์ปริมาณมากที่ 100°C เป็นเวลา 60 นาที (แบ่งใส่ 3 ช่วงเวลา), และการลดอุณหภูมิ Wort ลงมาที่ 20°C อย่างรวดเร็วเพื่อรักษากลิ่นหอมของฮอปส์! หลังจากเครื่องโอนถ่าย Wort ลงถังหมักให้คุณแล้ว คุณเพียงเติมยีสต์ Ale และหมัก 7-14 วัน จนได้ IPA สไตล์อเมริกันที่หอมฮอปส์จัดจ้าน เข้มข้น แอลกอฮอล์ ~6-7%",
+  "en": "The AllDrinks System handles the most critical parts of brewing an IPA: Mashing grains at 65°C for 60 mins, Boiling wort with heavy hop additions at 100°C for 60 mins (timed additions), and Rapidly chilling the wort to exactly 20°C to preserve hop aroma! After the machine transfers the wort to your fermentation vessel, simply add Ale yeast and ferment for 7-14 days to achieve an American IPA with bold hop character, rich flavor, and ~6-7% ABV."
+ },
+ "benefits": {
+  "th": "IPA มีสารต้านอนุมูลอิสระจากฮอปส์และมอลต์ในปริมาณสูง ฮอปส์มีสรรพคุณช่วยผ่อนคลายและต้านการอักเสบ การหมักเองที่บ้านควบคุมคุณภาพและได้ความสดใหม่ของกลิ่นฮอปส์ที่หาได้ยากในเบียร์อุตสาหกรรม",
+  "en": "IPA contains high levels of antioxidants from hops and malt. Hops have relaxing and anti-inflammatory properties. Home brewing controls quality and delivers fresh hop aroma rarely found in industrial beers."
+ },
+ "warnings": {
+  "th": "⚠️ ห้ามใช้ภาชนะโลหะที่ไม่ใช่ Food Grade ระหว่างหมัก ต้องรักษาความสะอาดอย่างเคร่งครัดเพื่อป้องกันการปนเปื้อน ระวังแรงดันก๊าซในขวดปิดแน่นอาจระเบิดได้ สตรีมีครรภ์และผู้ที่แพ้แอลกอฮอล์ควรหลีกเลี่ยง",
+  "en": "⚠️ Never use non-Food Grade metal containers during fermentation. Maintain strict hygiene to prevent contamination. Sealed bottles may explode from CO2 pressure. Pregnant women and those allergic to alcohol should avoid."
+ },
+ "nutrition": {
+  "calories": "170 kcal",
+  "carbs": "14 g",
+  "sugar": "1 g",
+  "protein": "2 g"
+ },
+ "ingredients": [
+  {
+   "name": { "th": "น้ำสะอาด (สำหรับ Mash + Sparge)", "en": "Clean water (for Mash + Sparge)" },
+   "amount": 15,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Pale Malt (เมล็ดมอลต์พื้นฐาน)", "en": "Pale Malt (base malt)" },
+   "amount": 2500,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Crystal/Caramel Malt 60L (สำหรับสีและบอดี้)", "en": "Crystal/Caramel Malt 60L (for color and body)" },
+   "amount": 200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Magnum (สำหรับขมหลัก - 60 นาที)", "en": "Magnum Hops (bittering - 60 mins)" },
+   "amount": 30,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Mosaic (สำหรับกลิ่นหอม - 15 นาที)", "en": "Mosaic Hops (aroma/flavor - 15 mins)" },
+   "amount": 30,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Citra + Mosaic (สำหรับกลิ่นหอม - Flameout/Whirlpool)", "en": "Citra + Mosaic Hops (aroma - Flameout/Whirlpool)" },
+   "amount": 50,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ยีสต์ Ale (เช่น Safale US-05 หรือ S-04)", "en": "Ale yeast (e.g., Safale US-05 or S-04)" },
+   "amount": 11,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "น้ำตาลทราย (สำหรับ Carbonation ในขวด)", "en": "Priming sugar (for bottle carbonation)" },
+   "amount": 85,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 15,
+   "unit": "Liter",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": { "th": "เตรียมน้ำสำหรับ Mash", "en": "Prepare Mash Water" },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว (สำหรับ Mash)",
+    "en": "Start by adding {water} of clean water into the sterilized tank (for mashing)."
+   },
+   "descVariables": {
+    "water": { "amount": 15, "unit": "Liter", "scalable": true }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 68,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "อุ่นน้ำสำหรับ Mash (68°C)", "en": "Heat Water for Mash (68°C)" },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 68°C เพื่อเตรียมสำหรับ Mash (เมื่อใส่เมล็ดธัญพืชปริมาณมากแล้ว อุณหภูมิจะลดลงเหลือ ~65°C)",
+    "en": "The machine heats water to 68°C to prepare for mashing (temperature will drop to ~65°C after adding the larger grain bill)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ใส่เมล็ดมอลต์ในตะกร้า Mash", "en": "Add grains to Mash basket" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 68°C พร้อมแล้ว! กรุณาใส่เมล็ด Pale Malt {pale_malt} และ Crystal Malt {crystal_malt} ลงในตะกร้า Mash แล้วหย่อนลงในน้ำร้อน คนให้เข้ากันเพื่อป้องกันแป้งจับตัวเป็นก้อน เมื่อพร้อมแล้วกด OK",
+    "en": "✅ Temperature is ready at 68°C! Please add {pale_malt} of Pale Malt and {crystal_malt} of Crystal Malt into the mash basket, lower into hot water, and stir well to prevent dough balls. Press OK when ready."
+   },
+   "descVariables": {
+    "pale_malt": { "amount": 2500, "unit": "Gram", "scalable": true },
+    "crystal_malt": { "amount": 200, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 65,
+   "unit": "°C",
+   "duration": 60,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash - แปลงแป้งเป็นน้ำตาล (60 นาที)", "en": "Mash - Convert starch to sugar (60 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 65°C (±0.5°C) อย่างแม่นยำเป็นเวลา 60 นาที พร้อมระบบวนน้ำและกวนเบาๆ เพื่อให้เอนไซม์แปลงแป้งเป็นน้ำตาล",
+    "en": "Machine precisely maintains 65°C (±0.5°C) for 60 mins with gentle circulation and stirring, allowing enzymes to convert starch to sugar."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 5,
+   "function": "Heat Water",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash Out (75°C)", "en": "Mash Out (75°C)" },
+   "desc": {
+    "th": "เครื่องจะเพิ่มอุณหภูมิเป็น 75°C เพื่อหยุดการทำงานของเอนไซม์และเตรียมสำหรับ Lauter",
+    "en": "Machine raises temperature to 75°C to stop enzyme activity and prepare for lautering."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 6,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ยกตะกร้าเมล็ดออก (Lauter)", "en": "Remove grain basket (Lauter)" },
+   "desc": {
+    "th": "✅ Mash เสร็จสมบูรณ์แล้ว! กรุณายกตะกร้าเมล็ดออก (ปล่อยให้สะเด็ดน้ำ) แล้วกด OK เครื่องจะเริ่มต้ม Wort",
+    "en": "✅ Mash is complete! Please lift out the grain basket (let it drain) and press OK. The machine will start boiling the wort."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Heat Water",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้มน้ำ Wort ให้เดือด (100°C)", "en": "Boil Wort (100°C)" },
+   "desc": {
+    "th": "เครื่องจะต้มน้ำ Wort ให้เดือดที่ 100°C เพื่อเตรียมเพิ่มฮอปส์",
+    "en": "The machine boils the wort to 100°C to prepare for hop additions."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 8,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์ขม (Bittering Hops - 60 นาที)", "en": "Add Bittering Hops (60 mins)" },
+   "desc": {
+    "th": "✅ Wort เดือดแล้ว! กรุณาใส่ฮอปส์ Magnum {bitter_hops} ลงไปเพื่อสร้างความขมพื้นฐาน (IBU สูง) แล้วกด OK เครื่องจะเริ่มจับเวลา 60 นาที",
+    "en": "✅ Wort is boiling! Please add {bitter_hops} of Magnum hops for base bitterness (high IBU), then press OK. Machine will start 60-min timer."
+   },
+   "descVariables": {
+    "bitter_hops": { "amount": 30, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 9,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 45,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort (45 นาทีแรก)", "en": "Boil Wort (first 45 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 100°C (เดือดต่อเนื่อง) เป็นเวลา 45 นาที เพื่อสกัดความขมจากฮอปส์และฆ่าเชื้อ",
+    "en": "Machine maintains 100°C (rolling boil) for 45 mins to extract bitterness from hops and sterilize."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 10,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์กลิ่น (Aroma Hops - 15 นาที)", "en": "Add Aroma Hops (15 mins)" },
+   "desc": {
+    "th": "⏰ เหลือเวลาต้มอีก 15 นาที! กรุณาใส่ฮอปส์ Mosaic {aroma_hops_1} ลงไปเพื่อเพิ่มกลิ่นหอมผลไม้ แล้วกด OK",
+    "en": "⏰ 15 minutes left! Please add {aroma_hops_1} of Mosaic hops for fruity aroma, then press OK."
+   },
+   "descVariables": {
+    "aroma_hops_1": { "amount": 30, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 11,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 15,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort ต่อ (15 นาทีสุดท้าย)", "en": "Continue Boil (final 15 mins)" },
+   "desc": {
+    "th": "เครื่องจะต้มต่ออีก 15 นาทีเพื่อดึงกลิ่นหอมจากฮอปส์ Mosaic",
+    "en": "Machine continues boiling for 15 mins to extract Mosaic hop aroma."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 12,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Flameout - เพิ่มฮอปส์กลิ่นสุดท้าย", "en": "Flameout - Add final aroma hops" },
+   "desc": {
+    "th": "✅ ต้มเสร็จสมบูรณ์! ปิดไฟแล้วใส่ฮอปส์ Citra + Mosaic {aroma_hops_2} ส่วนสุดท้ายลงไป (Flameout/Whirlpool) คนเป็นวงกลมแล้วกด OK เครื่องจะเริ่มลดอุณหภูมิ",
+    "en": "✅ Boil complete! Turn off heat and add final {aroma_hops_2} of Citra + Mosaic hops (Flameout/Whirlpool). Stir in circular motion and press OK. Machine will start cooling."
+   },
+   "descVariables": {
+    "aroma_hops_2": { "amount": 50, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 13,
+   "function": "Cool Down",
+   "target_value": 50,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ระบายความร้อน (รอเย็นถึง 50°C)", "en": "Cool Down (Wait until 50°C)" },
+   "desc": {
+    "th": "ปิดระบบทำความร้อน ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ พร้อมวนน้ำ รอจนอุณหภูมิลดลงเหลือ 50°C",
+    "en": "Turn off heater. Let the pot cool down naturally with water circulation until 50°C."
+   },
+   "descVariables": {},
+   "outputs_csv": "Valve_CIRC,Pump"
+  },
+  {
+   "step": 14,
+   "function": "Chill",
+   "target_value": 20,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ลดอุณหภูมิอย่างรวดเร็ว (เหลือ 20°C)", "en": "Rapidly Chill (to 20°C)" },
+   "desc": {
+    "th": "เปิดระบบขดท่อทองแดงและปั๊มจุ่มน้ำ เพื่อลดอุณหภูมิจาก 50°C ลงเหลือ 20°C อย่างรวดเร็ว พร้อมสำหรับเติมยีสต์ Ale (ร้อนเกิน 25°C = ยีสต์เสียหาย และกลิ่นฮอปส์จะระเหย)",
+    "en": "Activate copper coil and submersible pump to rapidly cool from 50°C to 20°C, ready for Ale yeast (above 25°C = yeast damage and hop aroma loss)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump"
+  },
+  {
+   "step": 15,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เตรียมถังหมักและยีสต์", "en": "Prepare Fermentation Vessel and Yeast" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 20°C พร้อมแล้ว! กรุณาเตรียมถังหมักที่ฆ่าเชื้อแล้ว (Food Grade Plastic หรือ Glass) ยีสต์ Ale {yeast} เมื่อพร้อมแล้วกด OK เครื่องจะโอนถ่าย Wort ออกให้",
+    "en": "✅ Temperature is ready at 20°C! Please prepare a sterilized fermentation vessel (Food Grade Plastic or Glass), {yeast} of Ale yeast. Press OK when ready, the machine will transfer out."
+   },
+   "descVariables": {
+    "yeast": { "amount": 11, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 16,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "โอน Wort ออกสู่ถังหมัก", "en": "Transfer Wort to Fermentation Vessel" },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่าย Wort ออกจากหม้อต้มไปยังถังหมัก กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+    "en": "System is transferring wort from the pot to the fermentation vessel. Please wait until the process is complete."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": { "th": "เตรียมหม้ออีนาเมลและเมล็ดมอลต์", "en": "Prepare enamel pot and grains" },
+   "desc": {
+    "th": "เตรียมหม้ออีนาเมลสีขาวขนาด 15-20 ลิตร วางบนเตาไฟฟ้า เติมน้ำสะอาด {water} ลงไป จุ่ม DS18B20 sensor ลงในหม้อ (ปลาย sensor จุ่มในน้ำ แต่ตัวแสดงผลอยู่ขอบหม้อ) ชั่งเมล็ด Pale Malt {pale_malt} และ Crystal Malt {crystal_malt} ใส่ในตะกร้า Mash (ถุงตาถี่) ไว้ข้างๆ",
+    "en": "Prepare a 15-20L white enamel pot on electric stove. Add {water} of clean water. Immerse DS18B20 sensor in pot (sensor tip in water, display at pot edge). Weigh {pale_malt} of Pale Malt and {crystal_malt} of Crystal Malt into the mash basket (fine mesh bag) nearby."
+   },
+   "descVariables": {
+    "water": { "amount": 15, "unit": "Liter", "scalable": true },
+    "pale_malt": { "amount": 2500, "unit": "Gram", "scalable": true },
+    "crystal_malt": { "amount": 200, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/ipa/man_1.jpg",
+   "tips": {
+    "th": "💡 หม้ออีนาเมลสีขาวเหมาะมากเพราะไม่ทำปฏิกิริยากับ Wort ที่เป็นกรดอ่อนๆ และทำความสะอาดง่าย DS18B20 sensor ต้องจุ่มลึกประมาณ 10-15 ซม. จากก้นหม้อเพื่อวัดอุณหภูมิได้แม่นยำ",
+    "en": "💡 White enamel pot is ideal as it doesn't react with slightly acidic wort and is easy to clean. DS18B20 sensor should be immersed 10-15 cm from pot bottom for accurate temperature reading."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": { "th": "Mash - แช่เมล็ดที่ 65°C เป็นเวลา 60 นาที", "en": "Mash - Steep grains at 65°C for 60 mins" },
+   "desc": {
+    "th": "เปิดเตาไฟฟ้าไฟกลาง-แรง คนน้ำให้ร้อน เมื่อ DS18B20 แสดงอุณหภูมิ 68°C หย่อนตะกร้าเมล็ดลงไป คนเบาๆ อย่างทั่วถึงเพื่อไม่ให้แป้งจับตัวเป็นก้อน (Dough balls) อุณหภูมิจะลดลงเหลือ ~65°C รักษาอุณหภูมิ 65°C (±1°C) ต่อเนื่อง 60 นาที (ดูจาก DS18B20) คนเป็นระยะทุก 10 นาที",
+    "en": "Turn electric stove to medium-high heat. Stir water until hot. When DS18B20 shows 68°C, lower the grain basket in, stir gently but thoroughly to prevent dough balls. Temperature will drop to ~65°C. Maintain 65°C (±1°C) for 60 minutes (watch DS18B20), stirring every 10 minutes."
+   },
+   "descVariables": {},
+   "image": "images/ferment/ipa/man_2.jpg",
+   "tips": {
+    "th": "💡 อุณหภูมิ 65°C เป็นจุดที่เหมาะสมที่สุดสำหรับเอนไซม์ Beta-amylase และ Alpha-amylase ที่จะแปลงแป้งเป็นน้ำตาลที่หมักได้ (Fermentable sugars) เพื่อให้ได้แอลกอฮอล์ ~6-7% ตามสไตล์ IPA",
+    "en": "💡 65°C is the optimal temperature for Beta-amylase and Alpha-amylase enzymes to convert starch into fermentable sugars, aiming for ~6-7% ABV typical of an IPA."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": true,
+   "title": { "th": "Mash Out และ Lauter - ยกตะกร้าออก", "en": "Mash Out and Lauter - Remove grain basket" },
+   "desc": {
+    "th": "เมื่อครบ 60 นาที เพิ่มอุณหภูมิเป็น 75°C (Mash Out) เพื่อหยุดการทำงานของเอนไซม์ รอ 5 นาที จากนั้นยกตะกร้าเมล็ดออก วางพักบนหม้อเพื่อให้ Wort ไหลลงมาให้หมด (Lauter) อย่าบีบตะกร้าแรงเกินไปเพราะจะทำให้เบียร์ขมและขุ่นจากแทนนิน",
+    "en": "After 60 minutes, raise temperature to 75°C (Mash Out) to stop enzyme activity. Wait 5 minutes, then lift out the grain basket and rest it on the pot to let wort drain completely (Lauter). Don't squeeze the basket too hard as it will extract bitter tannins and make the beer cloudy."
+   },
+   "descVariables": {},
+   "image": "images/ferment/ipa/man_3.jpg",
+   "tips": {
+    "th": "💡 คุณสามารถ Sparge (ล้างเมล็ด) ด้วยน้ำร้อน 75°C อีก 4-5 ลิตร เพื่อเพิ่มปริมาณ Wort และดึงน้ำตาลที่เหลือออกจากเมล็ด แต่สำหรับสูตรนี้เราใช้ No-Sparge เพื่อความเรียบง่ายและรสชาติที่เข้มข้น (Full-bodied)",
+    "en": "💡 You can Sparge (rinse grains) with 4-5L of 75°C hot water to increase wort volume and extract remaining sugars, but this recipe uses No-Sparge for simplicity and a richer, full-bodied flavor."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": true,
+   "title": { "th": "Boil - ต้ม Wort กับฮอปส์ (60 นาที)", "en": "Boil - Boil wort with hops (60 mins)" },
+   "desc": {
+    "th": "ต้มน้ำ Wort ให้เดือดพล่านที่ 100°C (ดูจาก DS18B20) เมื่อเดือดแล้ว: 1) ใส่ฮอปส์ Magnum {bitter_hops} (60 นาที - ขมสูง) 2) ต้มต่อ 45 นาที 3) ใส่ฮอปส์ Mosaic {aroma_hops_1} (15 นาที - กลิ่นผลไม้) 4) ต้มต่อ 15 นาที 5) ปิดไฟ ใส่ฮอปส์ Citra + Mosaic {aroma_hops_2} (Flameout - กลิ่นหอมสดชื่น) คนเป็นวงกลม (Whirlpool) ทิ้งไว้ 15 นาที",
+    "en": "Boil wort vigorously at 100°C (watch DS18B20). When boiling: 1) Add {bitter_hops} of Magnum hops (60 mins - high bitterness) 2) Boil 45 mins 3) Add {aroma_hops_1} of Mosaic hops (15 mins - fruity aroma) 4) Boil 15 mins 5) Turn off heat, add {aroma_hops_2} of Citra + Mosaic hops (Flameout - fresh aroma), stir in whirlpool, rest 15 mins."
+   },
+   "descVariables": {
+    "bitter_hops": { "amount": 30, "unit": "Gram", "scalable": true },
+    "aroma_hops_1": { "amount": 30, "unit": "Gram", "scalable": true },
+    "aroma_hops_2": { "amount": 50, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/ipa/man_4.jpg",
+   "tips": {
+    "th": "💡 การเพิ่มฮอปส์ 3 ช่วงเวลา (60/15/Flameout) คือหัวใจของ IPA: ขมจาก Magnum ที่ 60 นาที, กลิ่นผลไม้จาก Mosaic ที่ 15 นาที, และกลิ่นหอมสดชื่นจาก Citra/Mosaic ที่ Flameout (ไม่โดนความร้อน = กลิ่นไม่ระเหย)",
+    "en": "💡 Adding hops at 3 time points (60/15/Flameout) is the heart of an IPA: Bitterness from Magnum at 60 mins, fruity aroma from Mosaic at 15 mins, and fresh aroma from Citra/Mosaic at Flameout (no heat = aroma doesn't evaporate)."
+   }
+  },
+  {
+   "step": 5,
+   "scalable": true,
+   "title": { "th": "ลดอุณหภูมิเหลือ 20°C (สำคัญมาก!)", "en": "Cool down to 20°C (Crucial!)" },
+   "desc": {
+    "th": "ปิดเตาไฟฟ้า ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ คนเป็นระยะ ดู DS18B20 sensor อย่างต่อเนื่อง เมื่ออุณหภูมิลดเหลือ 50°C สามารถย้ายหม้อไปวางในอ่างน้ำเย็นเพื่อเร่งการเย็นตัว เมื่อ DS18B20 แสดง 20°C พร้อมเติมยีสต์ (ร้อนเกิน 25°C = ยีสต์เสียหาย และกลิ่นฮอปส์จะหายไป!) **ควรทำให้เย็นลงภายใน 30 นาทีเพื่อป้องกันการปนเปื้อนและรักษากลิ่น**",
+    "en": "Turn off electric stove. Let pot cool naturally, stirring occasionally. Watch DS18B20 sensor continuously. When temperature drops to 50°C, can move pot to cold water bath to speed cooling. When DS18B20 shows 20°C, ready for yeast (above 25°C = yeast damage and hop aroma loss!). **Should cool within 30 mins to prevent contamination and preserve aroma.**"
+   },
+   "descVariables": {},
+   "image": "images/ferment/ipa/man_5.jpg",
+   "tips": {
+    "th": "💡 นี่คือขั้นตอนที่สำคัญที่สุด! ยีสต์ Ale เสียหายที่อุณหภูมิ >25°C การเย็นตัวเร็วจะช่วยป้องกัน DMS (Dimethyl Sulfide) ที่ทำให้เบียร์มีกลิ่นข้าวโพดต้ม และรักษา volatile hop oils ไว้ได้สูงสุด",
+    "en": "💡 This is the most crucial step! Ale yeast is damaged at >25°C. Rapid cooling helps prevent DMS (cooked corn off-flavors) and preserves volatile hop oils to the maximum."
+   }
+  },
+  {
+   "step": 6,
+   "scalable": true,
+   "title": { "th": "เติมยีสต์และเริ่มหมัก (Primary Fermentation)", "en": "Add yeast and start Primary Fermentation" },
+   "desc": {
+    "th": "เมื่อ DS18B20 แสดง 20°C: 1) เท Wort ลงถังหมัก Food Grade (ผ่านการฆ่าเชื้อแล้ว) โดยเทจากที่สูงเพื่อเพิ่มออกซิเจน (Aeration) ซึ่งจำเป็นมากสำหรับ wort ที่มีความหนาแน่นสูง 2) โรยยีสต์ Ale {yeast} บนผิวหน้า 3) ปิดฝาถังด้วย Airlock เติมน้ำใน Airlock 4) วางที่อุณหภูมิห้อง 18-20°C หมัก 7-14 วัน",
+    "en": "When DS18B20 shows 20°C: 1) Pour wort into sterilized Food Grade fermentation vessel from height to aerate (crucial for high-gravity wort) 2) Sprinkle {yeast} of Ale yeast on surface 3) Seal with Airlock, fill airlock with water 4) Place at room temperature 18-20°C, ferment 7-14 days."
+   },
+   "descVariables": {
+    "yeast": { "amount": 11, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/ipa/man_6.jpg",
+   "tips": {
+    "th": "💡 การเท Wort จากที่สูง (Splash) ช่วยเพิ่มออกซิเจนที่จำเป็นสำหรับการเจริญเติบโตของยีสต์ในระยะแรก โดยเฉพาะใน IPA ที่มีแอลกอฮอล์สูงกว่าปกติ ยีสต์ US-05 ให้รสชาติสะอาดไม่บดบังกลิ่นฮอปส์",
+    "en": "💡 Pouring wort from height (Splash) adds oxygen necessary for initial yeast growth, especially crucial in higher-ABV IPAs. US-05 yeast provides a clean profile that doesn't mask hop aromas."
+   }
+  },
+  {
+   "step": 7,
+   "scalable": true,
+   "title": { "th": "Dry Hopping (แนะนำมากสำหรับ IPA)", "en": "Dry Hopping (Highly Recommended for IPA)" },
+   "desc": {
+    "th": "หลังจากหมัก Primary 5-7 วัน (เมื่อฟองเริ่มช้าลง แต่ยังไม่หยุดสนิท): ใส่ฮอปส์ Citra หรือ Mosaic เพิ่มอีก 30-40 กรัม ลงในถังหมักโดยตรง (Dry Hopping) ทิ้งไว้ 3-4 วัน ขั้นตอนนี้จะเพิ่มกลิ่นหอมสดชื่นของฮอปส์อย่างมหาศาล โดยไม่เพิ่มความขม ปิด Airlock และรอจนหมักเสร็จ",
+    "en": "After 5-7 days of Primary fermentation (when bubbling slows but hasn't stopped): Add 30-40g more Citra or Mosaic hops directly into the fermenter (Dry Hopping). Leave for 3-4 days. This step massively boosts fresh hop aroma without adding bitterness. Seal with Airlock and wait until fermentation completes."
+   },
+   "descVariables": {},
+   "image": "images/ferment/ipa/man_7.jpg",
+   "tips": {
+    "th": "💡 Dry Hopping ในช่วงท้ายของ Primary fermentation (Active Fermentation) ช่วยป้องกันไม่ให้กลิ่นหอมระเหยไปกับ CO2 และลดความเสี่ยงของการเกิด Hop Creep (การหมักต่อจากเอนไซม์ในฮอปส์)",
+    "en": "💡 Dry Hopping during late Primary fermentation (Active Fermentation) helps prevent aroma loss with CO2 and reduces the risk of Hop Creep (re-fermentation from hop enzymes)."
+   }
+  },
+  {
+   "step": 8,
+   "scalable": true,
+   "title": { "th": "บรรจุขวดและ Carbonation", "en": "Bottle and Carbonation" },
+   "desc": {
+    "th": "เมื่อฟองหยุดสนิทและเบียร์เริ่มใส (ประมาณ 14 วัน): 1) ละลายน้ำตาลทราย {priming_sugar} ในน้ำร้อน 200ml ปล่อยให้เย็น 2) ใช้สายยางดูด (Racking) เบียร์ใสส่วนบนลงขวดแก้วที่ฆ่าเชื้อแล้ว (ทิ้งตะกอนยีสต์และฮอปส์ก้นถัง) 3) แบ่งน้ำตาลที่ละลายแล้วใส่แต่ละขวด (หรือเทรวมแล้วคนเบาๆ) 4) ปิดฝาขวดทันที",
+    "en": "When bubbling has stopped and beer is clearing (about 14 days): 1) Dissolve {priming_sugar} of sugar in 200ml hot water, let cool 2) Use siphon hose (Racking) to transfer clear beer from top into sterilized glass bottles (leave yeast and hop sediment at bottom) 3) Divide dissolved sugar into each bottle (or add to bottling bucket and stir gently) 4) Cap bottles immediately."
+   },
+   "descVariables": {
+    "priming_sugar": { "amount": 85, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/ipa/man_8.jpg",
+   "tips": {
+    "th": "💡 น้ำตาล 85g สำหรับเบียร์ 10 ลิตร จะให้ Carbonation ประมาณ 2.5 volumes ซึ่งเหมาะสำหรับ IPA (อย่าใส่มากกว่านี้เพราะขวดอาจระเบิด!) ใช้ขวดเบียร์แก้วหนาเท่านั้น",
+    "en": "💡 85g sugar for 10L beer gives about 2.5 volumes of carbonation, perfect for IPA (don't add more or bottles may explode!). Use only thick glass beer bottles."
+   }
+  },
+  {
+   "step": 9,
+   "scalable": true,
+   "title": { "th": "บ่มขวดและเสิร์ฟ (Conditioning)", "en": "Bottle Conditioning and Serving" },
+   "desc": {
+    "th": "เก็บขวดเบียร์ที่อุณหภูมิห้อง 18-22°C นาน 2 สัปดาห์ เพื่อให้ยีสต์กินน้ำตาลและสร้าง CO2 (Carbonation) จากนั้นย้ายไปแช่ตู้เย็น 4-8°C นาน 1 สัปดาห์เพื่อให้เบียร์ใสและรสชาติกลมกล่อม IPA ของคุณพร้อมเสิร์ฟแล้ว! เสิร์ฟที่ 8-10°C ในแก้ว Pint หรือ Tulip จะได้รับกลิ่นหอมฮอปส์เต็มที่",
+    "en": "Store bottled beer at room temperature 18-22°C for 2 weeks to let yeast consume sugar and create CO2 (Carbonation). Then move to fridge at 4-8°C for 1 week to clarify and smooth flavors. Your IPA is ready to serve! Serve at 8-10°C in a Pint or Tulip glass to fully appreciate the hop aroma."
+   },
+   "descVariables": {},
+   "image": "images/ferment/ipa/man_9.jpg",
+   "tips": {
+    "th": "💡 IPA โฮมเมดวิธีนี้จะมีแอลกอฮอล์ประมาณ 6-7% ABV, IBU ~50-65 (ขมชัดเจน) และกลิ่นหอมฮอปส์ผลไม้เขตร้อนจาก Mosaic และ Citra ควรดื่มภายใน 1-2 เดือนหลังจากบรรจุขวด เพื่อให้ได้กลิ่นหอมที่สดใหม่ที่สุด",
+    "en": "💡 This homemade IPA will have ~6-7% ABV, IBU ~50-65 (distinct bitterness), and tropical fruit hop aroma from Mosaic and Citra. Best consumed within 1-2 months after bottling for the freshest hop aroma."
+   }
+  }
+ ]
+}
