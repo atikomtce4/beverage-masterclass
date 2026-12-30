@@ -1,0 +1,492 @@
+{
+ "id": "wheat_beer_10L",
+ "icon": "🌾",
+ "category": "ferment",
+ "machineCompatible": true,
+ "description": "วีทเบียร์สไตล์เยอรมัน (Hefeweizen) 10 ลิตร ใช้ Wheat Malt 1.2kg + Pilsner Malt 800g + ฮอปส์ Hallertau 15g ต้ม Wort ที่ 100°C 60 นาที ลดอุณหภูมิเหลือ 20°C เติมยีสต์ WB-06 หมัก 10-14 วัน ที่ 18-20°C แอลกอฮอล์ ~5-5.5%",
+ "total_time": 20160,
+ "target_temp": 20,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_wheat_beer_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "วีทเบียร์ (Hefeweizen) สไตล์เยอรมัน 10 ลิตร",
+  "en": "German Hefeweizen (Wheat Beer) 10L"
+ },
+ "images": [
+  "images/ferment/wheat_beer/main_1.jpg",
+  "images/ferment/wheat_beer/main_2.jpg",
+  "images/ferment/wheat_beer/main_3.jpg",
+  "images/ferment/wheat_beer/main_4.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_wheat_beer",
+ "prepTime": {
+  "th": "90 นาที (เครื่องต้ม) + หมัก 10-14 วัน (Primary) + 2 สัปดาห์ (Carbonation)",
+  "en": "90 mins (Machine Brew) + 10-14 days (Primary) + 2 weeks (Carbonation)"
+ },
+ "cookTime": {
+  "th": "90 นาที (เครื่อง) + หมักเอง 3-4 สัปดาห์",
+  "en": "90 mins (Machine) + 3-4 weeks external fermentation"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.9",
+ "intro": {
+  "th": "เครื่อง AllDrinks System ช่วยคุณทำขั้นตอนที่สำคัญที่สุดของการทำ Hefeweizen: การ Mash เมล็ดธัญพืชที่ 64°C เป็นเวลา 60 นาที (เพื่อให้ได้ความแห้งที่สมดุลกับรสผลไม้), การต้ม Wort กับฮอปส์เพียงเล็กน้อยที่ 100°C เป็นเวลา 60 นาที, และการลดอุณหภูมิ Wort ลงมาที่ 20°C อย่างรวดเร็ว! หลังจากเครื่องโอนถ่าย Wort ลงถังหมักให้คุณแล้ว คุณเพียงเติมยีสต์วีทเบียร์เฉพาะ (เช่น WB-06) และหมักที่ 18-20°C เป็นเวลา 10-14 วัน จนได้วีทเบียร์สีทองขุ่น หอมกลิ่นกล้วยและกานพลูอันเป็นเอกลักษณ์",
+  "en": "The AllDrinks System handles the most critical parts of brewing a Hefeweizen: Mashing grains at 64°C for 60 mins (for a dry finish to balance fruity esters), Boiling wort with minimal hops at 100°C for 60 mins, and Rapidly chilling the wort to exactly 20°C! After the machine transfers the wort to your fermentation vessel, simply add specific Wheat Beer yeast (e.g., WB-06) and ferment at 18-20°C for 10-14 days to achieve a hazy golden beer with signature banana and clove aromas."
+ },
+ "benefits": {
+  "th": "วีทเบียร์มีโปรตีนและวิตามินบีสูงจากมอลต์ข้าวสาลี ยีสต์วีทเบียร์ให้โพลีฟีนอลที่ช่วยในการย่อยอาหาร รสชาติที่สดชื่นและฟองที่หนานุ่มทำให้ดื่มง่ายและคล่องคอ",
+  "en": "Wheat beer is rich in protein and B vitamins from wheat malt. Wheat beer yeast provides polyphenols that aid digestion. The refreshing taste and thick, fluffy head make it highly drinkable and smooth."
+ },
+ "warnings": {
+  "th": "⚠️ ห้ามใช้ภาชนะโลหะที่ไม่ใช่ Food Grade ระหว่างหมัก ต้องรักษาความสะอาดอย่างเคร่งครัด มอลต์ข้าวสาลีอาจทำให้การกรองติดขัดได้ ควรคนเบาๆ ระวังแรงดันก๊าซในขวดปิดแน่นอาจระเบิดได้",
+  "en": "⚠️ Never use non-Food Grade metal containers during fermentation. Maintain strict hygiene. Wheat malt can cause stuck sparges; stir gently. Sealed bottles may explode from high CO2 pressure."
+ },
+ "nutrition": {
+  "calories": "155 kcal",
+  "carbs": "13 g",
+  "sugar": "2 g",
+  "protein": "2 g"
+ },
+ "ingredients": [
+  {
+   "name": { "th": "น้ำสะอาด (สำหรับ Mash + Sparge)", "en": "Clean water (for Mash + Sparge)" },
+   "amount": 13,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Wheat Malt (มอลต์ข้าวสาลี)", "en": "Wheat Malt" },
+   "amount": 1200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Pilsner Malt (มอลต์พิลส์เนอร์)", "en": "Pilsner Malt" },
+   "amount": 800,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Hallertau Mittelfrüh (สำหรับขมเล็กน้อย)", "en": "Hallertau Mittelfrüh Hops (for mild bittering)" },
+   "amount": 15,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ยีสต์วีทเบียร์ (เช่น Fermentis SafAle WB-06)", "en": "Wheat Beer Yeast (e.g., Fermentis SafAle WB-06)" },
+   "amount": 11,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "น้ำตาลทราย (สำหรับ Carbonation สูงในขวด)", "en": "Priming sugar (for high carbonation in bottles)" },
+   "amount": 95,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 13,
+   "unit": "Liter",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": { "th": "เตรียมน้ำสำหรับ Mash", "en": "Prepare Mash Water" },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว (สำหรับ Mash)",
+    "en": "Start by adding {water} of clean water into the sterilized tank (for mashing)."
+   },
+   "descVariables": {
+    "water": { "amount": 13, "unit": "Liter", "scalable": true }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 67,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "อุ่นน้ำสำหรับ Mash (67°C)", "en": "Heat Water for Mash (67°C)" },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 67°C เพื่อเตรียมสำหรับ Mash (เมื่อใส่เมล็ดธัญพืชแล้ว อุณหภูมิจะลดลงเหลือ ~64°C)",
+    "en": "The machine heats water to 67°C to prepare for mashing (temperature will drop to ~64°C after adding grains)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ใส่เมล็ดมอลต์ในตะกร้า Mash", "en": "Add grains to Mash basket" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 67°C พร้อมแล้ว! กรุณาใส่เมล็ด Wheat Malt {wheat} และ Pilsner Malt {pilsner} ลงในตะกร้า Mash แล้วหย่อนลงในน้ำร้อน คนให้เข้ากันอย่างเบามือเพื่อป้องกันแป้งจับตัวเป็นก้อน เมื่อพร้อมแล้วกด OK",
+    "en": "✅ Temperature is ready at 67°C! Please add {wheat} of Wheat Malt and {pilsner} of Pilsner Malt into the mash basket, lower into hot water, and stir gently to prevent dough balls. Press OK when ready."
+   },
+   "descVariables": {
+    "wheat": { "amount": 1200, "unit": "Gram", "scalable": true },
+    "pilsner": { "amount": 800, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 64,
+   "unit": "°C",
+   "duration": 60,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash - แปลงแป้งเป็นน้ำตาล (60 นาที)", "en": "Mash - Convert starch to sugar (60 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 64°C (±0.5°C) อย่างแม่นยำเป็นเวลา 60 นาที พร้อมระบบวนน้ำและกวนเบาๆ เพื่อให้ได้ความแห้ง (Dry finish) ที่สมดุลกับรสผลไม้จากยีสต์",
+    "en": "Machine precisely maintains 64°C (±0.5°C) for 60 mins with gentle circulation and stirring, ensuring a dry finish to balance the fruity yeast esters."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 5,
+   "function": "Heat Water",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash Out (75°C)", "en": "Mash Out (75°C)" },
+   "desc": {
+    "th": "เครื่องจะเพิ่มอุณหภูมิเป็น 75°C เพื่อหยุดการทำงานของเอนไซม์และเตรียมสำหรับ Lauter",
+    "en": "Machine raises temperature to 75°C to stop enzyme activity and prepare for lautering."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 6,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ยกตะกร้าเมล็ดออก (Lauter)", "en": "Remove grain basket (Lauter)" },
+   "desc": {
+    "th": "✅ Mash เสร็จสมบูรณ์แล้ว! กรุณายกตะกร้าเมล็ดออก (ปล่อยให้สะเด็ดน้ำ) แล้วกด OK เครื่องจะเริ่มต้ม Wort",
+    "en": "✅ Mash is complete! Please lift out the grain basket (let it drain) and press OK. The machine will start boiling the wort."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Heat Water",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้มน้ำ Wort ให้เดือด (100°C)", "en": "Boil Wort (100°C)" },
+   "desc": {
+    "th": "เครื่องจะต้มน้ำ Wort ให้เดือดที่ 100°C เพื่อเตรียมเพิ่มฮอปส์",
+    "en": "The machine boils the wort to 100°C to prepare for hop additions."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 8,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์ขม (Bittering Hops - 60 นาที)", "en": "Add Bittering Hops (60 mins)" },
+   "desc": {
+    "th": "✅ Wort เดือดแล้ว! กรุณาใส่ฮอปส์ Hallertau Mittelfrüh {hops} ลงไปเพื่อสร้างความขมเพียงเล็กน้อย แล้วกด OK เครื่องจะเริ่มจับเวลา 60 นาที",
+    "en": "✅ Wort is boiling! Please add {hops} of Hallertau Mittelfrüh hops for mild bitterness, then press OK. Machine will start 60-min timer."
+   },
+   "descVariables": {
+    "hops": { "amount": 15, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 9,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 60,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort (60 นาที)", "en": "Boil Wort (60 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 100°C (เดือดต่อเนื่อง) เป็นเวลา 60 นาที เพื่อสกัดความขมจากฮอปส์และฆ่าเชื้อ",
+    "en": "Machine maintains 100°C (rolling boil) for 60 mins to extract bitterness from hops and sterilize."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 10,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "จบการต้ม (Flameout)", "en": "Flameout" },
+   "desc": {
+    "th": "✅ ต้มเสร็จสมบูรณ์! ปิดไฟ คนเป็นวงกลม (Whirlpool) เพื่อรวมตะกอนไว้ตรงกลาง แล้วกด OK เครื่องจะเริ่มลดอุณหภูมิ",
+    "en": "✅ Boil complete! Turn off heat, stir in circular motion (Whirlpool) to collect trub in the center, and press OK. Machine will start cooling."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 11,
+   "function": "Cool Down",
+   "target_value": 50,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ระบายความร้อน (รอเย็นถึง 50°C)", "en": "Cool Down (Wait until 50°C)" },
+   "desc": {
+    "th": "ปิดระบบทำความร้อน ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ พร้อมวนน้ำ รอจนอุณหภูมิลดลงเหลือ 50°C",
+    "en": "Turn off heater. Let the pot cool down naturally with water circulation until 50°C."
+   },
+   "descVariables": {},
+   "outputs_csv": "Valve_CIRC,Pump"
+  },
+  {
+   "step": 12,
+   "function": "Chill",
+   "target_value": 20,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ลดอุณหภูมิอย่างรวดเร็ว (เหลือ 20°C)", "en": "Rapidly Chill (to 20°C)" },
+   "desc": {
+    "th": "เปิดระบบขดท่อทองแดงและปั๊มจุ่มน้ำ เพื่อลดอุณหภูมิจาก 50°C ลงเหลือ 20°C อย่างรวดเร็ว พร้อมสำหรับเติมยีสต์วีทเบียร์",
+    "en": "Activate copper coil and submersible pump to rapidly cool from 50°C to 20°C, ready for Wheat Beer yeast."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump"
+  },
+  {
+   "step": 13,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เตรียมถังหมักและยีสต์", "en": "Prepare Fermentation Vessel and Yeast" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 20°C พร้อมแล้ว! กรุณาเตรียมถังหมักที่ฆ่าเชื้อแล้ว (Food Grade Plastic หรือ Glass) และยีสต์วีทเบียร์ {yeast} เมื่อพร้อมแล้วกด OK เครื่องจะโอนถ่าย Wort ออกให้",
+    "en": "✅ Temperature is ready at 20°C! Please prepare a sterilized fermentation vessel (Food Grade Plastic or Glass) and {yeast} of Wheat Beer yeast. Press OK when ready, the machine will transfer out."
+   },
+   "descVariables": {
+    "yeast": { "amount": 11, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 14,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "โอน Wort ออกสู่ถังหมัก", "en": "Transfer Wort to Fermentation Vessel" },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่าย Wort ออกจากหม้อต้มไปยังถังหมัก กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+    "en": "System is transferring wort from the pot to the fermentation vessel. Please wait until the process is complete."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": { "th": "เตรียมหม้อสแตนเลสและเมล็ดมอลต์", "en": "Prepare stainless steel pot and grains" },
+   "desc": {
+    "th": "เตรียมหม้อสแตนเลสทรงสูงขนาด 15-20 ลิตร วางบนเตาไฟฟ้าอินดักชัน เติมน้ำสะอาด {water} ลงไป จุ่ม DS18B20 sensor ลงในหม้อ ชั่งเมล็ด Wheat Malt {wheat} และ Pilsner Malt {pilsner} ใส่ในตะกร้า Mash ไว้ข้างๆ",
+    "en": "Prepare a 15-20L tall stainless steel pot on an induction cooktop. Add {water} of clean water. Immerse DS18B20 sensor in pot. Weigh {wheat} of Wheat Malt and {pilsner} of Pilsner Malt into the mash basket nearby."
+   },
+   "descVariables": {
+    "water": { "amount": 13, "unit": "Liter", "scalable": true },
+    "wheat": { "amount": 1200, "unit": "Gram", "scalable": true },
+    "pilsner": { "amount": 800, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/wheat_beer/man_1.jpg",
+   "tips": {
+    "th": "💡 มอลต์ข้าวสาลีไม่มีเปลือก (Huskless) จึงทำให้การกรองติดขัดได้ง่าย การคนเบาๆ และใช้ตะกร้าตาถี่จะช่วยป้องกันปัญหานี้ได้",
+    "en": "💡 Wheat malt is huskless, making it prone to stuck sparges. Stirring gently and using a fine mesh basket will help prevent this issue."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": { "th": "Mash - แช่เมล็ดที่ 64°C เป็นเวลา 60 นาที", "en": "Mash - Steep grains at 64°C for 60 mins" },
+   "desc": {
+    "th": "เปิดเตาไฟฟ้าไฟกลาง-แรง คนน้ำให้ร้อน เมื่อ DS18B20 แสดงอุณหภูมิ 67°C หย่อนตะกร้าเมล็ดลงไป คนเบาๆ อุณหภูมิจะลดลงเหลือ ~64°C รักษาอุณหภูมิ 64°C (±1°C) ต่อเนื่อง 60 นาที คนเป็นระยะทุก 10 นาที",
+    "en": "Turn induction cooktop to medium-high heat. Stir water until hot. When DS18B20 shows 67°C, lower the grain basket in, stir gently. Temperature will drop to ~64°C. Maintain 64°C (±1°C) for 60 minutes, stirring every 10 minutes."
+   },
+   "descVariables": {},
+   "image": "images/ferment/wheat_beer/man_2.jpg",
+   "tips": {
+    "th": "💡 อุณหภูมิ 64°C ต่ำกว่าเบียร์ชนิดอื่นเล็กน้อย เพื่อให้ได้ Fermentable sugars สูงสุด ส่งผลให้เบียร์มี Finish ที่แห้ง (Dry) ซึ่งช่วยบาลานซ์กับความหวานและกลิ่นผลไม้จากยีสต์วีทเบียร์",
+    "en": "💡 64°C is slightly lower than other beers, maximizing fermentable sugars. This results in a dry finish, which perfectly balances the sweetness and fruity esters of wheat beer yeast."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": true,
+   "title": { "th": "Mash Out และ Lauter - ยกตะกร้าออก", "en": "Mash Out and Lauter - Remove grain basket" },
+   "desc": {
+    "th": "เมื่อครบ 60 นาที เพิ่มอุณหภูมิเป็น 75°C (Mash Out) เพื่อหยุดการทำงานของเอนไซม์ รอ 5 นาที จากนั้นยกตะกร้าเมล็ดออก วางพักบนหม้อเพื่อให้ Wort ไหลลงมาให้หมด อย่าบีบตะกร้าแรงเกินไป",
+    "en": "After 60 minutes, raise temperature to 75°C (Mash Out) to stop enzyme activity. Wait 5 minutes, then lift out the grain basket and rest it on the pot to let wort drain completely. Don't squeeze too hard."
+   },
+   "descVariables": {},
+   "image": "images/ferment/wheat_beer/man_3.jpg",
+   "tips": {
+    "th": "💡 Wort ของวีทเบียร์จะมีความขุ่นเล็กน้อยจากโปรตีนในข้าวสาลี ซึ่งเป็นเรื่องปกติและเป็นที่ต้องการในสไตล์ Hefeweizen",
+    "en": "💡 Wheat beer wort will be slightly hazy due to wheat proteins, which is normal and desired in the Hefeweizen style."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": true,
+   "title": { "th": "Boil - ต้ม Wort กับฮอปส์ (60 นาที)", "en": "Boil - Boil wort with hops (60 mins)" },
+   "desc": {
+    "th": "ต้มน้ำ Wort ให้เดือดพล่านที่ 100°C เมื่อเดือดแล้ว: ใส่ฮอปส์ Hallertau Mittelfrüh {hops} ลงไปทันที (60 นาที) ต้มต่อเนื่อง 60 นาที เพื่อสกัดความขมเพียงเล็กน้อย ปิดไฟ คนเป็นวงกลม (Whirlpool) ทิ้งไว้ 15 นาที",
+    "en": "Boil wort vigorously at 100°C. When boiling: Add {hops} of Hallertau Mittelfrüh hops immediately (60 mins). Boil continuously for 60 mins to extract mild bitterness. Turn off heat, stir in whirlpool, rest 15 mins."
+   },
+   "descVariables": {
+    "hops": { "amount": 15, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/wheat_beer/man_4.jpg",
+   "tips": {
+    "th": "💡 วีทเบียร์ไม่ต้องการกลิ่นฮอปส์ที่ฉูดฉาด ฮอปส์เพียงเล็กน้อยที่ 60 นาทีก็เพียงพอแล้ว เพื่อให้กลิ่นกล้วยและกานพลูจากยีสต์เป็นตัวเอก",
+    "en": "💡 Wheat beer doesn't need aggressive hop aromas. A small hop addition at 60 mins is enough, allowing the banana and clove notes from the yeast to be the star."
+   }
+  },
+  {
+   "step": 5,
+   "scalable": true,
+   "title": { "th": "ลดอุณหภูมิเหลือ 20°C", "en": "Cool down to 20°C" },
+   "desc": {
+    "th": "ปิดเตาไฟฟ้า ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ คนเป็นระยะ ดู DS18B20 sensor อย่างต่อเนื่อง เมื่ออุณหภูมิลดเหลือ 50°C ย้ายหม้อไปวางในอ่างน้ำแข็งเพื่อเร่งการเย็นตัว เมื่อ DS18B20 แสดง 20°C พร้อมเติมยีสต์",
+    "en": "Turn off induction cooktop. Let pot cool naturally, stirring occasionally. Watch DS18B20 sensor continuously. When temperature drops to 50°C, move pot to an ice water bath to speed cooling. When DS18B20 shows 20°C, ready for yeast."
+   },
+   "descVariables": {},
+   "image": "images/ferment/wheat_beer/man_5.jpg",
+   "tips": {
+    "th": "💡 การเย็นตัวเร็ว (Rapid Chill) ช่วยตกตะกอนโปรตีน (Cold Break) ได้ดี ซึ่งสำคัญมากสำหรับวีทเบียร์เพื่อให้ได้เนื้อสัมผัสที่เนียนนุ่ม",
+    "en": "💡 Rapid chilling promotes a good cold break (protein coagulation), which is especially important for wheat beer to achieve a smooth mouthfeel."
+   }
+  },
+  {
+   "step": 6,
+   "scalable": true,
+   "title": { "th": "เติมยีสต์และเริ่มหมัก (Primary Fermentation)", "en": "Add yeast and start Primary Fermentation" },
+   "desc": {
+    "th": "เมื่อ DS18B20 แสดง 20°C: 1) เท Wort ลงถังหมัก Food Grade จากที่สูงเพื่อเพิ่มออกซิเจน 2) โรยยีสต์วีทเบียร์ {yeast} (เช่น WB-06) บนผิวหน้า 3) ปิดฝาถังด้วย Airlock 4) วางที่อุณหภูมิ 18-20°C หมัก 10-14 วัน",
+    "en": "When DS18B20 shows 20°C: 1) Pour wort into sterilized Food Grade fermentation vessel from height to aerate 2) Sprinkle {yeast} of Wheat Beer yeast (e.g., WB-06) on surface 3) Seal with Airlock 4) Place at 18-20°C. Ferment 10-14 days."
+   },
+   "descVariables": {
+    "yeast": { "amount": 11, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/wheat_beer/man_6.jpg",
+   "tips": {
+    "th": "💡 อุณหภูมิการหมัก 18-20°C (สูงกว่า Ale ปกติเล็กน้อย) คือความลับที่ทำให้ยีสต์วีทเบียร์ผลิตเอสเทอร์กลิ่นกล้วย (Banana) และฟีนอลกลิ่นกานพลู (Clove) ออกมาได้อย่างสมบูรณ์แบบ",
+    "en": "💡 Fermenting at 18-20°C (slightly warmer than normal ales) is the secret to prompting wheat beer yeast to produce perfect banana esters and clove phenols."
+   }
+  },
+  {
+   "step": 7,
+   "scalable": true,
+   "title": { "th": "บรรจุขวดและ Carbonation", "en": "Bottle and Carbonation" },
+   "desc": {
+    "th": "เมื่อฟองหยุดสนิท (ประมาณ 14 วัน): 1) ละลายน้ำตาลทราย {priming_sugar} ในน้ำร้อน 200ml ปล่อยให้เย็น 2) ใช้สายยางดูด (Racking) เบียร์ใสส่วนบนลงขวดแก้วที่ฆ่าเชื้อแล้ว 3) แบ่งน้ำตาลที่ละลายแล้วใส่แต่ละขวด 4) ปิดฝาขวดทันที",
+    "en": "When bubbling has stopped (about 14 days): 1) Dissolve {priming_sugar} of sugar in 200ml hot water, let cool 2) Use siphon hose (Racking) to transfer clear beer from top into sterilized glass bottles 3) Divide dissolved sugar into each bottle 4) Cap bottles immediately."
+   },
+   "descVariables": {
+    "priming_sugar": { "amount": 95, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/wheat_beer/man_7.jpg",
+   "tips": {
+    "th": "💡 วีทเบียร์ต้องการคาร์บอนเนชั่นสูง (ประมาณ 3.0-3.5 volumes) เพื่อสร้างฟองสีขาวหนานุ่มที่เป็นเอกลักษณ์ น้ำตาล 95g สำหรับ 10 ลิตรคือปริมาณที่เหมาะสม",
+    "en": "💡 Wheat beer requires high carbonation (about 3.0-3.5 volumes) to create its signature thick, fluffy white head. 95g sugar for 10L is the ideal amount."
+   }
+  },
+  {
+   "step": 8,
+   "scalable": true,
+   "title": { "th": "บ่มขวดและเสิร์ฟ (Conditioning & Pouring)", "en": "Bottle Conditioning and Serving" },
+   "desc": {
+    "th": "เก็บขวดเบียร์ที่อุณหภูมิห้อง 18-20°C นาน 2-3 สัปดาห์ เพื่อให้ยีสต์สร้าง CO2 จากนั้นย้ายไปแช่ตู้เย็น 4-7°C นาน 1 สัปดาห์ วิธีเสิร์ฟแบบดั้งเดิม: เทเบียร์ 90% ลงแก้วทรงสูง (Weizen glass) อย่างเบามือ จากนั้นเขย่าขวดที่เหลืออีก 10% เพื่อให้ตะกอนยีสต์ลอยขึ้น แล้วเทตามลงไปเพื่อให้ได้ความขุ่นและรสชาติที่สมบูรณ์ เสิร์ฟที่ 6-8°C",
+    "en": "Store bottled beer at room temperature 18-20°C for 2-3 weeks to let yeast create CO2. Then move to fridge at 4-7°C for 1 week. Traditional pour: Pour 90% of the beer gently into a tall Weizen glass. Then swirl the remaining 10% in the bottle to suspend the yeast sediment, and pour it in to achieve the classic hazy look and full flavor. Serve at 6-8°C."
+   },
+   "descVariables": {},
+   "image": "images/ferment/wheat_beer/man_8.jpg",
+   "tips": {
+    "th": "💡 การเทแบบเหลือตะกอนยีสต์ (Hefe = ยีสต์) คือหัวใจของสไตล์นี้! ยีสต์ที่แขวนลอยอยู่จะให้วิตามินบี รสชาติที่ซับซ้อน และช่วยรักษาฟองให้หนานุ่มยาวนาน",
+    "en": "💡 Pouring with the yeast sediment (Hefe = yeast) is the heart of this style! The suspended yeast provides B vitamins, complex flavors, and helps maintain the thick, long-lasting foam."
+   }
+  }
+ ]
+}
