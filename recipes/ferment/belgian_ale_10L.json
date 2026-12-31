@@ -1,0 +1,539 @@
+{
+ "id": "belgian_ale_10L",
+ "icon": "🍺",
+ "category": "ferment",
+ "machineCompatible": true,
+ "description": "Belgian Ale สไตล์คลาสสิก 10 ลิตร ใช้ Pilsner Malt 2.0kg + Aromatic Malt 200g + น้ำตาลแคนดี้ 200g + ฮอปส์ Styrian Goldings ต้ม Wort ที่ 100°C 60 นาที ลดอุณหภูมิเหลือ 20°C เติมยีสต์ Belgian Ale หมัก 10-14 วัน แอลกอฮอล์ ~6-8%",
+ "total_time": 20160,
+ "target_temp": 20,
+ "baseVolume": 10,
+ "minVolume": 1,
+ "maxVolume": 20,
+ "machineFile": "FML_belgian_ale_10L.json",
+ "volumeUnit": {
+  "th": "ลิตร",
+  "en": "Liter"
+ },
+ "name": {
+  "th": "เบลเยียมเอล (Belgian Ale) สไตล์คลาสสิก 10 ลิตร",
+  "en": "Classic Belgian Ale 10L"
+ },
+ "images": [
+  "images/ferment/belgian_ale/main_1.jpg",
+  "images/ferment/belgian_ale/main_2.jpg",
+  "images/ferment/belgian_ale/main_3.jpg",
+  "images/ferment/belgian_ale/main_4.jpg"
+ ],
+ "videoUrl": "https://www.youtube.com/embed/placeholder_belgian_ale",
+ "prepTime": {
+  "th": "90 นาที (เครื่องต้ม) + หมัก 10-14 วัน (Primary) + 2 สัปดาห์ (Carbonation)",
+  "en": "90 mins (Machine Brew) + 10-14 days (Primary) + 2 weeks (Carbonation)"
+ },
+ "cookTime": {
+  "th": "90 นาที (เครื่อง) + หมักเอง 3-4 สัปดาห์",
+  "en": "90 mins (Machine) + 3-4 weeks external fermentation"
+ },
+ "servings": {
+  "th": "10 ลิตร",
+  "en": "10 Liters"
+ },
+ "rating": "4.8",
+ "intro": {
+  "th": "เครื่อง AllDrinks System ช่วยคุณทำขั้นตอนที่สำคัญที่สุดของการทำ Belgian Ale: การ Mash เมล็ดธัญพืชที่ 65°C เป็นเวลา 60 นาที, การต้ม Wort กับฮอปส์และน้ำตาลแคนดี้ที่ 100°C เป็นเวลา 60 นาที, และการลดอุณหภูมิ Wort ลงมาที่ 20°C อย่างรวดเร็ว! หลังจากเครื่องโอนถ่าย Wort ลงถังหมักให้คุณแล้ว คุณเพียงเติมยีสต์ Belgian Ale เฉพาะทางและหมักที่ 18-22°C เป็นเวลา 10-14 วัน จนได้เบียร์สีทองอำพัน หอมกลิ่นเครื่องเทศและผลไม้ (Esters & Phenols) แอลกอฮอล์ ~6-8% ที่มีบอดี้แห้งสะอาด (Dry Finish) ดื่มง่ายแต่ซับซ้อน",
+  "en": "The AllDrinks System handles the most critical parts of brewing a Belgian Ale: Mashing grains at 65°C for 60 mins, Boiling wort with hops and candi sugar at 100°C for 60 mins, and Rapidly chilling the wort to exactly 20°C! After the machine transfers the wort to your fermentation vessel, simply add specific Belgian Ale yeast and ferment at 18-22°C for 10-14 days to achieve a golden-amber beer with spicy and fruity notes (Esters & Phenols), ~6-8% ABV, and a clean, dry finish that is easy to drink yet complex."
+ },
+ "benefits": {
+  "th": "ยีสต์เบลเยียมให้โพลีฟีนอลและเอสเทอร์ที่เป็นประโยชน์ต่อระบบย่อยอาหาร น้ำตาลแคนดี้ช่วยให้เบียร์มีบอดี้เบาแต่แอลกอฮอล์สูง ดื่มแล้วสดชื่น ไม่หนักท้อง เหมาะกับการจับคู่กับอาหารหลากหลายประเภท",
+  "en": "Belgian yeast provides beneficial polyphenols and esters for digestion. Candi sugar allows for higher alcohol with a lighter body, making it refreshing and not heavy on the stomach, perfect for pairing with various foods."
+ },
+ "warnings": {
+  "th": "⚠️ ห้ามใช้ภาชนะโลหะที่ไม่ใช่ Food Grade ระหว่างหมัก ต้องรักษาความสะอาดอย่างเคร่งครัด เบียร์สไตล์เบลเยียมมีคาร์บอนเนชั่นสูง ระวังแรงดันก๊าซในขวดปิดแน่นอาจระเบิดได้ สตรีมีครรภ์และผู้ที่แพ้แอลกอฮอล์ควรหลีกเลี่ยง",
+  "en": "⚠️ Never use non-Food Grade metal containers during fermentation. Maintain strict hygiene. Belgian-style beers have high carbonation; sealed bottles may explode from CO2 pressure. Pregnant women and those allergic to alcohol should avoid."
+ },
+ "nutrition": {
+  "calories": "160 kcal",
+  "carbs": "12 g",
+  "sugar": "1 g",
+  "protein": "2 g"
+ },
+ "ingredients": [
+  {
+   "name": { "th": "น้ำสะอาด (สำหรับ Mash + Sparge)", "en": "Clean water (for Mash + Sparge)" },
+   "amount": 13,
+   "unit": "Liter",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Pilsner Malt (เมล็ดมอลต์พิลส์เนอร์)", "en": "Pilsner Malt (base malt)" },
+   "amount": 2000,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "Aromatic Malt หรือ Munich Malt (สำหรับกลิ่นหอมมอลต์)", "en": "Aromatic Malt or Munich Malt (for malty aroma)" },
+   "amount": 200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "น้ำตาลแคนดี้เบลเยียม (Belgian Candi Sugar) แบบใส", "en": "Belgian Candi Sugar (clear)" },
+   "amount": 200,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ฮอปส์ Styrian Goldings หรือ Saaz (สำหรับขมและกลิ่นหอม)", "en": "Styrian Goldings or Saaz Hops (for bittering and aroma)" },
+   "amount": 45,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "ยีสต์เบลเยียมเอล (เช่น Fermentis Safbrew BE-256 หรือ Lallemand Abbaye)", "en": "Belgian Ale Yeast (e.g., Fermentis Safbrew BE-256 or Lallemand Abbaye)" },
+   "amount": 11,
+   "unit": "Gram",
+   "scalable": true
+  },
+  {
+   "name": { "th": "น้ำตาลทราย (สำหรับ Carbonation สูงในขวด)", "en": "Priming sugar (for high carbonation in bottles)" },
+   "amount": 85,
+   "unit": "Gram",
+   "scalable": true
+  }
+ ],
+ "machineSteps": [
+  {
+   "step": 1,
+   "function": "Fill Water",
+   "target_value": 13,
+   "unit": "Liter",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": true,
+   "title": { "th": "เตรียมน้ำสำหรับ Mash", "en": "Prepare Mash Water" },
+   "desc": {
+    "th": "เริ่มด้วยการเติมน้ำสะอาด {water} ลงในถังที่ผ่านการฆ่าเชื้อแล้ว (สำหรับ Mash)",
+    "en": "Start by adding {water} of clean water into the sterilized tank (for mashing)."
+   },
+   "descVariables": {
+    "water": { "amount": 13, "unit": "Liter", "scalable": true }
+   },
+   "outputs_csv": "Valve_IN"
+  },
+  {
+   "step": 2,
+   "function": "Heat Water",
+   "target_value": 68,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "อุ่นน้ำสำหรับ Mash (68°C)", "en": "Heat Water for Mash (68°C)" },
+   "desc": {
+    "th": "เครื่องจะอุ่นน้ำที่อุณหภูมิ 68°C เพื่อเตรียมสำหรับ Mash (เมื่อใส่เมล็ดธัญพืชแล้ว อุณหภูมิจะลดลงเหลือ ~65°C)",
+    "en": "The machine heats water to 68°C to prepare for mashing (temperature will drop to ~65°C after adding grains)."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 3,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ใส่เมล็ดมอลต์ในตะกร้า Mash", "en": "Add grains to Mash basket" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 68°C พร้อมแล้ว! กรุณาใส่เมล็ด Pilsner Malt {pilsner} และ Aromatic Malt {aromatic} ลงในตะกร้า Mash แล้วหย่อนลงในน้ำร้อน คนให้เข้ากันเพื่อป้องกันแป้งจับตัวเป็นก้อน เมื่อพร้อมแล้วกด OK",
+    "en": "✅ Temperature is ready at 68°C! Please add {pilsner} of Pilsner Malt and {aromatic} of Aromatic Malt into the mash basket, lower into hot water, and stir well to prevent dough balls. Press OK when ready."
+   },
+   "descVariables": {
+    "pilsner": { "amount": 2000, "unit": "Gram", "scalable": true },
+    "aromatic": { "amount": 200, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 4,
+   "function": "Hold Temp",
+   "target_value": 65,
+   "unit": "°C",
+   "duration": 60,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash - แปลงแป้งเป็นน้ำตาล (60 นาที)", "en": "Mash - Convert starch to sugar (60 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 65°C (±0.5°C) อย่างแม่นยำเป็นเวลา 60 นาที พร้อมระบบวนน้ำและกวนเบาๆ เพื่อให้ได้ความสมดุลระหว่างบอดี้และความแห้ง (Dry Finish)",
+    "en": "Machine precisely maintains 65°C (±0.5°C) for 60 mins with gentle circulation and stirring, ensuring a balance between body and a dry finish."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump,Stir"
+  },
+  {
+   "step": 5,
+   "function": "Heat Water",
+   "target_value": 75,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "Mash Out (75°C)", "en": "Mash Out (75°C)" },
+   "desc": {
+    "th": "เครื่องจะเพิ่มอุณหภูมิเป็น 75°C เพื่อหยุดการทำงานของเอนไซม์และเตรียมสำหรับ Lauter",
+    "en": "Machine raises temperature to 75°C to stop enzyme activity and prepare for lautering."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 6,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ยกตะกร้าเมล็ดออก (Lauter)", "en": "Remove grain basket (Lauter)" },
+   "desc": {
+    "th": "✅ Mash เสร็จสมบูรณ์แล้ว! กรุณายกตะกร้าเมล็ดออก (ปล่อยให้สะเด็ดน้ำ) แล้วกด OK เครื่องจะเริ่มต้ม Wort",
+    "en": "✅ Mash is complete! Please lift out the grain basket (let it drain) and press OK. The machine will start boiling the wort."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 7,
+   "function": "Heat Water",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้มน้ำ Wort ให้เดือด (100°C)", "en": "Boil Wort (100°C)" },
+   "desc": {
+    "th": "เครื่องจะต้มน้ำ Wort ให้เดือดที่ 100°C เพื่อเตรียมเพิ่มฮอปส์",
+    "en": "The machine boils the wort to 100°C to prepare for hop additions."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater,Valve_CIRC,Pump"
+  },
+  {
+   "step": 8,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์ขม (Bittering Hops - 60 นาที)", "en": "Add Bittering Hops (60 mins)" },
+   "desc": {
+    "th": "✅ Wort เดือดแล้ว! กรุณาใส่ฮอปส์ Styrian Goldings {bitter_hops} ลงไปเพื่อสร้างความขมพื้นฐานที่นุ่มนวล แล้วกด OK เครื่องจะเริ่มจับเวลา 60 นาที",
+    "en": "✅ Wort is boiling! Please add {bitter_hops} of Styrian Goldings hops for smooth base bitterness, then press OK. Machine will start 60-min timer."
+   },
+   "descVariables": {
+    "bitter_hops": { "amount": 30, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 9,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 45,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort (45 นาทีแรก)", "en": "Boil Wort (first 45 mins)" },
+   "desc": {
+    "th": "เครื่องจะคงอุณหภูมิที่ 100°C (เดือดต่อเนื่อง) เป็นเวลา 45 นาที เพื่อสกัดความขมจากฮอปส์และฆ่าเชื้อ",
+    "en": "Machine maintains 100°C (rolling boil) for 45 mins to extract bitterness from hops and sterilize."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 10,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เพิ่มฮอปส์กลิ่นและน้ำตาลแคนดี้ (15 นาที)", "en": "Add Aroma Hops and Candi Sugar (15 mins)" },
+   "desc": {
+    "th": "⏰ เหลือเวลาต้มอีก 15 นาที! กรุณาใส่ฮอปส์ Styrian Goldings {aroma_hops} และน้ำตาลแคนดี้ {candi_sugar} ลงไป แล้วกด OK",
+    "en": "⏰ 15 minutes left! Please add {aroma_hops} of Styrian Goldings hops and {candi_sugar} of candi sugar, then press OK."
+   },
+   "descVariables": {
+    "aroma_hops": { "amount": 15, "unit": "Gram", "scalable": true },
+    "candi_sugar": { "amount": 200, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 11,
+   "function": "Hold Temp",
+   "target_value": 100,
+   "unit": "°C",
+   "duration": 15,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ต้ม Wort ต่อ (15 นาทีสุดท้าย)", "en": "Continue Boil (final 15 mins)" },
+   "desc": {
+    "th": "เครื่องจะต้มต่ออีก 15 นาทีเพื่อดึงกลิ่นหอมจากฮอปส์และทำให้น้ำตาลแคนดี้ละลายเข้ากันดี",
+    "en": "Machine continues boiling for 15 mins to extract hop aroma and ensure candi sugar dissolves and integrates well."
+   },
+   "descVariables": {},
+   "outputs_csv": "Heater (Hold),Valve_CIRC,Pump"
+  },
+  {
+   "step": 12,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "จบการต้ม (Flameout)", "en": "Flameout" },
+   "desc": {
+    "th": "✅ ต้มเสร็จสมบูรณ์! ปิดไฟ คนเป็นวงกลม (Whirlpool) เพื่อรวมตะกอนไว้ตรงกลาง แล้วกด OK เครื่องจะเริ่มลดอุณหภูมิ",
+    "en": "✅ Boil complete! Turn off heat, stir in circular motion (Whirlpool) to collect trub in the center, and press OK. Machine will start cooling."
+   },
+   "descVariables": {},
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 13,
+   "function": "Cool Down",
+   "target_value": 50,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ระบายความร้อน (รอเย็นถึง 50°C)", "en": "Cool Down (Wait until 50°C)" },
+   "desc": {
+    "th": "ปิดระบบทำความร้อน ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ พร้อมวนน้ำ รอจนอุณหภูมิลดลงเหลือ 50°C",
+    "en": "Turn off heater. Let the pot cool down naturally with water circulation until 50°C."
+   },
+   "descVariables": {},
+   "outputs_csv": "Valve_CIRC,Pump"
+  },
+  {
+   "step": 14,
+   "function": "Chill",
+   "target_value": 20,
+   "unit": "°C",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "ลดอุณหภูมิอย่างรวดเร็ว (เหลือ 20°C)", "en": "Rapidly Chill (to 20°C)" },
+   "desc": {
+    "th": "เปิดระบบขดท่อทองแดงและปั๊มจุ่มน้ำ เพื่อลดอุณหภูมิจาก 50°C ลงเหลือ 20°C อย่างรวดเร็ว พร้อมสำหรับเติมยีสต์เบลเยียม",
+    "en": "Activate copper coil and submersible pump to rapidly cool from 50°C to 20°C, ready for Belgian yeast."
+   },
+   "descVariables": {},
+   "outputs_csv": "Chiller,Valve_CIRC,Pump"
+  },
+  {
+   "step": 15,
+   "function": "User Alert",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "เตรียมถังหมักและยีสต์", "en": "Prepare Fermentation Vessel and Yeast" },
+   "desc": {
+    "th": "✅ อุณหภูมิ 20°C พร้อมแล้ว! กรุณาเตรียมถังหมักที่ฆ่าเชื้อแล้ว (Food Grade Plastic หรือ Glass) และยีสต์เบลเยียม {yeast} เมื่อพร้อมแล้วกด OK เครื่องจะโอนถ่าย Wort ออกให้",
+    "en": "✅ Temperature is ready at 20°C! Please prepare a sterilized fermentation vessel (Food Grade Plastic or Glass) and {yeast} of Belgian Ale yeast. Press OK when ready, the machine will transfer out."
+   },
+   "descVariables": {
+    "yeast": { "amount": 11, "unit": "Gram", "scalable": true }
+   },
+   "outputs_csv": "Buzzer"
+  },
+  {
+   "step": 16,
+   "function": "Transfer",
+   "target_value": 0,
+   "unit": "-",
+   "duration": 0,
+   "duration_unit": "minute",
+   "timeout": 0,
+   "timeout_unit": "minute",
+   "scalable": false,
+   "title": { "th": "โอน Wort ออกสู่ถังหมัก", "en": "Transfer Wort to Fermentation Vessel" },
+   "desc": {
+    "th": "ระบบกำลังโอนถ่าย Wort ออกจากหม้อต้มไปยังถังหมัก กรุณารอจนกว่ากระบวนการจะเสร็จสมบูรณ์",
+    "en": "System is transferring wort from the pot to the fermentation vessel. Please wait until the process is complete."
+   },
+   "descVariables": {},
+   "outputs_csv": "Transfer_Pump,Valve_OUT"
+  }
+ ],
+ "manualSteps": [
+  {
+   "step": 1,
+   "scalable": true,
+   "title": { "th": "เตรียมหม้อสแตนเลสและเมล็ดมอลต์", "en": "Prepare stainless steel pot and grains" },
+   "desc": {
+    "th": "เตรียมหม้อสแตนเลสทรงสูงขนาด 15-20 ลิตร วางบนเตาไฟฟ้าอินดักชัน เติมน้ำสะอาด {water} ลงไป จุ่ม DS18B20 sensor ลงในหม้อ ชั่งเมล็ด Pilsner Malt {pilsner} และ Aromatic Malt {aromatic} ใส่ในตะกร้า Mash ไว้ข้างๆ",
+    "en": "Prepare a 15-20L tall stainless steel pot on an induction cooktop. Add {water} of clean water. Immerse DS18B20 sensor in pot. Weigh {pilsner} of Pilsner Malt and {aromatic} of Aromatic Malt into the mash basket nearby."
+   },
+   "descVariables": {
+    "water": { "amount": 13, "unit": "Liter", "scalable": true },
+    "pilsner": { "amount": 2000, "unit": "Gram", "scalable": true },
+    "aromatic": { "amount": 200, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/belgian_ale/man_1.jpg",
+   "tips": {
+    "th": "💡 Aromatic Malt จะช่วยเสริมกลิ่นหอมของมอลต์ที่ซับซ้อน ซึ่งเป็นเอกลักษณ์ของเบียร์เบลเยียม โดยไม่ทำให้สีเข้มเกินไป",
+    "en": "💡 Aromatic Malt helps enhance the complex malty aroma, a hallmark of Belgian beers, without making the color too dark."
+   }
+  },
+  {
+   "step": 2,
+   "scalable": true,
+   "title": { "th": "Mash - แช่เมล็ดที่ 65°C เป็นเวลา 60 นาที", "en": "Mash - Steep grains at 65°C for 60 mins" },
+   "desc": {
+    "th": "เปิดเตาไฟฟ้าไฟกลาง-แรง คนน้ำให้ร้อน เมื่อ DS18B20 แสดงอุณหภูมิ 68°C หย่อนตะกร้าเมล็ดลงไป คนเบาๆ อุณหภูมิจะลดลงเหลือ ~65°C รักษาอุณหภูมิ 65°C (±1°C) ต่อเนื่อง 60 นาที คนเป็นระยะทุก 10 นาที",
+    "en": "Turn induction cooktop to medium-high heat. Stir water until hot. When DS18B20 shows 68°C, lower the grain basket in, stir gently. Temperature will drop to ~65°C. Maintain 65°C (±1°C) for 60 minutes, stirring every 10 minutes."
+   },
+   "descVariables": {},
+   "image": "images/ferment/belgian_ale/man_2.jpg",
+   "tips": {
+    "th": "💡 อุณหภูมิ 65°C ให้สมดุลที่ดีระหว่างน้ำตาลที่หมักได้สูง (เพื่อให้เบียร์แห้ง Clean Finish) และบอดี้ที่เพียงพอ",
+    "en": "💡 65°C provides a good balance of highly fermentable sugars (for a clean, dry finish) and sufficient body."
+   }
+  },
+  {
+   "step": 3,
+   "scalable": true,
+   "title": { "th": "Mash Out และ Lauter - ยกตะกร้าออก", "en": "Mash Out and Lauter - Remove grain basket" },
+   "desc": {
+    "th": "เมื่อครบ 60 นาที เพิ่มอุณหภูมิเป็น 75°C (Mash Out) เพื่อหยุดการทำงานของเอนไซม์ รอ 5 นาที จากนั้นยกตะกร้าเมล็ดออก วางพักบนหม้อเพื่อให้ Wort ไหลลงมาให้หมด อย่าบีบตะกร้าแรงเกินไป",
+    "en": "After 60 minutes, raise temperature to 75°C (Mash Out) to stop enzyme activity. Wait 5 minutes, then lift out the grain basket and rest it on the pot to let wort drain completely. Don't squeeze too hard."
+   },
+   "descVariables": {},
+   "image": "images/ferment/belgian_ale/man_3.jpg",
+   "tips": {
+    "th": "💡 การไม่บีบตะกร้าแรงจะช่วยป้องกันไม่ให้เกิดความขมและรสฝาด (Astringency) จากแทนนินในเปลือกเมล็ด",
+    "en": "💡 Not squeezing the basket hard helps prevent bitterness and astringency from tannins in the grain husks."
+   }
+  },
+  {
+   "step": 4,
+   "scalable": true,
+   "title": { "th": "Boil - ต้ม Wort กับฮอปส์และน้ำตาลแคนดี้ (60 นาที)", "en": "Boil - Boil wort with hops and candi sugar (60 mins)" },
+   "desc": {
+    "th": "ต้มน้ำ Wort ให้เดือดพล่านที่ 100°C เมื่อเดือดแล้ว: 1) ใส่ฮอปส์ Styrian Goldings {bitter_hops} (60 นาที) 2) ต้มต่อ 45 นาที 3) ใส่ฮอปส์ {aroma_hops} และน้ำตาลแคนดี้ {candi_sugar} (15 นาที) 4) ต้มต่อ 15 นาที 5) ปิดไฟ คนเป็นวงกลม (Whirlpool) ทิ้งไว้ 15 นาที",
+    "en": "Boil wort vigorously at 100°C. When boiling: 1) Add {bitter_hops} of Styrian Goldings hops (60 mins) 2) Boil 45 mins 3) Add {aroma_hops} of hops and {candi_sugar} of candi sugar (15 mins) 4) Boil 15 mins 5) Turn off heat, stir in whirlpool, rest 15 mins."
+   },
+   "descVariables": {
+    "bitter_hops": { "amount": 30, "unit": "Gram", "scalable": true },
+    "aroma_hops": { "amount": 15, "unit": "Gram", "scalable": true },
+    "candi_sugar": { "amount": 200, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/belgian_ale/man_4.jpg",
+   "tips": {
+    "th": "💡 การใส่น้ำตาลแคนดี้ในช่วง 15 นาทีสุดท้ายช่วยให้ละลายดีโดยไม่ไหม้ และช่วยเพิ่มแอลกอฮอล์โดยไม่ทำให้บอดี้หนัก (Dry Finish) ซึ่งเป็นหัวใจของเบียร์เบลเยียม",
+    "en": "💡 Adding candi sugar in the last 15 minutes ensures it dissolves well without burning, and boosts alcohol without adding heavy body (Dry Finish), which is the heart of Belgian beers."
+   }
+  },
+  {
+   "step": 5,
+   "scalable": true,
+   "title": { "th": "ลดอุณหภูมิเหลือ 20°C", "en": "Cool down to 20°C" },
+   "desc": {
+    "th": "ปิดเตาไฟฟ้า ปล่อยให้หม้อเย็นลงเองตามธรรมชาติ คนเป็นระยะ ดู DS18B20 sensor อย่างต่อเนื่อง เมื่ออุณหภูมิลดเหลือ 50°C ย้ายหม้อไปวางในอ่างน้ำแข็งเพื่อเร่งการเย็นตัว เมื่อ DS18B20 แสดง 20°C พร้อมเติมยีสต์",
+    "en": "Turn off induction cooktop. Let pot cool naturally, stirring occasionally. Watch DS18B20 sensor continuously. When temperature drops to 50°C, move pot to an ice water bath to speed cooling. When DS18B20 shows 20°C, ready for yeast."
+   },
+   "descVariables": {},
+   "image": "images/ferment/belgian_ale/man_5.jpg",
+   "tips": {
+    "th": "💡 การเย็นตัวเร็ว (Rapid Chill) ช่วยตกตะกอนโปรตีน (Cold Break) ได้ดี และป้องกันไม่ให้เชื้อโรคเจริญเติบโตก่อนที่ยีสต์จะเริ่มทำงาน",
+    "en": "💡 Rapid chilling promotes a good cold break (protein coagulation) and prevents bacterial growth before yeast can start working."
+   }
+  },
+  {
+   "step": 6,
+   "scalable": true,
+   "title": { "th": "เติมยีสต์และเริ่มหมัก (Primary Fermentation)", "en": "Add yeast and start Primary Fermentation" },
+   "desc": {
+    "th": "เมื่อ DS18B20 แสดง 20°C: 1) เท Wort ลงถังหมัก Food Grade จากที่สูงเพื่อเพิ่มออกซิเจน 2) โรยยีสต์เบลเยียม {yeast} บนผิวหน้า 3) ปิดฝาถังด้วย Airlock 4) วางที่อุณหภูมิ 18-22°C หมัก 10-14 วัน",
+    "en": "When DS18B20 shows 20°C: 1) Pour wort into sterilized Food Grade fermentation vessel from height to aerate 2) Sprinkle {yeast} of Belgian Ale yeast on surface 3) Seal with Airlock 4) Place at 18-22°C. Ferment 10-14 days."
+   },
+   "descVariables": {
+    "yeast": { "amount": 11, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/belgian_ale/man_6.jpg",
+   "tips": {
+    "th": "💡 อุณหภูมิ 18-22°C คือช่วงที่ยีสต์เบลเยียมจะผลิตเอสเทอร์ (กลิ่นผลไม้ เช่น กล้วย, ลูกแพร์) และฟีนอล (กลิ่นเครื่องเทศ เช่น กานพลู, พริกไทย) ได้อย่างสมบูรณ์แบบ",
+    "en": "💡 18-22°C is the ideal range for Belgian yeast to produce perfect esters (fruity notes like banana, pear) and phenols (spicy notes like clove, pepper)."
+   }
+  },
+  {
+   "step": 7,
+   "scalable": true,
+   "title": { "th": "บรรจุขวดและ Carbonation", "en": "Bottle and Carbonation" },
+   "desc": {
+    "th": "เมื่อฟองหยุดสนิทและเบียร์เริ่มใส (ประมาณ 14 วัน): 1) ละลายน้ำตาลทราย {priming_sugar} ในน้ำร้อน 200ml ปล่อยให้เย็น 2) ใช้สายยางดูด (Racking) เบียร์ใสส่วนบนลงขวดแก้วที่ฆ่าเชื้อแล้ว 3) แบ่งน้ำตาลที่ละลายแล้วใส่แต่ละขวด 4) ปิดฝาขวดทันที",
+    "en": "When bubbling has stopped and beer is clearing (about 14 days): 1) Dissolve {priming_sugar} of sugar in 200ml hot water, let cool 2) Use siphon hose (Racking) to transfer clear beer from top into sterilized glass bottles 3) Divide dissolved sugar into each bottle 4) Cap bottles immediately."
+   },
+   "descVariables": {
+    "priming_sugar": { "amount": 85, "unit": "Gram", "scalable": true }
+   },
+   "image": "images/ferment/belgian_ale/man_7.jpg",
+   "tips": {
+    "th": "💡 เบียร์เบลเยียมควรมีคาร์บอนเนชั่นสูง (ประมาณ 2.5-3.0 volumes) เพื่อสร้างฟองที่หนาแน่นและช่วยปลดปล่อยกลิ่นหอม น้ำตาล 85g สำหรับ 10 ลิตรคือปริมาณที่เหมาะสม",
+    "en": "💡 Belgian beers should have high carbonation (about 2.5-3.0 volumes) to create a dense head and help release aromas. 85g sugar for 10L is the ideal amount."
+   }
+  },
+  {
+   "step": 8,
+   "scalable": true,
+   "title": { "th": "บ่มขวดและเสิร์ฟ (Conditioning)", "en": "Bottle Conditioning and Serving" },
+   "desc": {
+    "th": "เก็บขวดเบียร์ที่อุณหภูมิห้อง 18-22°C นาน 2-3 สัปดาห์ เพื่อให้ยีสต์สร้าง CO2 จากนั้นย้ายไปแช่ตู้เย็น 4-7°C นาน 1 สัปดาห์เพื่อให้เบียร์ใสและรสชาติกลมกล่อม เบลเยียมเอลของคุณพร้อมเสิร์ฟแล้ว! เสิร์ฟที่ 8-12°C ในแก้ว Chalice หรือ Tulip จะได้รับประสบการณ์ที่ดีที่สุด",
+    "en": "Store bottled beer at room temperature 18-22°C for 2-3 weeks to let yeast create CO2. Then move to fridge at 4-7°C for 1 week to clarify and smooth flavors. Your Belgian Ale is ready to serve! Serve at 8-12°C in a Chalice or Tulip glass for the best experience."
+   },
+   "descVariables": {},
+   "image": "images/ferment/belgian_ale/man_8.jpg",
+   "tips": {
+    "th": "💡 การเสิร์ฟในแก้วทรง Tulip หรือ Chalice จะช่วยกักเก็บฟองและรวมกลิ่นหอมของเครื่องเทศและผลไม้ให้พุ่งขึ้นมาที่จมูกผู้ดื่มได้อย่างเต็มที่",
+    "en": "💡 Serving in a Tulip or Chalice glass helps trap the foam and concentrate the spicy and fruity aromas right to the drinker's nose."
+   }
+  }
+ ]
+}
